@@ -137,7 +137,16 @@ object Spaces {
         val out = ShizukuInstaller.shell(context).createSpace(Process.myUid() / PER_USER_RANGE, number)
         val id = out.removePrefix("Success:").toIntOrNull()
             ?: throw SpaceException(out.removePrefix("Failure:").trim())
-        Space(id, name.trim().ifEmpty { "Space $number" }, number = number).also { remember(context, it) }
+        val space = Space(id, name.trim().ifEmpty { "Space $number" }, number = number).also { remember(context, it) }
+        // Some phones fill a new profile with every built-in app. A space that keeps them still works, so this can't fail the create.
+        runCatching { trim(context, space) }
+        space
+    }
+
+    /** Takes the built-in apps with an icon out of [space], apart from the few apps inside need. Returns how many went. */
+    suspend fun trim(context: Context, space: Space): Int = withContext(Dispatchers.IO) {
+        val out = ShizukuInstaller.shell(context).trimSpace(space.userId, space.apps)
+        out.removePrefix("Success:").toIntOrNull() ?: throw SpaceException(out.removePrefix("Failure:").trim())
     }
 
     suspend fun delete(context: Context, space: Space) = withContext(Dispatchers.IO) {

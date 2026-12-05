@@ -32,4 +32,7 @@ interface IShellService {
 
     /** Comma-separated ids of the users that are running. */
     String runningUsers() = 12;
+
+    /** Takes built-in apps with an icon out of a TwinnDroid space, apart from [keep] (see SpaceTrim). "Success:<count>" or "Failure: ...". */
+    String trimSpace(int userId, in List<String> keep) = 13;
 }

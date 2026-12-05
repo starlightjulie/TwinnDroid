@@ -94,6 +94,22 @@ class ShellService() : IShellService.Stub() {
         return run(ShellArgs.SLOW_SECONDS, "pm", "uninstall", "--user", userId.toString(), packageName)
     }
 
+    override fun trimSpace(userId: Int, keep: List<String>): String {
+        if (!isOurSpace(userId)) return "Failure: not a TwinnDroid space"
+        if (keep.any { !ShellArgs.isPackageName(it) }) return "Failure: bad package name"
+        val user = userId.toString()
+        val intent = arrayOf("-a", "android.intent.action.MAIN", "-c", "android.intent.category.LAUNCHER")
+        // Direct-boot aware and unaware both, so a space that's still locked lists everything it has
+        var launcher = run("cmd", "package", "query-activities", "--components", "--query-flags", "786432", "--user", user, *intent)
+        if (!launcher.contains('/')) launcher = run("cmd", "package", "query-activities", "--components", "--user", user, *intent)
+        val system = run("pm", "list", "packages", "-s", "--user", user)
+        if (system.startsWith("Failure")) return system
+        val removed = SpaceTrim.extras(launcher, system, keep.toSet()).count { pkg ->
+            run(ShellArgs.SLOW_SECONDS, "pm", "uninstall", "--user", user, pkg).contains("Success")
+        }
+        return "Success:$removed"
+    }
+
     override fun startSpace(userId: Int): String {
         if (!isOurSpace(userId)) return "Failure: not a TwinnDroid space"
         return run("am", "start-user", userId.toString())

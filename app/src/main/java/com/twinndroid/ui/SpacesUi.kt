@@ -20,6 +20,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.AddHome
+import androidx.compose.material.icons.rounded.CleaningServices
 import androidx.compose.material.icons.rounded.Delete
 import androidx.compose.material.icons.rounded.DriveFileRenameOutline
 import androidx.compose.material.icons.rounded.MoreVert
@@ -109,6 +110,11 @@ fun LazyListScope.spaceItems(vm: SpacesViewModel, onAdd: () -> Unit, onRename: (
                                     )
                                 }
                             }
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.spaces_trim)) },
+                                leadingIcon = { Icon(Icons.Rounded.CleaningServices, null) },
+                                onClick = { menu = false; vm.trim() },
+                            )
                             DropdownMenuItem(
                                 text = { Text(stringResource(R.string.spaces_rename)) },
                                 leadingIcon = { Icon(Icons.Rounded.DriveFileRenameOutline, null) },

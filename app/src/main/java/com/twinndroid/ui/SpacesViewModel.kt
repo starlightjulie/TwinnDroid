@@ -188,6 +188,17 @@ class SpacesViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
+    /** Takes the built-in apps a phone copied into the space back out, and says how many went. */
+    fun trim() {
+        val space = current ?: return
+        if (busy) return
+        if (!shizuku { trim() }) return
+        work {
+            val removed = Spaces.trim(ctx, space)
+            message = if (removed == 0) ctx.getString(R.string.spaces_trim_none) else ctx.getString(R.string.spaces_trimmed, removed)
+        }
+    }
+
     fun pause() {
         val space = current ?: return
         if (busy) return
