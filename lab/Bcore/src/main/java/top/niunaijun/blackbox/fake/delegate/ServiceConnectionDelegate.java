@@ -1,5 +1,6 @@
 package top.niunaijun.blackbox.fake.delegate;
 
+import android.app.IBinderSession;
 import android.app.IServiceConnection;
 import android.content.ComponentName;
 import android.content.Intent;
@@ -9,7 +10,6 @@ import android.os.RemoteException;
 import java.util.HashMap;
 import java.util.Map;
 
-import black.android.app.BRIServiceConnectionO;
 import top.niunaijun.blackbox.utils.compat.BuildCompat;
 
 
@@ -54,10 +54,21 @@ public class ServiceConnectionDelegate extends IServiceConnection.Stub {
     }
 
     public void connected(ComponentName name, IBinder service, boolean dead) throws RemoteException {
-        if (BuildCompat.isOreo()) {
-            BRIServiceConnectionO.get(mConn).connected(mComponentName, service, dead);
-        } else {
-            mConn.connected(name, service);
+        forward(name, service, null, dead);
+    }
+
+    // Android 16 calls this one. Without it the app's binder thread dies with an AbstractMethodError.
+    public void connected(ComponentName name, IBinder service, IBinderSession session, boolean dead) throws RemoteException {
+        forward(name, service, session, dead);
+    }
+
+    private void forward(ComponentName name, IBinder service, Object session, boolean dead) throws RemoteException {
+        try {
+            ConnectionForward.forward(mConn, BuildCompat.isOreo() ? mComponentName : name, service, session, dead);
+        } catch (RemoteException | RuntimeException e) {
+            throw e;
+        } catch (Throwable e) {
+            throw new RuntimeException(e);
         }
     }
 }
