@@ -1,0 +1,108 @@
+import java.util.Properties
+
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.jetbrains.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+}
+
+// Lab's own release key lives outside the repo. Debug builds and unit tests don't need it.
+def labKeystoreFile = new File(System.getProperty("user.home") + "/.twinndroid-signing/lab-keystore.properties")
+def labKeystoreProps = new Properties()
+if (labKeystoreFile.exists()) {
+    labKeystoreFile.withInputStream { labKeystoreProps.load(it) }
+}
+def releaseRequested = gradle.startParameter.taskNames.any { it.toLowerCase().contains("release") }
+if (releaseRequested && !labKeystoreFile.exists()) {
+    throw new GradleException("lab-keystore.properties not found")
+}
+
+android {
+
+    namespace 'top.niunaijun.blackboxa'
+    compileSdk rootProject.ext.compileSdkVersion
+    ndkVersion = "29.0.13846066"
+    defaultConfig {
+        applicationId "com.twinndroid.lab"
+        minSdk rootProject.ext.minSdk
+        targetSdk rootProject.ext.targetSdkVersion
+        versionCode rootProject.ext.versionCode
+        versionName rootProject.ext.versionName
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        splits {
+            abi {
+                enable true
+                reset()
+                
+                include 'armeabi-v7a', "arm64-v8a"
+                universalApk true
+            }
+        }
+    }
+
+    signingConfigs {
+        release {
+            if (labKeystoreFile.exists()) {
+                storeFile file(labKeystoreProps['storeFile'])
+                storePassword labKeystoreProps['storePassword']
+                keyAlias labKeystoreProps['keyAlias']
+                keyPassword labKeystoreProps['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+    buildFeatures {
+        compose true
+    }
+    packaging {
+        jniLibs {
+            excludes.add("**/libandroidx.graphics.path.so")
+        }
+        resources {
+            excludes.add("**/libandroidx.graphics.path.so")
+        }
+    }
+    applicationVariants.configureEach { variant ->
+        variant.outputs.configureEach { output ->
+            output.outputFileName = "TwinnDroidLab_${variant.versionName}_${output.baseName}.apk"
+        }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
+    }
+}
+
+dependencies {
+    implementation project(':Bcore')
+
+    implementation libs.appcompat
+    implementation libs.core.ktx
+
+    implementation platform(libs.compose.bom)
+    implementation libs.compose.ui
+    implementation libs.compose.material3
+    implementation libs.compose.icons.extended
+    implementation libs.activity.compose
+    implementation libs.lifecycle.viewmodel.compose
+    implementation libs.lifecycle.runtime.compose
+
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}

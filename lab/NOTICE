@@ -1,0 +1,13 @@
+TwinnDroid Lab
+
+This folder is based on NewBlackbox (https://github.com/ALEX5402/NewBlackbox),
+commit 89b59836c66f173756a4ae258cf379a957649820, licensed under the Apache License 2.0
+(see LICENSE). NewBlackbox builds on BlackBox, VirtualApp and VirtualAPK, and uses
+Dobby, xDL, BlackReflection and FreeReflection.
+
+Changes for TwinnDroid Lab:
+- renamed to com.twinndroid.lab
+- removed the crash log uploader and the logcat dump to Downloads
+- removed the VPN service, fake location, the Telegram link and the
+  hide-root, disable-FLAG_SECURE and send-logs settings
+- added a first-launch warning that apps in Lab share one identity

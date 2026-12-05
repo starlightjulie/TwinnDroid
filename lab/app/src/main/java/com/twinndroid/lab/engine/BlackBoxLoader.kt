@@ -1,0 +1,252 @@
+package com.twinndroid.lab.engine
+
+import android.app.Application
+import android.content.Context
+import android.util.Log
+import java.io.File
+import top.niunaijun.blackbox.BlackBoxCore
+import top.niunaijun.blackbox.app.BActivityThread
+import top.niunaijun.blackbox.app.configuration.AppLifecycleCallback
+import top.niunaijun.blackbox.app.configuration.ClientConfiguration
+
+
+class BlackBoxLoader {
+
+    private var mDaemonEnable by AppSharedPreferenceDelegate(App.getContext(), false)
+    private var mShowShortcutPermissionDialog by AppSharedPreferenceDelegate(App.getContext(), true)
+
+    // TwinnDroid Lab keeps this off: it would get around protections apps rely on.
+    fun hideRoot(): Boolean = false
+
+    // TwinnDroid Lab keeps this off: it would get around protections apps rely on.
+    fun disableFlagSecure(): Boolean = false
+
+    fun daemonEnable(): Boolean {
+        return try {
+            mDaemonEnable
+        } catch (e: Exception) {
+            Log.e(TAG, "Error getting daemonEnable: ${e.message}")
+            false
+        }
+    }
+
+    fun invalidDaemonEnable(enable: Boolean) {
+        try {
+            this.mDaemonEnable = enable
+        } catch (e: Exception) {
+            Log.e(TAG, "Error setting daemonEnable: ${e.message}")
+        }
+    }
+
+    fun showShortcutPermissionDialog(): Boolean {
+        return try {
+            mShowShortcutPermissionDialog
+        } catch (e: Exception) {
+            Log.e(TAG, "Error getting showShortcutPermissionDialog: ${e.message}")
+            true
+        }
+    }
+
+    fun invalidShortcutPermissionDialog(show: Boolean) {
+        try {
+            this.mShowShortcutPermissionDialog = show
+        } catch (e: Exception) {
+            Log.e(TAG, "Error setting showShortcutPermissionDialog: ${e.message}")
+        }
+    }
+
+    // TwinnDroid Lab keeps this off: it would get around protections apps rely on.
+    fun useVpnNetwork(): Boolean = false
+
+    fun getBlackBoxCore(): BlackBoxCore {
+        return try {
+            BlackBoxCore.get()
+        } catch (e: Exception) {
+            Log.e(TAG, "Error getting BlackBoxCore: ${e.message}")
+            throw e
+        }
+    }
+
+    fun addLifecycleCallback() {
+        try {
+            BlackBoxCore.get()
+                    .addAppLifecycleCallback(
+                            object : AppLifecycleCallback() {
+                                override fun beforeCreateApplication(
+                                        packageName: String?,
+                                        processName: String?,
+                                        context: Context?,
+                                        userId: Int
+                                ) {
+                                    try {
+                                        Log.d(
+                                                TAG,
+                                                "beforeCreateApplication: pkg $packageName, processName $processName,userID:${BActivityThread.getUserId()}"
+                                        )
+                                    } catch (e: Exception) {
+                                        Log.e(TAG, "Error in beforeCreateApplication: ${e.message}")
+                                    }
+                                }
+
+                                override fun beforeApplicationOnCreate(
+                                        packageName: String?,
+                                        processName: String?,
+                                        application: Application?,
+                                        userId: Int
+                                ) {
+                                    try {
+                                        Log.d(
+                                                TAG,
+                                                "beforeApplicationOnCreate: pkg $packageName, processName $processName"
+                                        )
+                                    } catch (e: Exception) {
+                                        Log.e(
+                                                TAG,
+                                                "Error in beforeApplicationOnCreate: ${e.message}"
+                                        )
+                                    }
+                                }
+
+                                override fun afterApplicationOnCreate(
+                                        packageName: String?,
+                                        processName: String?,
+                                        application: Application?,
+                                        userId: Int
+                                ) {
+                                    try {
+                                        Log.d(
+                                                TAG,
+                                                "afterApplicationOnCreate: pkg $packageName, processName $processName"
+                                        )
+                                    } catch (e: Exception) {
+                                        Log.e(
+                                                TAG,
+                                                "Error in afterApplicationOnCreate: ${e.message}"
+                                        )
+                                    }
+                                }
+
+                                override fun onStoragePermissionNeeded(
+                                        packageName: String?,
+                                        userId: Int
+                                ): Boolean {
+                                    try {
+                                        Log.w(
+                                                TAG,
+                                                "Storage permission needed for launching: $packageName"
+                                        )
+                                        
+                                        
+                                        
+                                        val intent =
+                                                android.content.Intent(
+                                                        "top.niunaijun.blackboxa.REQUEST_STORAGE_PERMISSION"
+                                                )
+                                        intent.putExtra("package_name", packageName)
+                                        intent.putExtra("user_id", userId)
+                                        intent.setPackage(App.getContext().packageName)
+                                        App.getContext().sendBroadcast(intent)
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        return false
+                                    } catch (e: Exception) {
+                                        Log.e(
+                                                TAG,
+                                                "Error in onStoragePermissionNeeded: ${e.message}"
+                                        )
+                                        return false
+                                    }
+                                }
+                            }
+                    )
+        } catch (e: Exception) {
+            Log.e(TAG, "Error adding lifecycle callback: ${e.message}")
+        }
+    }
+
+    fun attachBaseContext(context: Context) {
+        try {
+            BlackBoxCore.get()
+                    .doAttachBaseContext(
+                            context,
+                            object : ClientConfiguration() {
+                                override fun getHostPackageName(): String {
+                                    return try {
+                                        context.packageName
+                                    } catch (e: Exception) {
+                                        Log.e(TAG, "Error getting package name: ${e.message}")
+                                        "unknown"
+                                    }
+                                }
+
+                                // Always off in Lab.
+                                override fun isHideRoot(): Boolean = false
+
+                                override fun isEnableDaemonService(): Boolean {
+                                    return try {
+                                        mDaemonEnable
+                                    } catch (e: Exception) {
+                                        Log.e(TAG, "Error checking daemonEnable: ${e.message}")
+                                        false
+                                    }
+                                }
+
+                                // Always off in Lab.
+                                override fun isUseVpnNetwork(): Boolean = false
+
+                                // Always off in Lab.
+                                override fun isDisableFlagSecure(): Boolean = false
+
+                                override fun requestInstallPackage(
+                                        file: File?,
+                                        userId: Int
+                                ): Boolean {
+                                    return try {
+                                        if (file == null) {
+                                            Log.w(TAG, "requestInstallPackage: file is null")
+                                            return false
+                                        }
+                                        val packageInfo =
+                                                context.packageManager.getPackageArchiveInfo(
+                                                        file.absolutePath,
+                                                        0
+                                                )
+                                        false
+                                    } catch (e: Exception) {
+                                        Log.e(TAG, "Error in requestInstallPackage: ${e.message}")
+                                        false
+                                    }
+                                }
+                            }
+                    )
+        } catch (e: Exception) {
+            Log.e(TAG, "Error in attachBaseContext: ${e.message}")
+        }
+    }
+
+    fun doOnCreate(context: Context) {
+        try {
+            BlackBoxCore.get().doCreate()
+
+            
+            try {
+                BlackBoxCore.get().addServiceAvailableCallback {
+                    Log.d(TAG, "Services became available, triggering app list refresh")
+                    
+                    
+                }
+            } catch (e: Exception) {
+                Log.e(TAG, "Error registering service available callback: ${e.message}")
+            }
+        } catch (e: Exception) {
+            Log.e(TAG, "Error in doOnCreate: ${e.message}")
+        }
+    }
+
+    companion object {
+        val TAG: String = BlackBoxLoader::class.java.simpleName
+    }
+}

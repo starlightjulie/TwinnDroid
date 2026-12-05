@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TwinnDroid Lab: TwinnDroid's split droid, a bit smaller and to the left, with a test tube beside it.
+     Everything stays inside the 66dp safe circle (centre 54,54, radius 33). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The droid: TwinnDroid's paths unchanged, scaled to 70% and moved left. -->
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.7" android:scaleY="0.7"
+        android:translateX="-9" android:translateY="1">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M30,66A22,22 0,0 1,52 44L52,66Z" />
+        <path android:pathData="M41,47L37,39" android:strokeWidth="3.2" android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" />
+        <path android:fillColor="#FF1E1450" android:pathData="M44,57m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+        <path android:fillColor="#FF2EE6B6" android:pathData="M56,38A22,22 0,0 1,78 60L56,60Z" />
+        <path android:pathData="M67,41L71,33" android:strokeWidth="3.2" android:strokeColor="#FF2EE6B6" android:strokeLineCap="round" />
+        <path android:fillColor="#FF1E1450" android:pathData="M65,51m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+        <path android:fillColor="#8CFFFFFF" android:pathData="M31.6,72h44.8a1.6,1.6 0,0 1,0 3.2h-44.8a1.6,1.6 0,0 1,0 -3.2z" />
+    </group>
+    <!-- The test tube, drawn upright around (0,0) and tilted 15 degrees. The liquid surface is
+         slanted back by 15 degrees so it sits level on screen. -->
+    <group android:translateX="72.5" android:translateY="54" android:rotation="15">
+        <!-- glass -->
+        <path android:fillColor="#33FFFFFF" android:pathData="M-4.8,-13L-4.8,8.5A4.8,4.8 0,0 0,4.8 8.5L4.8,-13Z" />
+        <!-- liquid: light top layer, then TwinnDroid's mint below it -->
+        <path android:fillColor="#FFA6F6E0" android:pathData="M-4.8,-1.21L4.8,-3.79L4.8,8.5A4.8,4.8 0,0 1,-4.8 8.5Z" />
+        <path android:fillColor="#FF2EE6B6" android:pathData="M-4.8,1.79L4.8,-0.79L4.8,8.5A4.8,4.8 0,0 1,-4.8 8.5Z" />
+        <!-- bubbles in the liquid -->
+        <path android:fillColor="#D9FFFFFF" android:pathData="M-2.9,7a1.3,1.3 0,1 0,2.6 0a1.3,1.3 0,1 0,-2.6 0Z" />
+        <path android:fillColor="#D9FFFFFF" android:pathData="M0.55,3.4a0.95,0.95 0,1 0,1.9 0a0.95,0.95 0,1 0,-1.9 0Z" />
+        <!-- tube outline and lip -->
+        <path android:pathData="M-4.8,-13L-4.8,8.5A4.8,4.8 0,0 0,4.8 8.5L4.8,-13" android:strokeWidth="2.2"
+            android:strokeColor="#FFFFFFFF" android:strokeLineCap="round" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M-4.9,-15.8h9.8a1.6,1.6 0,0 1,0 3.2h-9.8a1.6,1.6 0,0 1,0 -3.2Z" />
+        <!-- a bubble rising out of the mouth -->
+        <path android:fillColor="#FFA6F6E0" android:pathData="M-4,-19.6a1.4,1.4 0,1 0,2.8 0a1.4,1.4 0,1 0,-2.8 0Z" />
+    </group>
+</vector>
