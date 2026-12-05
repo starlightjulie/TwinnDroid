@@ -50,8 +50,11 @@ public class IAppOpsManagerProxy extends BinderInvocationStub {
         if (methodName.startsWith("check") || 
             methodName.startsWith("note") || 
             methodName.startsWith("start")) {
-            Slog.d(TAG, "AppOps invoke: Bypassing system for " + methodName + ", allowing operation");
-            return AppOpsManager.MODE_ALLOWED;
+            Object allowed = AppOpsResults.allowed(method.getReturnType(), args);
+            if (allowed != null || method.getReturnType() == void.class) {
+                Slog.d(TAG, "AppOps invoke: Bypassing system for " + methodName + ", allowing operation");
+                return allowed;
+            }
         }
         
         
@@ -85,7 +88,7 @@ public class IAppOpsManagerProxy extends BinderInvocationStub {
     public static class NoteProxyOperation extends MethodHook {
         @Override
         protected Object hook(Object who, Method method, Object[] args) throws Throwable {
-            return AppOpsManager.MODE_ALLOWED;
+            return AppOpsResults.allowed(method.getReturnType(), args);
         }
     }
 
@@ -126,7 +129,7 @@ public class IAppOpsManagerProxy extends BinderInvocationStub {
         protected Object hook(Object who, Method method, Object[] args) throws Throwable {
             
             Slog.d(TAG, "AppOps NoteOperation: Bypassing system check, allowing operation");
-            return AppOpsManager.MODE_ALLOWED;
+            return AppOpsResults.allowed(method.getReturnType(), args);
         }
     }
 
