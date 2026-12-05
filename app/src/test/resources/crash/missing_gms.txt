@@ -1,0 +1,7 @@
+DEAD
+12-03 14:20:00.100  1000  1100 I ActivityManager: Start proc 5300:com.example.maps.twin/u0a331 for activity {com.example.maps.twin/.MapsActivity}
+12-03 14:20:00.700  5300  5300 E AndroidRuntime: FATAL EXCEPTION: main
+12-03 14:20:00.700  5300  5300 E AndroidRuntime: Process: com.example.maps.twin, PID: 5300
+12-03 14:20:00.700  5300  5300 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.maps.twin/.MapsActivity}: java.lang.IllegalStateException: Google Play services missing
+12-03 14:20:00.700  5300  5300 E AndroidRuntime: Caused by: android.content.pm.PackageManager$NameNotFoundException: com.google.android.gms
+12-03 14:20:00.700  5300  5300 E AndroidRuntime: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:333)

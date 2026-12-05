@@ -47,6 +47,12 @@ object TamperScan {
         "libw.so" to "Whitecryption",
     )
 
+    /**
+     * Native library names of the shielding products (lower-case, matched as substrings like the
+     * APK scan does). The crash classifier looks for these in crash backtraces.
+     */
+    val SHIELD_LIBRARIES: List<String> = SHIELD_MARKERS.keys.filter { it.startsWith("lib") }
+
     // Softer signal: these indicate Play Integrity / SafetyNet style attestation, which fails
     // for a re-signed clone (different certificate) but does not always hard-crash the app.
     private val INTEGRITY_MARKERS = listOf(

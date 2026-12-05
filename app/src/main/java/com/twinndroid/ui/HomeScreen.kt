@@ -24,10 +24,11 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.HelpOutline
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.AdminPanelSettings
 import androidx.compose.material.icons.rounded.Build
@@ -64,12 +65,17 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import com.twinndroid.R
 import com.twinndroid.install.ShizukuInstaller
+import com.twinndroid.ui.hints.HintCatalog
+import com.twinndroid.ui.hints.HintIds
+import com.twinndroid.ui.hints.ScreenHints
+import com.twinndroid.ui.hints.hintTarget
 import com.twinndroid.ui.theme.LocalTwinnExtras
 
 /** First tab: the user's clones. */
 @Composable
-fun ClonesPage(vm: MainViewModel, onNewClone: () -> Unit) {
+fun ClonesPage(vm: MainViewModel, onNewClone: () -> Unit, active: Boolean = true) {
     val context = LocalContext.current
+    ScreenHints(HintCatalog.home, active = active && !vm.peek)
     var confirmDelete by remember { mutableStateOf<CloneItem?>(null) }
     var accessFor by remember { mutableStateOf<String?>(null) }
     val canInstall = context.packageManager.canRequestPackageInstalls() ||
@@ -102,12 +108,12 @@ fun ClonesPage(vm: MainViewModel, onNewClone: () -> Unit) {
             }
         }
 
-        if (vm.clones.isEmpty()) item(key = "empty") { EmptyState(onNewClone) }
+        if (vm.clones.isEmpty()) item(key = "empty") { EmptyState(onNewClone, Modifier.hintTarget(HintIds.HOME_LIST)) }
 
-        items(vm.clones, key = { it.config.id }) { item ->
+        itemsIndexed(vm.clones, key = { _, it -> it.config.id }) { index, item ->
             CloneCard(
                 item = item,
-                modifier = Modifier.animateItem(
+                modifier = Modifier.then(if (index == 0) Modifier.hintTarget(HintIds.HOME_LIST) else Modifier).animateItem(
                     fadeInSpec = spring(stiffness = Spring.StiffnessMediumLow),
                     placementSpec = spring(stiffness = Spring.StiffnessMediumLow, visibilityThreshold = IntOffset.VisibilityThreshold),
                 ),
@@ -120,6 +126,7 @@ fun ClonesPage(vm: MainViewModel, onNewClone: () -> Unit) {
                 },
                 onDelete = { confirmDelete = item },
                 onAccess = { accessFor = item.config.id },
+                onWhyNot = { vm.checkStart(item.config.clonePackage) },
             )
         }
     }
@@ -145,9 +152,9 @@ fun ClonesPage(vm: MainViewModel, onNewClone: () -> Unit) {
 }
 
 @Composable
-private fun EmptyState(onNewClone: () -> Unit) {
+private fun EmptyState(onNewClone: () -> Unit, modifier: Modifier = Modifier) {
     Column(
-        Modifier.fillMaxWidth().padding(horizontal = 32.dp, vertical = 48.dp),
+        modifier.fillMaxWidth().padding(horizontal = 32.dp, vertical = 48.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Box(Modifier.size(120.dp).clip(CircleShape).background(LocalTwinnExtras.current.headerBrush), contentAlignment = Alignment.Center) {
@@ -194,6 +201,7 @@ private fun CloneCard(
     onUninstall: () -> Unit,
     onDelete: () -> Unit,
     onAccess: () -> Unit,
+    onWhyNot: () -> Unit,
 ) {
     val c = item.config
     val ctx = LocalContext.current
@@ -238,13 +246,17 @@ private fun CloneCard(
                         )
                     }
                 }
-                Box {
+                Box(Modifier.hintTarget(HintIds.HOME_MENU)) {
                     IconButton(onClick = { menu = true }) { Icon(Icons.Rounded.MoreVert, stringResource(R.string.more)) }
                     DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
                         DropdownMenuItem(text = { Text(stringResource(R.string.edit)) }, leadingIcon = { Icon(Icons.Rounded.Edit, null) }, onClick = { menu = false; onEdit() })
                         DropdownMenuItem(text = { Text(stringResource(R.string.rebuild)) }, leadingIcon = { Icon(Icons.Rounded.Build, null) }, onClick = { menu = false; onBuild() })
                         if (item.installedVersion != null) {
                             DropdownMenuItem(text = { Text(stringResource(R.string.uninstall_clone)) }, leadingIcon = { Icon(Icons.Rounded.Delete, null) }, onClick = { menu = false; onUninstall() })
+                        }
+                        // Sandbox clones live in another profile, where this check can't start them.
+                        if (item.installedVersion != null && !c.inSandbox) {
+                            DropdownMenuItem(text = { Text(stringResource(R.string.start_check)) }, leadingIcon = { Icon(Icons.AutoMirrored.Rounded.HelpOutline, null) }, onClick = { menu = false; onWhyNot() })
                         }
                         if (item.access.isNotEmpty()) {
                             DropdownMenuItem(text = { Text(stringResource(R.string.special_access)) }, leadingIcon = { Icon(Icons.Rounded.AdminPanelSettings, null) }, onClick = { menu = false; onAccess() })

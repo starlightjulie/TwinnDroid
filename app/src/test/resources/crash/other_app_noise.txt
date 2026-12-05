@@ -1,0 +1,8 @@
+ALIVE
+12-03 14:50:00.100  1000  1100 I ActivityManager: Start proc 5900:com.example.mine.twin/u0a334 for activity {com.example.mine.twin/.Main}
+12-03 14:50:00.300  5900  5900 I mine    : started
+12-03 14:50:00.500  7000  7000 E AndroidRuntime: FATAL EXCEPTION: main
+12-03 14:50:00.500  7000  7000 E AndroidRuntime: Process: com.other, PID: 7000
+12-03 14:50:00.500  7000  7000 E AndroidRuntime: java.lang.IllegalStateException: Google Play services missing
+12-03 14:50:00.500  7000  7000 E AndroidRuntime: Caused by: android.content.pm.PackageManager$NameNotFoundException: com.google.android.gms
+12-03 14:50:00.500  7000  7000 E AndroidRuntime: java.lang.SecurityException: Permission Denial: not ours, Signature mismatch, libshield.so

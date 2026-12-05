@@ -1,0 +1,5 @@
+ALIVE
+12-03 14:40:00.100  1000  1100 I ActivityManager: Start proc 5700:org.fdroid.fdroid.twin/u0a333 for activity {org.fdroid.fdroid.twin/org.fdroid.fdroid.views.main.MainActivity}
+12-03 14:40:00.900  5700  5700 W System  : ClassLoader referenced unknown path: /data/app/org.fdroid.fdroid.twin/lib/arm64
+12-03 14:40:01.000  5700  5700 W PackageManager: Permission check for signature of unrelated app skipped
+12-03 14:40:01.200  5700  5700 I ActivityTaskManager: Displayed org.fdroid.fdroid.twin/org.fdroid.fdroid.views.main.MainActivity: +1s100ms

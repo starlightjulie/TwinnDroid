@@ -184,6 +184,7 @@ fun BuildOverlay(vm: MainViewModel, state: BuildState) {
                     val launch = if (success && !state.inSandbox) vm.launchIntent(state.clonePackage) else null
                     if (launch != null) {
                         Button(onClick = { vm.dismissBuild(); context.startActivity(launch) }) { Text(stringResource(R.string.open_clone)) }
+                        OutlinedButton(onClick = { vm.dismissBuild(); vm.checkStart(state.clonePackage) }) { Text(stringResource(R.string.test_launch)) }
                     } else if (success && state.inSandbox) {
                         Button(onClick = { vm.dismissBuild(); vm.openInSandbox(state.clonePackage) }) { Text(stringResource(R.string.open_clone)) }
                     }

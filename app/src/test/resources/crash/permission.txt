@@ -1,0 +1,6 @@
+DEAD
+12-03 14:30:00.100  1000  1100 I ActivityManager: Start proc 5500:com.example.notes.twin/u0a332 for activity {com.example.notes.twin/.Main}
+12-03 14:30:00.500  5500  5500 E AndroidRuntime: FATAL EXCEPTION: main
+12-03 14:30:00.500  5500  5500 E AndroidRuntime: Process: com.example.notes.twin, PID: 5500
+12-03 14:30:00.500  5500  5500 E AndroidRuntime: java.lang.SecurityException: Permission Denial: opening provider com.example.sync.Provider from ProcessRecord{abc 5500:com.example.notes.twin/u0a332} (pid=5500, uid=10332) requires com.example.permission.SYNC
+12-03 14:30:00.500  5500  5500 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3069)

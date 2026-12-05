@@ -1,0 +1,15 @@
+DEAD
+12-03 14:02:10.800  1000  1100 I ActivityManager: Start proc 4242:com.supercell.clashroyale.twin/u0a321 for activity {com.supercell.clashroyale.twin/com.supercell.titan.GameApp}
+12-03 14:02:11.123  4242  4242 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 4242 (ashroyale.twin), pid 4242 (ashroyale.twin)
+12-03 14:02:11.310  4301  4301 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-03 14:02:11.310  4301  4301 F DEBUG   : Build fingerprint: 'generic/sdk/device:14/UP1A.231005.007/1:user/release-keys'
+12-03 14:02:11.310  4301  4301 F DEBUG   : Revision: '0'
+12-03 14:02:11.310  4301  4301 F DEBUG   : ABI: 'arm64'
+12-03 14:02:11.310  4301  4301 F DEBUG   : pid: 4242, tid: 4242, name: ashroyale.twin  >>> com.supercell.clashroyale.twin <<<
+12-03 14:02:11.310  4301  4301 F DEBUG   : uid: 10321
+12-03 14:02:11.310  4301  4301 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-03 14:02:11.310  4301  4301 F DEBUG   : Abort message: 'integrity violation'
+12-03 14:02:11.310  4301  4301 F DEBUG   : backtrace:
+12-03 14:02:11.310  4301  4301 F DEBUG   :       #00 pc 000000000008e1a4  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164)
+12-03 14:02:11.310  4301  4301 F DEBUG   :       #01 pc 00000000001a2b3c  /data/app/~~AbC123==/com.supercell.clashroyale.twin-xYz789==/lib/arm64/libsupercell_shield.so (offset 0x1a0000)
+12-03 14:02:11.310  4301  4301 F DEBUG   :       #02 pc 0000000000043f10  /data/app/~~AbC123==/com.supercell.clashroyale.twin-xYz789==/lib/arm64/libsupercell_shield.so (offset 0x40000)

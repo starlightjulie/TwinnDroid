@@ -1,0 +1,84 @@
+DEAD
+12-04 17:09:22.423  2552  3102 I ActivityManager: Start proc 19878:com.supercell.clashroyale.twinn2/u0a610 for next-top-activity {com.supercell.clashroyale.twinn2/com.supercell.titan.GameApp}
+12-04 17:09:22.430 19878 19878 I Zygote  : Process 19878 created for com.supercell.clashroyale.twinn2
+12-04 17:09:22.430 19878 19878 I shroyale.twinn2: Using generational CollectorTypeCMC GC.
+12-04 17:09:22.433 19878 19878 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-04 17:09:22.434 19878 19878 D ActivityThread: setConscryptValidator
+12-04 17:09:22.434 19878 19878 D ActivityThread: setConscryptValidator - put
+12-04 17:09:22.440 19878 19878 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-04 17:09:22.440 19878 19878 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-04 17:09:22.441 19878 19878 W shroyale.twinn2: Failed to find entry 'classes.dex': Entry not found
+12-04 17:09:22.442 19878 19878 W shroyale.twinn2: Failed to find entry 'classes.dex': Entry not found
+12-04 17:09:22.442 19878 19878 W shroyale.twinn2: Failed to find entry 'classes.dex': Entry not found
+12-04 17:09:22.444 19878 19878 W shroyale.twinn2: Failed to find entry 'classes.dex': Entry not found
+12-04 17:09:22.444 19878 19878 D nativeloader: Configuring clns-9 for other apk /data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/base.apk:/data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/split_config.arm64_v8a.apk:/data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/split_config.en.apk:/data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/split_config.xxhdpi.apk:/data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/split_install_time_asset_pack.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/lib/arm64:/data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/base.apk!/lib/arm64-v8a:/data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/split_config.arm64_v8a.apk!/
+12-04 17:09:22.450 19878 19878 D nativeloader: Load /data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/lib/arm64/libsupercell_clashroyale.so using class loader ns clns-9 (caller=/data/app/~~9CCr74EEqZkvmx0eOfrszg==/com.supercell.clashroyale.twinn2-e--d-FxLYPRjiidvY1HlCQ==/base.apk!classes2.dex): ok
+12-04 17:09:22.506 19878 19878 E Report  : Exiting:
+12-04 17:09:22.506 19878 19878 E Report  : gfsqezd.aj: 01
+12-04 17:09:22.506 19878 19878 E Report  : 	at gfsqezd.aa.a(SourceFile:199)
+12-04 17:09:22.506 19878 19878 E Report  : 	at gfsqezd.aa.b(SourceFile:0)
+12-04 17:09:22.506 19878 19878 E Report  : 	at java.lang.Runtime.nativeLoad(Native Method)
+12-04 17:09:22.506 19878 19878 E Report  : 	at java.lang.Runtime.loadLibrary0(Runtime.java:1110)
+12-04 17:09:22.506 19878 19878 E Report  : 	at java.lang.Runtime.loadLibrary0(Runtime.java:1035)
+12-04 17:09:22.506 19878 19878 E Report  : 	at java.lang.System.loadLibrary(System.java:1764)
+12-04 17:09:22.506 19878 19878 E Report  : 	at gfsqezd.o.a(SourceFile:2)
+12-04 17:09:22.506 19878 19878 E Report  : 	at gfsqezd.o.c(SourceFile:3)
+12-04 17:09:22.506 19878 19878 E Report  : 	at gfsqezd.o.a(SourceFile:29)
+12-04 17:09:22.506 19878 19878 E Report  : 	at gfsqezd.o.b(SourceFile:10)
+12-04 17:09:22.506 19878 19878 E Report  : 	at gfsqezd.o.<clinit>(SourceFile:2)
+12-04 17:09:22.506 19878 19878 E Report  : 	at androidx.core.app.CoreComponentFactory.<clinit>(r8-map-id-c9fe4c30cd1a684b1b11c6c4fbe1ffa75f60f36d940a0aae11e0343a3fe58a6f:0)
+12-04 17:09:22.506 19878 19878 E Report  : 	at java.lang.Class.newInstance(Native Method)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.LoadedApk.createAppFactory(LoadedApk.java:317)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.LoadedApk.createOrUpdateClassLoaderLocked(LoadedApk.java:1102)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.LoadedApk.getClassLoader(LoadedApk.java:1198)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.LoadedApk.getResourcesInner(LoadedApk.java:1578)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.LoadedApk.getResources(LoadedApk.java:1556)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.ContextImpl.createAppContext(ContextImpl.java:3770)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.ContextImpl.createAppContext(ContextImpl.java:3760)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8957)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3016)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.os.Handler.dispatchMessage(Handler.java:132)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.os.Looper.dispatchMessage(Looper.java:358)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.os.Looper.loopOnce(Looper.java:288)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.os.Looper.loop(Looper.java:392)
+12-04 17:09:22.506 19878 19878 E Report  : 	at android.app.ActivityThread.main(ActivityThread.java:10346)
+12-04 17:09:22.506 19878 19878 E Report  : 	at java.lang.reflect.Method.invoke(Native Method)
+12-04 17:09:22.506 19878 19878 E Report  : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:638)
+12-04 17:09:22.506 19878 19878 E Report  : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:972)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: FATAL EXCEPTION: main
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: Process: com.supercell.clashroyale.twinn2, PID: 19878
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: gfsqezd.aj: 01
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at gfsqezd.aa.a(SourceFile:199)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at gfsqezd.aa.b(SourceFile:0)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at java.lang.Runtime.nativeLoad(Native Method)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at java.lang.Runtime.loadLibrary0(Runtime.java:1110)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at java.lang.Runtime.loadLibrary0(Runtime.java:1035)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at java.lang.System.loadLibrary(System.java:1764)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at gfsqezd.o.a(SourceFile:2)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at gfsqezd.o.c(SourceFile:3)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at gfsqezd.o.a(SourceFile:29)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at gfsqezd.o.b(SourceFile:10)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at gfsqezd.o.<clinit>(SourceFile:2)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at androidx.core.app.CoreComponentFactory.<clinit>(r8-map-id-c9fe4c30cd1a684b1b11c6c4fbe1ffa75f60f36d940a0aae11e0343a3fe58a6f:0)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at java.lang.Class.newInstance(Native Method)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.LoadedApk.createAppFactory(LoadedApk.java:317)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.LoadedApk.createOrUpdateClassLoaderLocked(LoadedApk.java:1102)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.LoadedApk.getClassLoader(LoadedApk.java:1198)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.LoadedApk.getResourcesInner(LoadedApk.java:1578)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.LoadedApk.getResources(LoadedApk.java:1556)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.ContextImpl.createAppContext(ContextImpl.java:3770)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.ContextImpl.createAppContext(ContextImpl.java:3760)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8957)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3016)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:132)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.os.Looper.dispatchMessage(Looper.java:358)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:288)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:392)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:10346)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:638)
+12-04 17:09:22.506 19878 19878 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:972)
+12-04 17:09:27.506 19878 19878 F libc    : Fatal signal 6 (SIGABRT), code 0 (SI_USER) in tid 19878 (com.android.nfc), pid 19878 (com.android.nfc)
+12-04 17:09:27.531 19878 19878 F libc    : Crash due to signal: crash_dump helper failed to exec, or was killed
