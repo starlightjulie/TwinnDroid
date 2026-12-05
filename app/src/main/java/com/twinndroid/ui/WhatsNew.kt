@@ -62,6 +62,14 @@ internal fun boldLead(item: String): AnnotatedString {
     }
 }
 
+@Composable
+private fun WhatsNewItem(item: String) {
+    Row {
+        Text("•", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(end = 8.dp))
+        Text(boldLead(item), style = MaterialTheme.typography.bodyMedium)
+    }
+}
+
 /** The list of what changed in this version, shown under the build row while [expanded]. */
 @Composable
 fun WhatsNewSection(expanded: Boolean) {
@@ -72,6 +80,8 @@ fun WhatsNewSection(expanded: Boolean) {
         stringArrayResource(R.array.whats_new_fixed).toList(),
         stringArrayResource(R.array.whats_new_removed).toList(),
     )
+    // A patch release lists its own few items first, then the bigger release it builds on.
+    val latest = stringArrayResource(R.array.whats_new_latest).map { it.trim() }.filter { it.isNotEmpty() }
     Column {
         AnimatedVisibility(expanded) {
             Column(Modifier.padding(top = 8.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -79,6 +89,16 @@ fun WhatsNewSection(expanded: Boolean) {
                     stringResource(R.string.whats_new_title, BuildConfig.VERSION_NAME),
                     style = MaterialTheme.typography.titleSmall,
                 )
+                if (latest.isNotEmpty()) {
+                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        for (item in latest) WhatsNewItem(item)
+                    }
+                    Text(
+                        stringResource(R.string.whats_new_title, stringResource(R.string.whats_new_base_version)),
+                        style = MaterialTheme.typography.titleSmall,
+                        modifier = Modifier.padding(top = 6.dp),
+                    )
+                }
                 for (group in groups) {
                     val (label, color) = when (group.kind) {
                         WhatsNewKind.NEW -> R.string.whats_new_new to MaterialTheme.colorScheme.primary
@@ -88,12 +108,7 @@ fun WhatsNewSection(expanded: Boolean) {
                     }
                     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         Text(stringResource(label), style = MaterialTheme.typography.labelLarge, color = color)
-                        for (item in group.items) {
-                            Row {
-                                Text("•", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(end = 8.dp))
-                                Text(boldLead(item), style = MaterialTheme.typography.bodyMedium)
-                            }
-                        }
+                        for (item in group.items) WhatsNewItem(item)
                     }
                 }
                 TextButton(onClick = { context.openUrl(FULL_CHANGELOG_URL) }, contentPadding = TightButtonPadding) {

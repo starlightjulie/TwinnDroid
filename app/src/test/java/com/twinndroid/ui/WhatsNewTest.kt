@@ -47,7 +47,7 @@ class WhatsNewTest {
         var dir: File? = File(System.getProperty("user.dir") ?: ".").absoluteFile
         while (dir != null && !File(dir, "app/src/main/res/values/strings.xml").exists()) dir = dir.parentFile
         val res = File(requireNotNull(dir) { "repo root not found" }, "app/src/main/res")
-        val names = listOf("whats_new_added", "whats_new_changed", "whats_new_fixed", "whats_new_removed")
+        val names = listOf("whats_new_latest", "whats_new_added", "whats_new_changed", "whats_new_fixed", "whats_new_removed")
         val files = res.listFiles { f -> f.isDirectory && f.name.startsWith("values") }!!
             .map { File(it, "strings.xml") }.filter { it.exists() }
         for (file in files) {
