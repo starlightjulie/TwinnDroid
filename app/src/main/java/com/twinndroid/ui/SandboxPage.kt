@@ -51,6 +51,10 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Slider
@@ -537,26 +541,29 @@ private fun AddAppSheet(main: MainViewModel, hint: String = stringResource(R.str
     LaunchedEffect(Unit) { main.loadApps() }
     var showSystem by remember { mutableStateOf(false) }
     val apps = main.apps
-    ModalBottomSheet(onDismissRequest = onDismiss) {
-        Column(Modifier.padding(horizontal = 16.dp)) {
-            Text(stringResource(R.string.sandbox_add_app), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(horizontal = 8.dp))
-            Text(
-                hint,
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-            )
-            FilterChip(
-                selected = showSystem,
-                onClick = { showSystem = !showSystem },
-                label = { Text(stringResource(R.string.show_system_apps)) },
-                modifier = Modifier.padding(horizontal = 8.dp),
-            )
-        }
-        if (apps == null) {
-            Centered { CircularProgressIndicator() }
-        } else {
-            LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
+    // Opens at full height, and the title, hint and chip scroll with the list, so a swipe anywhere on it scrolls
+    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
+        LazyColumn(contentPadding = PaddingValues(bottom = 24.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())) {
+            item(key = "header") {
+                Column(Modifier.padding(horizontal = 16.dp)) {
+                    Text(stringResource(R.string.sandbox_add_app), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(horizontal = 8.dp))
+                    Text(
+                        hint,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+                    )
+                    FilterChip(
+                        selected = showSystem,
+                        onClick = { showSystem = !showSystem },
+                        label = { Text(stringResource(R.string.show_system_apps)) },
+                        modifier = Modifier.padding(horizontal = 8.dp),
+                    )
+                }
+            }
+            if (apps == null) {
+                item(key = "loading") { Centered { CircularProgressIndicator() } }
+            } else {
                 items(apps.filter { (showSystem || !it.isSystem) && it.packageName != main.getApplication<android.app.Application>().packageName }, key = { it.packageName }) { app ->
                     Row(
                         Modifier.fillMaxWidth().clickable { onPick(app) }.padding(horizontal = 24.dp, vertical = 10.dp),
