@@ -48,6 +48,20 @@ object ShizukuInstaller {
         svc.allowAppOp(packageName, op).startsWith("Success")
     }
 
+    /**
+     * Starts [component] (`package/.Activity`), waits [seconds] and reports whether it is still alive,
+     * with the filtered log. See [IShellService.testLaunch] for the output format.
+     */
+    suspend fun testLaunch(context: Context, component: String, seconds: Int = 6): String = withContext(Dispatchers.IO) {
+        val svc = service?.takeIf { it.asBinder().pingBinder() } ?: bind(context)
+        svc.testLaunch(component, seconds)
+    }
+
+    /** The shell service for other features, like Spaces. Throws if Shizuku isn't running or permitted. */
+    suspend fun shell(context: Context): IShellService = withContext(Dispatchers.IO) {
+        service?.takeIf { it.asBinder().pingBinder() } ?: bind(context)
+    }
+
     private suspend fun bind(context: Context): IShellService = withTimeout(15_000) {
         suspendCancellableCoroutine { cont ->
             val args = Shizuku.UserServiceArgs(ComponentName(context.packageName, ShellService::class.java.name))
