@@ -39,6 +39,7 @@ TwinnDroid does two separate things, and only one of them uses a work profile:
 ## What it does
 
 - **Sandboxes apps** in a separate space on your phone, with its own storage, accounts and contacts. It runs apps unchanged, so even ones that refuse to be cloned work in there, and it can hold as many clones as you like of any app that allows cloning
+- **Adds more spaces** on phones that allow it. Each one holds unchanged apps with their real names and their own data, so apps that refuse clones can still run more than once (needs Shizuku to set up)
 - **Hardens clones** so they can't see other apps or be reached by them, and can't be linked to your other clones
 - **Clones apps** you already have installed, or an `.apk` / `.apks` / `.xapk` / `.apkm` file
 - **Lets you rename them**, so you can tell "Discord" and "Discord (Alt)" apart
@@ -50,7 +51,9 @@ TwinnDroid does two separate things, and only one of them uses a work profile:
 - **Looks how you want**: 14 animated backgrounds, 12 theme presets with matching app icons, your own colours and saved themes, Material You, a frosted-glass header and more
 - **Backs everything up**, so you can move your clones and settings to a new phone
 - **Speaks your language**: 23 languages, including the 20 most spoken in the world, from **Settings → Language** (Arabic and Urdu get a proper right-to-left layout)
-- **Tells you when there's a new version** with a short pop-up and the release notes
+- **Tells you when there's a new version** with a short pop-up and the release notes, and can download and install it for you if you turn that on
+- **Tells you why a clone won't start**, by test-starting it and reading its log (needs Shizuku)
+- **Has a shortcut to report an issue**, which opens a GitHub issue form with the details already filled in
 
 ## Where to download
 
@@ -114,6 +117,45 @@ Things to know:
 - **Banking apps and developer options.** Some banking and payment apps won't run while developer options are on. That's one switch for the whole phone, so the sandbox can't hide it. Turn developer options off while you use those apps. Wireless debugging and Shizuku stop until you turn them back on.
 - **Switching from Shelter?** TwinnDroid does what Shelter does, and for apps that can be cloned it can also hold several copies of the same app, where Shelter is limited to one.
 
+## Spaces
+
+Android only allows one work profile, so there's only ever one sandbox. Spaces get around that on phones that allow it. A space is one of Android's **clone profiles**, the same thing phone makers use for "dual apps": a real separate Android user with its own app data.
+
+Apps go into a space unchanged. They keep their original name and signature, so apps that won't run as a clone, like ones that check their package name, work in a space. Each space has its own copy of every app you add, so you can be logged into a different account in each.
+
+How many you get is up to your phone. My Moto G allows 5, my S25 Ultra allows 1, and some phones allow none. TwinnDroid tells you when you've hit the limit.
+
+Setting up:
+
+1. Set up [Shizuku](#shizuku-optional-still-no-root) and authorize TwinnDroid.
+2. On the **Sandbox** tab, tap **New space**.
+3. Pick the space, tap **Add app**, and choose any app you have installed.
+
+Things to know:
+
+- **Shizuku is only needed to change things**: making or deleting a space, and adding or removing apps. Opening apps and home-screen shortcuts work without it, even after a restart.
+- **Photos and media are shared with your personal side.** That's how Android built clone profiles. App data, logins and settings are separate.
+- **Spaces don't show in your app drawer.** Open apps from the Sandbox tab, or add a home-screen shortcut. Launchers and shortcut apps also list them under **Sandbox app**.
+- **Delete spaces from TwinnDroid before uninstalling it.** Android hides clone profiles from Settings, so TwinnDroid is the easiest way to remove them. If you reinstall TwinnDroid, it finds its old spaces again once Shizuku is running.
+- **It's not the sandbox.** A space has no rules like blocking copy and paste, and no freezing. Use the sandbox when you want those.
+- **Install the original from the editor.** In the clone editor, **Install original into a space** puts an unchanged copy of the app in a space you pick, with fresh data. Handy for apps that refuse to be cloned.
+- **Pause a space.** **Pause until restart** stops everything running in a space. You can resume it any time. Both need Shizuku.
+- **Spaces are in backups.** Restoring a backup offers to recreate its spaces and add the apps that are installed on this phone. Their data and logins aren't in the backup, so they start fresh.
+
+## Why won't it start?
+
+If a clone closes straight away, open its **⋮** menu and tap **Why won't it start?**. After a build there's also a **Test launch** button. TwinnDroid starts the clone for a few seconds with Shizuku, reads the log lines about that app, and tells you in plain words why it closed: it checks its own signature, anti-tamper protection, something it needs is missing, or a permission was refused. It suggests what to try next, like a space or the sandbox. Without Shizuku it can't start the app, so it shows what the scan of the app found instead.
+
+## TwinnDroid Lab
+
+Lab is a separate, experimental companion app that runs apps inside itself, with no limit on how many. Releases usually carry two APKs, `TwinnDroid.apk` and `TwinnDroid_Lab.apk`, and Lab's APK is attached to the release it ships with (TwinnDroid-only patch releases don't have it). Lab is optional, and it's experimental, so you can ignore it and TwinnDroid works the same. Get it from the [releases page](../../releases), or tap **Get Lab** in TwinnDroid and it downloads it for you. **Open in Lab** on an app, or the Lab card in Settings, opens it, and TwinnDroid only tells Lab which app you picked.
+
+**Get Lab** uses the same switch as in-app updates (**Download and install updates in TwinnDroid** in Settings). When it's on, TwinnDroid downloads `TwinnDroid_Lab.apk` from this repo's releases, checks it's signed with Lab's own key, and then Android's installer asks you to confirm. When it's off, **Get Lab** just opens the releases page.
+
+**Play Protect will warn you about Lab.** Lab is built for an older version of Android (target SDK 28), because the engine it runs on needs that to run other apps inside itself. Play Protect flags any app built for a version more than two behind your phone's, so it'll say **Unsafe app blocked**. To install it anyway, tap **More details**, then **Install anyway**. The Get Lab dialog tells you this too.
+
+Be clear on what it is: apps inside Lab share one identity, so they can read each other's data. It's a convenience, not isolation. Use the sandbox or spaces when you need things kept apart.
+
 ## Hardened clones
 
 In the clone editor, **Sandbox and isolation** lets you harden a clone. This works on any phone, with or without the sandbox. Android enforces all of it, so it isn't something an app can get around:
@@ -134,6 +176,24 @@ Put the two together and you get a hardened clone inside the sandbox, which is a
 ## Updating TwinnDroid
 
 When a new version is out, TwinnDroid shows a pop-up when you open it with what's new. **Update now** takes you to the latest release here, and the new APK installs straight over your current one. You can turn the check off in **Settings → Updates**.
+
+You can also let TwinnDroid download the update itself. **Download and install updates in TwinnDroid** is off by default. When it's on, TwinnDroid only downloads the official `TwinnDroid.apk` from this repo's releases, checks it's signed with my key and is newer than your version, and then Android's installer asks you to confirm. If the check fails, nothing installs. On an unofficial build the switch stays off.
+
+## What's new
+
+In **Settings**, tap **See what's new** next to **Official build** to see what changed in the version you have: what's new, changed, fixed or removed. It stays there after updates, so you can read it any time. The full changelog is one tap away.
+
+## Hints
+
+On a fresh install, each screen shows a few short hints, pointing at the main things on it. Tap **Got it** or anywhere outside to move on, tap the highlighted button itself for a bit more detail, or tap **Skip hints** to turn them all off. To get them back, go to **Settings → Help and feedback → Show hints again**.
+
+## Opening animation
+
+When TwinnDroid starts, a short intro plays in your theme colours. Tap it to skip. Pick **Off**, **Fast** or **Default** in **Appearance** (under **Background & effects**) or on the main **Settings** screen. It doesn't play if you've turned animations off in Android, and it only plays when you open TwinnDroid from its icon, not when you come back from Recents, rotate the screen or use a shortcut.
+
+## Report an issue
+
+**Settings → Help and feedback** lets you report a bug, make a suggestion or flag an app that won't clone or run. A clone's warning card has a **Report this app** button too. TwinnDroid opens a GitHub issue form in your browser with the app, version and phone details already filled in. Nothing is sent by the app. You read it, change it and submit it on GitHub yourself.
 
 ## Updating clones
 
@@ -223,7 +283,7 @@ Other cloning apps run into the same limits.
 | Problem | Try this |
 |---|---|
 | "App not installed" or a conflict error | There's already a clone with that package signed by a different key. Uninstall the old clone and build again. |
-| Clone closes as soon as it opens | The app is probably protected against tampering. The editor shows a red warning for these, and they can't run as clones. See [Which apps work?](#which-apps-work) |
+| Clone closes as soon as it opens | The app is probably protected against tampering. The editor shows a red warning for these, and they can't run as clones. See [Which apps work?](#which-apps-work). Not sure? Tap **Why won't it start?** in its menu. |
 | Clone keeps asking for file access or "install apps" | Grant it from TwinnDroid: tap the **Needs … · tap to grant** line on the clone. See [Clones that ask for special permissions](#clones-that-ask-for-special-permissions). |
 | Clone stuck on its loading screen | Rebuild it with **⋮ → Rebuild & reinstall**. If it still hangs, open an issue with the app name and version. |
 | Shizuku says "not running" | Start Shizuku again (it's needed after every restart) and reopen TwinnDroid. |

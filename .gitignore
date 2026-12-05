@@ -11,3 +11,4 @@ dist/
 *.keystore
 *.jks
 keystore.properties
+.cxx/
