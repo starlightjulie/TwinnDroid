@@ -2,6 +2,11 @@
 <!-- Cantonese (Hong Kong) translation. -->
 <resources>
     <string name="channel_updates">分身更新</string>
+    <string name="channel_app_updates">TwinnDroid 更新</string>
+    <string name="update_notice_title">TwinnDroid %1$s 出咗</string>
+    <string name="update_notice_text">㩒一下睇有咩新嘢同更新。</string>
+    <string name="clone_update_one">有分身 更新</string>
+    <string name="clone_update_many">可用嘅分身 更新：%1$d 個</string>
     <string name="ok">好</string>
     <string name="back">返回</string>
     <string name="cancel">取消</string>
@@ -589,6 +594,12 @@
     <string name="whats_new_fixed_h">修正</string>
     <string name="whats_new_removed_h">移除</string>
     <string name="whats_new_full">完整更新日誌</string>
+    <string-array name="whats_new_latest">
+        <item>更輕嘅空間：新空間唔會再自帶每個內置 App 嘅副本，例如 YouTube、相機同相簿。舊空間可以喺空間選單用移除多餘 App。</item>
+        <item>更新提示：如果 TwinnDroid 冇設定自己下載更新，有新版本嗰陣會發一個通知。</item>
+        <item>加 App 列表：喺沙盒入面而家喺任何位置都可以捲動，唔止一部分。</item>
+        <item>分身 更新通知而家用你嘅語言。</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>空間：喺容許嘅手機上，沙盒分頁可以建立額外嘅空間。應用程式原樣放入，並帶住自己嘅資料，所以唔肯俾人複製嘅應用程式都可以執行多次。</item>
         <item>空間應用程式嘅捷徑：可以喺應用程式選單加入，或者喺啟動器嘅沙盒應用程式下面搵到。</item>

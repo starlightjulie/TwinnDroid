@@ -2,6 +2,11 @@
 <!-- Arabic translation. -->
 <resources>
     <string name="channel_updates">تحديثات النسخ</string>
+    <string name="channel_app_updates">تحديثات TwinnDroid</string>
+    <string name="update_notice_title">صدر TwinnDroid %1$s</string>
+    <string name="update_notice_text">انقر لمعرفة الجديد والتحديث.</string>
+    <string name="clone_update_one">يتوفر تحديث لنسخة</string>
+    <string name="clone_update_many">تحديثات النسخ المتوفرة: %1$d</string>
     <string name="ok">حسنًا</string>
     <string name="back">رجوع</string>
     <string name="cancel">إلغاء</string>
@@ -609,6 +614,12 @@
     <string name="whats_new_fixed_h">أُصلح</string>
     <string name="whats_new_removed_h">أُزيل</string>
     <string name="whats_new_full">سجل التغييرات الكامل</string>
+    <string-array name="whats_new_latest">
+        <item>مساحات أخف: لم تعد المساحات الجديدة تأتي بنسخة من كل تطبيق مدمج مثل YouTube والكاميرا والمعرض. للمساحات الأقدم، استخدم إزالة التطبيقات الإضافية في قائمة المساحة.</item>
+        <item>تنبيه التحديث: إذا لم يكن TwinnDroid مضبوطًا على تنزيل التحديثات بنفسه، فسيرسل إشعارًا واحدًا عند صدور إصدار جديد.</item>
+        <item>قائمة إضافة تطبيق: في وضع الحماية أصبحت تتمرر من أي مكان فيها، لا من جزء واحد فقط.</item>
+        <item>أصبحت إشعارات تحديث النسخ بلغتك.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>المساحات: يمكن لتبويب مساحة العزل إنشاء مساحات إضافية على الهواتف التي تسمح بذلك. تدخل التطبيقات دون تعديل ببياناتها الخاصة، فيمكن للتطبيقات التي ترفض النسخ أن تعمل أكثر من مرة.</item>
         <item>اختصارات لتطبيقات المساحات: أضف اختصارًا من قائمة التطبيق، أو من مشغّلك تحت تطبيق في مساحة العزل.</item>

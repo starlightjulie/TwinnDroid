@@ -2,6 +2,11 @@
 <!-- Vietnamese translation. -->
 <resources>
     <string name="channel_updates">Cập nhật bản sao</string>
+    <string name="channel_app_updates">Bản cập nhật TwinnDroid</string>
+    <string name="update_notice_title">Đã có TwinnDroid %1$s</string>
+    <string name="update_notice_text">Chạm để xem có gì mới và cập nhật.</string>
+    <string name="clone_update_one">Có bản cập nhật cho bản sao</string>
+    <string name="clone_update_many">Bản cập nhật bản sao: %1$d</string>
     <string name="ok">OK</string>
     <string name="back">Quay lại</string>
     <string name="cancel">Hủy</string>
@@ -589,6 +594,12 @@
     <string name="whats_new_fixed_h">Đã sửa</string>
     <string name="whats_new_removed_h">Đã gỡ</string>
     <string name="whats_new_full">Nhật ký thay đổi đầy đủ</string>
+    <string-array name="whats_new_latest">
+        <item>Không gian gọn hơn: không gian mới không còn kèm bản sao của mọi ứng dụng có sẵn như YouTube, Máy ảnh và Thư viện. Với không gian cũ, dùng Gỡ ứng dụng thừa trong menu của không gian.</item>
+        <item>Thông báo cập nhật: nếu TwinnDroid không được đặt để tự tải bản cập nhật, nó gửi một thông báo khi có phiên bản mới.</item>
+        <item>Danh sách Thêm ứng dụng: trong sandbox giờ cuộn được từ bất kỳ chỗ nào, không chỉ một phần.</item>
+        <item>Thông báo cập nhật bản sao giờ hiện bằng ngôn ngữ của bạn.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Không gian: tab Sandbox có thể tạo thêm không gian trên điện thoại cho phép. Ứng dụng vào nguyên bản cùng dữ liệu riêng, nên các ứng dụng từ chối bản sao vẫn chạy được nhiều lần.</item>
         <item>Lối tắt đến ứng dụng trong không gian: thêm từ menu của ứng dụng, hoặc từ launcher của bạn ở mục Ứng dụng trong sandbox.</item>

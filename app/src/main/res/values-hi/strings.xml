@@ -2,6 +2,11 @@
 <!-- Hindi translation. -->
 <resources>
     <string name="channel_updates">क्लोन अपडेट</string>
+    <string name="channel_app_updates">TwinnDroid अपडेट</string>
+    <string name="update_notice_title">TwinnDroid %1$s आ गया है</string>
+    <string name="update_notice_text">नया क्या है देखने और अपडेट करने के लिए टैप करें।</string>
+    <string name="clone_update_one">क्लोन अपडेट उपलब्ध है</string>
+    <string name="clone_update_many">उपलब्ध क्लोन अपडेट: %1$d</string>
     <string name="ok">ठीक है</string>
     <string name="back">वापस</string>
     <string name="cancel">रद्द करें</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">ठीक किया गया</string>
     <string name="whats_new_removed_h">हटाया गया</string>
     <string name="whats_new_full">पूरा चेंजलॉग</string>
+    <string-array name="whats_new_latest">
+        <item>हल्के स्पेस: नए स्पेस में अब YouTube, कैमरा और गैलरी जैसे हर पहले से मौजूद ऐप की कॉपी नहीं आती। पुराने स्पेस के लिए, स्पेस के मेन्यू में अतिरिक्त ऐप हटाएँ इस्तेमाल करें।</item>
+        <item>अपडेट सूचना: अगर TwinnDroid खुद अपडेट डाउनलोड करने के लिए सेट नहीं है, तो नया वर्शन आने पर यह एक सूचना भेजता है।</item>
+        <item>ऐप जोड़ें सूची: सैंडबॉक्स में अब यह कहीं से भी स्क्रॉल होती है, सिर्फ़ एक हिस्से से नहीं।</item>
+        <item>क्लोन अपडेट की सूचनाएँ अब आपकी भाषा में हैं।</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>स्पेस: जिन फ़ोन में इजाज़त है, उनमें सैंडबॉक्स टैब अतिरिक्त स्पेस बना सकता है। ऐप बिना बदले अपने डेटा के साथ जाते हैं, इसलिए क्लोन से मना करने वाले ऐप भी एक से ज़्यादा बार चल सकते हैं।</item>
         <item>स्पेस के ऐप के शॉर्टकट: ऐप के मेनू से जोड़ें, या अपने लॉन्चर में सैंडबॉक्स ऐप के नीचे से।</item>

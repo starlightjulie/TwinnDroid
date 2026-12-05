@@ -2,6 +2,11 @@
 <!-- Marathi translation. -->
 <resources>
     <string name="channel_updates">क्लोन अपडेट</string>
+    <string name="channel_app_updates">TwinnDroid अपडेट</string>
+    <string name="update_notice_title">TwinnDroid %1$s आले आहे</string>
+    <string name="update_notice_text">नवीन काय आहे पाहण्यासाठी आणि अपडेट करण्यासाठी टॅप करा.</string>
+    <string name="clone_update_one">क्लोन अपडेट उपलब्ध आहे</string>
+    <string name="clone_update_many">उपलब्ध क्लोन अपडेट: %1$d</string>
     <string name="ok">ठीक आहे</string>
     <string name="back">मागे</string>
     <string name="cancel">रद्द करा</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">दुरुस्त केलेले</string>
     <string name="whats_new_removed_h">काढलेले</string>
     <string name="whats_new_full">संपूर्ण चेंजलॉग</string>
+    <string-array name="whats_new_latest">
+        <item>हलके स्पेस: नवीन स्पेसमध्ये आता YouTube, कॅमेरा आणि गॅलरीसारख्या प्रत्येक आधीपासूनच्या अ‍ॅपची प्रत येत नाही. जुन्या स्पेससाठी, स्पेसच्या मेनूमधील जास्तीचे अ‍ॅप काढा वापरा.</item>
+        <item>अपडेट सूचना: TwinnDroid स्वतः अपडेट डाउनलोड करण्यासाठी सेट नसेल, तर नवीन आवृत्ती आल्यावर ते एक सूचना पाठवते.</item>
+        <item>अ‍ॅप जोडा यादी: सँडबॉक्समध्ये आता ती कुठूनही स्क्रोल होते, फक्त एका भागातून नाही.</item>
+        <item>क्लोन अपडेटच्या सूचना आता तुमच्या भाषेत आहेत.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>स्पेस: परवानगी देणाऱ्या फोनवर सँडबॉक्स टॅब अतिरिक्त स्पेस बनवू शकतो. ॲप्स न बदलता स्वतःच्या डेटासह जातात, त्यामुळे क्लोनला नकार देणारे ॲप्सही एकापेक्षा जास्त वेळा चालू शकतात.</item>
         <item>स्पेसमधील ॲप्ससाठी शॉर्टकट: ॲपच्या मेनूमधून जोडा, किंवा तुमच्या लाँचरमध्ये सँडबॉक्स ॲप खाली.</item>

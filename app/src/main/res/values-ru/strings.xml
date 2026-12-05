@@ -2,6 +2,11 @@
 <!-- Russian translation. -->
 <resources>
     <string name="channel_updates">Обновления клонов</string>
+    <string name="channel_app_updates">Обновления TwinnDroid</string>
+    <string name="update_notice_title">Вышел TwinnDroid %1$s</string>
+    <string name="update_notice_text">Нажмите, чтобы посмотреть, что нового, и обновить.</string>
+    <string name="clone_update_one">Доступно обновление клона</string>
+    <string name="clone_update_many">Доступно обновлений клонов: %1$d</string>
     <string name="ok">ОК</string>
     <string name="back">Назад</string>
     <string name="cancel">Отмена</string>
@@ -601,6 +606,12 @@
     <string name="whats_new_fixed_h">Исправлено</string>
     <string name="whats_new_removed_h">Удалено</string>
     <string name="whats_new_full">Полный список изменений</string>
+    <string-array name="whats_new_latest">
+        <item>Лёгкие пространства: новые пространства больше не получают копию каждого встроенного приложения вроде YouTube, Камеры и Галереи. Для старых пространств есть «Убрать лишние приложения» в меню пространства.</item>
+        <item>Уведомление об обновлении: если TwinnDroid не настроен скачивать обновления сам, он присылает одно уведомление, когда выходит новая версия.</item>
+        <item>Список «Добавить приложение»: в песочнице он теперь прокручивается из любого места, а не только в одной части.</item>
+        <item>Уведомления об обновлении клонов теперь на вашем языке.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Пространства: вкладка «Песочница» может создавать дополнительные пространства на телефонах, где это разрешено. Приложения попадают туда без изменений и со своими данными, так что приложения, отказывающиеся работать как клоны, всё равно можно запускать несколько раз.</item>
         <item>Ярлыки на приложения из пространств: добавьте ярлык из меню приложения или найдите его в лаунчере в разделе «Приложение из песочницы».</item>

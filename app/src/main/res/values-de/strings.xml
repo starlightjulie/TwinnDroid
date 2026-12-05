@@ -2,6 +2,11 @@
 <!-- German translation. -->
 <resources>
     <string name="channel_updates">Klon-Updates</string>
+    <string name="channel_app_updates">TwinnDroid-Updates</string>
+    <string name="update_notice_title">TwinnDroid %1$s ist da</string>
+    <string name="update_notice_text">Tippe, um zu sehen, was neu ist, und zu aktualisieren.</string>
+    <string name="clone_update_one">Klon-Update verfügbar</string>
+    <string name="clone_update_many">Klon-Updates verfügbar: %1$d</string>
     <string name="ok">OK</string>
     <string name="back">Zurück</string>
     <string name="cancel">Abbrechen</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">Behoben</string>
     <string name="whats_new_removed_h">Entfernt</string>
     <string name="whats_new_full">Vollständiges Changelog</string>
+    <string-array name="whats_new_latest">
+        <item>Schlankere Bereiche: Neue Bereiche bekommen keine Kopie jeder vorinstallierten App mehr, etwa YouTube, Kamera und Galerie. Für ältere Bereiche gibt es Zusätzliche Apps entfernen im Menü des Bereichs.</item>
+        <item>Update-Hinweis: Wenn TwinnDroid Updates nicht selbst herunterlädt, schickt es eine Benachrichtigung, sobald eine neue Version da ist.</item>
+        <item>App-hinzufügen-Liste: In der Sandbox scrollt sie jetzt von überall aus, nicht nur in einem Teil.</item>
+        <item>Benachrichtigungen zu Klon-Updates sind jetzt in deiner Sprache.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Bereiche: Der Sandbox-Tab kann auf Handys, die es erlauben, zusätzliche Bereiche anlegen. Apps kommen unverändert mit eigenen Daten hinein, sodass auch Apps, die Klone ablehnen, mehrfach laufen können.</item>
         <item>Verknüpfungen zu Bereichs-Apps: Füge eine über das Menü der App hinzu, oder such sie in deinem Launcher unter Sandbox-App.</item>

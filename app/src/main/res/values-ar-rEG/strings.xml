@@ -2,6 +2,11 @@
 <!-- Egyptian Arabic translation. -->
 <resources>
     <string name="channel_updates">تحديثات النسخ</string>
+    <string name="channel_app_updates">تحديثات TwinnDroid</string>
+    <string name="update_notice_title">TwinnDroid %1$s نزل</string>
+    <string name="update_notice_text">دوس علشان تشوف الجديد وتحدّث.</string>
+    <string name="clone_update_one">فيه تحديث لنسخة</string>
+    <string name="clone_update_many">تحديثات النسخ المتاحة: %1$d</string>
     <string name="ok">تمام</string>
     <string name="back">رجوع</string>
     <string name="cancel">إلغاء</string>
@@ -609,6 +614,12 @@
     <string name="whats_new_fixed_h">اتصلّح</string>
     <string name="whats_new_removed_h">اتشال</string>
     <string name="whats_new_full">سجل التغييرات الكامل</string>
+    <string-array name="whats_new_latest">
+        <item>مساحات أخف: المساحات الجديدة مبقتش بتيجي بنسخة من كل تطبيق متسطب زي YouTube والكاميرا والمعرض. للمساحات القديمة، استخدم شيل التطبيقات الزيادة من قايمة المساحة.</item>
+        <item>تنبيه التحديث: لو TwinnDroid مش مظبوط إنه ينزّل التحديثات بنفسه، هيبعت إشعار واحد لما إصدار جديد ينزل.</item>
+        <item>قايمة ضيف تطبيق: في الساندبوكس بقت بتسكرول من أي حتة فيها، مش من جزء واحد بس.</item>
+        <item>إشعارات تحديث النسخ بقت بلغتك.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>المساحات: تبويب مساحة العزل يقدر يعمل مساحات زيادة على الموبايلات اللي بتسمح بكده. التطبيقات بتدخل من غير تعديل وببياناتها الخاصة، فالتطبيقات اللي بترفض النسخ تقدر تشتغل أكتر من مرة.</item>
         <item>اختصارات لتطبيقات المساحات: ضيف واحد من قايمة التطبيق، أو من اللانشر تحت تطبيق في مساحة العزل.</item>

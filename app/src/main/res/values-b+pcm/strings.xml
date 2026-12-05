@@ -2,6 +2,11 @@
 <!-- Nigerian Pidgin translation. -->
 <resources>
     <string name="channel_updates">Clone updates</string>
+    <string name="channel_app_updates">TwinnDroid updates</string>
+    <string name="update_notice_title">TwinnDroid %1$s don comot</string>
+    <string name="update_notice_text">Tap am to see wetin new and update.</string>
+    <string name="clone_update_one">Clone update dey</string>
+    <string name="clone_update_many">Clone updates wey dey: %1$d</string>
     <string name="ok">OK</string>
     <string name="back">Go back</string>
     <string name="cancel">Cancel am</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">Fixed</string>
     <string name="whats_new_removed_h">Removed</string>
     <string name="whats_new_full">Full changelog</string>
+    <string-array name="whats_new_latest">
+        <item>Lighter spaces: new spaces no dey come with copy of every built-in app again, like YouTube, Camera and Gallery. For old spaces, use Comot extra apps for di space menu.</item>
+        <item>Update ping: if TwinnDroid no dey set to download updates by itself, e go send one notification when new version comot.</item>
+        <item>Add app list: for di sandbox, e dey scroll from anywhere on top am now, no be only one part.</item>
+        <item>Clone update notifications dey for your language now.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Spaces: the Sandbox tab fit make extra spaces for phones wey allow am. Apps dey enter as dem be with their own data, so apps wey refuse clone fit still run more than once.</item>
         <item>Shortcuts to space apps: add one from the app menu, or from your launcher under Sandbox app.</item>

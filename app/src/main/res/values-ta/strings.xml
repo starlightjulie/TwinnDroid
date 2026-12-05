@@ -2,6 +2,11 @@
 <!-- Tamil translation. -->
 <resources>
     <string name="channel_updates">குளோன் புதுப்பிப்புகள்</string>
+    <string name="channel_app_updates">TwinnDroid புதுப்பிப்புகள்</string>
+    <string name="update_notice_title">TwinnDroid %1$s வெளியானது</string>
+    <string name="update_notice_text">புதியவற்றைப் பார்த்துப் புதுப்பிக்கத் தட்டவும்.</string>
+    <string name="clone_update_one">குளோன் புதுப்பிப்பு உள்ளது</string>
+    <string name="clone_update_many">உள்ள குளோன் புதுப்பிப்புகள்: %1$d</string>
     <string name="ok">சரி</string>
     <string name="back">பின்செல்</string>
     <string name="cancel">ரத்துசெய்</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">சரிசெய்யப்பட்டது</string>
     <string name="whats_new_removed_h">நீக்கப்பட்டது</string>
     <string name="whats_new_full">முழு மாற்றப் பதிவு</string>
+    <string-array name="whats_new_latest">
+        <item>இலகுவான ஸ்பேஸ்கள்: புதிய ஸ்பேஸ்களில் YouTube, கேமரா, கேலரி போன்ற ஒவ்வொரு உள்ளமைந்த ஆப்ஸின் நகலும் இனி வராது. பழைய ஸ்பேஸ்களுக்கு, ஸ்பேஸின் மெனுவில் கூடுதல் ஆப்ஸை அகற்று என்பதைப் பயன்படுத்தவும்.</item>
+        <item>புதுப்பிப்பு அறிவிப்பு: TwinnDroid தானே புதுப்பிப்புகளைப் பதிவிறக்க அமைக்கப்படவில்லை என்றால், புதிய பதிப்பு வரும்போது ஒரு அறிவிப்பை அனுப்பும்.</item>
+        <item>ஆப்ஸைச் சேர் பட்டியல்: சாண்ட்பாக்ஸில் இப்போது ஒரு பகுதியில் மட்டுமல்ல, எங்கிருந்தும் ஸ்க்ரோல் ஆகும்.</item>
+        <item>குளோன் புதுப்பிப்பு அறிவிப்புகள் இப்போது உங்கள் மொழியில் உள்ளன.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>ஸ்பேஸ்கள்: அனுமதிக்கும் ஃபோன்களில் சாண்ட்பாக்ஸ் தாவல் கூடுதல் ஸ்பேஸ்களை உருவாக்கலாம். ஆப்கள் மாற்றப்படாமல் தங்கள் சொந்த தரவுடன் உள்ளே செல்லும், அதனால் குளோனை மறுக்கும் ஆப்களும் ஒன்றுக்கு மேற்பட்ட முறை இயங்கலாம்.</item>
         <item>ஸ்பேஸ் ஆப்களுக்கான குறுக்குவழிகள்: ஆப்பின் மெனுவிலிருந்து சேர்க்கலாம், அல்லது உங்கள் லாஞ்சரில் சாண்ட்பாக்ஸ் ஆப் என்பதன் கீழிருந்து.</item>

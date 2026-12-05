@@ -2,6 +2,11 @@
 <!-- Brazilian Portuguese translation. -->
 <resources>
     <string name="channel_updates">Atualizações de clones</string>
+    <string name="channel_app_updates">Atualizações do TwinnDroid</string>
+    <string name="update_notice_title">Saiu o TwinnDroid %1$s</string>
+    <string name="update_notice_text">Toque para ver as novidades e atualizar.</string>
+    <string name="clone_update_one">Atualização de clone disponível</string>
+    <string name="clone_update_many">Atualizações de clones disponíveis: %1$d</string>
     <string name="ok">OK</string>
     <string name="back">Voltar</string>
     <string name="cancel">Cancelar</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">Corrigido</string>
     <string name="whats_new_removed_h">Removido</string>
     <string name="whats_new_full">Changelog completo</string>
+    <string-array name="whats_new_latest">
+        <item>Espaços mais leves: os espaços novos não vêm mais com uma cópia de cada app pré-instalado, como YouTube, Câmera e Galeria. Para espaços antigos, use Remover apps extras no menu do espaço.</item>
+        <item>Aviso de atualização: se o TwinnDroid não estiver configurado para baixar as atualizações sozinho, ele envia uma notificação quando sai uma versão nova.</item>
+        <item>Lista Adicionar app: no sandbox, agora rola de qualquer lugar, não só de uma parte.</item>
+        <item>As notificações de atualização de clones agora estão no seu idioma.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Espaços: a aba Sandbox pode criar espaços extras em celulares que permitem. Os apps entram sem alterações e com dados próprios, então apps que recusam clones ainda podem rodar mais de uma vez.</item>
         <item>Atalhos para apps de espaços: adicione um pelo menu do app ou pelo seu launcher em App do sandbox.</item>

@@ -2,6 +2,11 @@
 <!-- Japanese translation. -->
 <resources>
     <string name="channel_updates">クローンの更新</string>
+    <string name="channel_app_updates">TwinnDroid の更新</string>
+    <string name="update_notice_title">TwinnDroid %1$s が出ました</string>
+    <string name="update_notice_text">タップして新機能を見て更新します。</string>
+    <string name="clone_update_one">クローンの更新があります</string>
+    <string name="clone_update_many">クローンの更新: %1$d 件</string>
     <string name="ok">OK</string>
     <string name="back">戻る</string>
     <string name="cancel">キャンセル</string>
@@ -589,6 +594,12 @@
     <string name="whats_new_fixed_h">修正</string>
     <string name="whats_new_removed_h">削除</string>
     <string name="whats_new_full">変更履歴の全文</string>
+    <string-array name="whats_new_latest">
+        <item>軽くなったスペース：新しいスペースに YouTube、カメラ、ギャラリーなどのプリインストールアプリのコピーが入らなくなりました。前からあるスペースでは、スペースのメニューの「余分なアプリを削除」を使ってください。</item>
+        <item>更新の通知：TwinnDroid が更新を自分でダウンロードする設定でなければ、新しいバージョンが出たときに通知を1回送ります。</item>
+        <item>アプリを追加の一覧：サンドボックスで、一部分だけでなくどこからでもスクロールできるようになりました。</item>
+        <item>クローンの更新通知がお使いの言語で表示されるようになりました。</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>スペース：対応するスマホでは、サンドボックスタブで追加のスペースを作れます。アプリは変更されず、専用のデータで入るので、クローンを拒否するアプリも複数回実行できます。</item>
         <item>スペースのアプリへのショートカット：アプリのメニューから追加するか、ランチャーのサンドボックスのアプリから追加できます。</item>

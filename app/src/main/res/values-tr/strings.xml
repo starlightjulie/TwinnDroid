@@ -2,6 +2,11 @@
 <!-- Turkish translation. -->
 <resources>
     <string name="channel_updates">Klon güncellemeleri</string>
+    <string name="channel_app_updates">TwinnDroid güncellemeleri</string>
+    <string name="update_notice_title">TwinnDroid %1$s çıktı</string>
+    <string name="update_notice_text">Yenilikleri görmek ve güncellemek için dokun.</string>
+    <string name="clone_update_one">Klon güncellemesi var</string>
+    <string name="clone_update_many">Mevcut klon güncellemeleri: %1$d</string>
     <string name="ok">Tamam</string>
     <string name="back">Geri</string>
     <string name="cancel">İptal</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">Düzeltildi</string>
     <string name="whats_new_removed_h">Kaldırıldı</string>
     <string name="whats_new_full">Tam değişiklik günlüğü</string>
+    <string-array name="whats_new_latest">
+        <item>Daha hafif alanlar: Yeni alanlar artık YouTube, Kamera ve Galeri gibi her yerleşik uygulamanın bir kopyasıyla gelmiyor. Eski alanlar için alanın menüsündeki Fazla uygulamaları kaldır\'ı kullan.</item>
+        <item>Güncelleme bildirimi: TwinnDroid güncellemeleri kendisi indirecek şekilde ayarlı değilse, yeni sürüm çıktığında bir bildirim gönderir.</item>
+        <item>Uygulama ekle listesi: Sandbox\'ta artık yalnızca bir kısmından değil, her yerinden kayıyor.</item>
+        <item>Klon güncelleme bildirimleri artık senin dilinde.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Alanlar: Korumalı alan sekmesi, izin veren telefonlarda ek alanlar oluşturabilir. Uygulamalar kendi verileriyle ve değiştirilmeden girer, böylece klonu reddeden uygulamalar da birden fazla kez çalışabilir.</item>
         <item>Alan uygulamalarına kısayollar: uygulamanın menüsünden ekle ya da başlatıcında Korumalı alan uygulaması altından bul.</item>

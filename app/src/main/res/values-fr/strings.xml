@@ -2,6 +2,11 @@
 <!-- French translation. -->
 <resources>
     <string name="channel_updates">Mises à jour des clones</string>
+    <string name="channel_app_updates">Mises à jour de TwinnDroid</string>
+    <string name="update_notice_title">TwinnDroid %1$s est sorti</string>
+    <string name="update_notice_text">Touchez pour voir les nouveautés et mettre à jour.</string>
+    <string name="clone_update_one">Mise à jour de clone disponible</string>
+    <string name="clone_update_many">Mises à jour de clones disponibles : %1$d</string>
     <string name="ok">OK</string>
     <string name="back">Retour</string>
     <string name="cancel">Annuler</string>
@@ -597,6 +602,12 @@
     <string name="whats_new_fixed_h">Corrigé</string>
     <string name="whats_new_removed_h">Retiré</string>
     <string name="whats_new_full">Journal complet des modifications</string>
+    <string-array name="whats_new_latest">
+        <item>Espaces plus légers : les nouveaux espaces ne reçoivent plus une copie de chaque app préinstallée, comme YouTube, Appareil photo et Galerie. Pour les espaces plus anciens, utilisez Retirer les apps en trop dans le menu de l\'espace.</item>
+        <item>Alerte de mise à jour : si TwinnDroid n\'est pas réglé pour télécharger les mises à jour lui-même, il envoie une notification quand une nouvelle version sort.</item>
+        <item>Liste Ajouter une app : dans le bac à sable, elle défile maintenant depuis n\'importe où, pas seulement depuis une partie.</item>
+        <item>Les notifications de mise à jour des clones sont maintenant dans votre langue.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Espaces : l\'onglet Bac à sable peut créer des espaces supplémentaires sur les téléphones qui le permettent. Les apps y entrent telles quelles avec leurs propres données, donc les apps qui refusent les clones peuvent tourner plusieurs fois.</item>
         <item>Raccourcis vers les apps d\'un espace : ajoutez-en un depuis le menu de l\'app, ou depuis votre lanceur sous App du bac à sable.</item>

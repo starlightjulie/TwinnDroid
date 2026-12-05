@@ -3,6 +3,11 @@
 <resources>
     <string name="app_name" translatable="false">TwinnDroid</string>
     <string name="channel_updates">Clone updates</string>
+    <string name="channel_app_updates">TwinnDroid updates</string>
+    <string name="update_notice_title">TwinnDroid %1$s is out</string>
+    <string name="update_notice_text">Tap to see what\'s new and update.</string>
+    <string name="clone_update_one">Clone update available</string>
+    <string name="clone_update_many">Clone updates available: %1$d</string>
     <string name="ok">OK</string>
     <string name="back">Back</string>
     <string name="cancel">Cancel</string>
@@ -610,7 +615,16 @@
     <string name="whats_new_fixed_h">Fixed</string>
     <string name="whats_new_removed_h">Removed</string>
     <string name="whats_new_full">Full changelog</string>
-    <!-- Refresh these four arrays from the CHANGELOG for every version, in all 23 languages. -->
+    <!-- A patch release (like 3.0.1) puts its own items in whats_new_latest, shown first, and leaves the four
+         arrays below as the release it builds on (whats_new_base_version). A bigger release empties
+         whats_new_latest and refreshes the four arrays from the CHANGELOG. All in 23 languages. -->
+    <string name="whats_new_base_version" translatable="false">3.0.0</string>
+    <string-array name="whats_new_latest">
+        <item>Leaner spaces: new spaces no longer come with a copy of every built-in app, like YouTube, Camera and Gallery. For older spaces, use Remove extra apps in the space\'s menu.</item>
+        <item>Update ping: if TwinnDroid isn\'t set to download updates itself, it sends one notification when a new version is out.</item>
+        <item>Add app list: in the sandbox it now scrolls from anywhere on it, not just one part.</item>
+        <item>Clone update notifications are now in your language.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Spaces: the Sandbox tab can make extra spaces on phones that allow it. Apps go in unchanged with their own data, so apps that refuse clones can still run more than once.</item>
         <item>Shortcuts to space apps: add one from the app\'s menu, or from your launcher under Sandbox app.</item>

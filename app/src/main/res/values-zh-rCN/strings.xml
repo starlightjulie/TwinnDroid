@@ -2,6 +2,11 @@
 <!-- Simplified Chinese translation. -->
 <resources>
     <string name="channel_updates">分身更新</string>
+    <string name="channel_app_updates">TwinnDroid 更新</string>
+    <string name="update_notice_title">TwinnDroid %1$s 已发布</string>
+    <string name="update_notice_text">点按查看新内容并更新。</string>
+    <string name="clone_update_one">有分身更新</string>
+    <string name="clone_update_many">可用的分身更新：%1$d 个</string>
     <string name="ok">确定</string>
     <string name="back">返回</string>
     <string name="cancel">取消</string>
@@ -589,6 +594,12 @@
     <string name="whats_new_fixed_h">修复</string>
     <string name="whats_new_removed_h">移除</string>
     <string name="whats_new_full">完整更新日志</string>
+    <string-array name="whats_new_latest">
+        <item>更轻的空间：新空间不再自带每个预装应用的副本，比如 YouTube、相机和图库。对于以前的空间，请在空间菜单中使用移除多余应用。</item>
+        <item>更新提醒：如果 TwinnDroid 没有设置为自己下载更新，新版本发布时它会发送一条通知。</item>
+        <item>添加应用列表：在沙盒中现在可以从任何位置滚动，而不只是某一部分。</item>
+        <item>分身更新通知现在使用你的语言。</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>空间：在允许的手机上，沙盒标签页可以创建额外的空间。应用原样放入并带有自己的数据，所以拒绝分身的应用也能多次运行。</item>
         <item>空间应用的快捷方式：可以从应用菜单添加，也可以在启动器的沙盒应用下找到。</item>

@@ -2,6 +2,11 @@
 <!-- Italian translation. -->
 <resources>
     <string name="channel_updates">Aggiornamenti dei cloni</string>
+    <string name="channel_app_updates">Aggiornamenti di TwinnDroid</string>
+    <string name="update_notice_title">È uscito TwinnDroid %1$s</string>
+    <string name="update_notice_text">Tocca per vedere le novità e aggiornare.</string>
+    <string name="clone_update_one">Aggiornamento del clone disponibile</string>
+    <string name="clone_update_many">Aggiornamenti dei cloni disponibili: %1$d</string>
     <string name="ok">OK</string>
     <string name="back">Indietro</string>
     <string name="cancel">Annulla</string>
@@ -597,6 +602,12 @@
     <string name="whats_new_fixed_h">Corretto</string>
     <string name="whats_new_removed_h">Rimosso</string>
     <string name="whats_new_full">Changelog completo</string>
+    <string-array name="whats_new_latest">
+        <item>Spazi più leggeri: i nuovi spazi non ricevono più una copia di ogni app preinstallata, come YouTube, Fotocamera e Galleria. Per gli spazi più vecchi, usa Rimuovi app in più nel menu dello spazio.</item>
+        <item>Avviso di aggiornamento: se TwinnDroid non è impostato per scaricare gli aggiornamenti da solo, invia una notifica quando esce una nuova versione.</item>
+        <item>Elenco Aggiungi app: nella sandbox ora scorre da qualsiasi punto, non solo da una parte.</item>
+        <item>Le notifiche di aggiornamento dei cloni ora sono nella tua lingua.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Spazi: la scheda Sandbox può creare spazi extra sui telefoni che lo permettono. Le app entrano senza modifiche e con i propri dati, quindi anche le app che rifiutano i cloni possono girare più di una volta.</item>
         <item>Scorciatoie alle app degli spazi: aggiungine una dal menu dell\'app, oppure dal launcher sotto App della sandbox.</item>

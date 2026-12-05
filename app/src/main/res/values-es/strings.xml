@@ -2,6 +2,11 @@
 <!-- Spanish translation. -->
 <resources>
     <string name="channel_updates">Actualizaciones de clones</string>
+    <string name="channel_app_updates">Actualizaciones de TwinnDroid</string>
+    <string name="update_notice_title">Ya salió TwinnDroid %1$s</string>
+    <string name="update_notice_text">Toca para ver las novedades y actualizar.</string>
+    <string name="clone_update_one">Hay una actualización de clon</string>
+    <string name="clone_update_many">Actualizaciones de clones disponibles: %1$d</string>
     <string name="ok">Aceptar</string>
     <string name="back">Atrás</string>
     <string name="cancel">Cancelar</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">Corregido</string>
     <string name="whats_new_removed_h">Eliminado</string>
     <string name="whats_new_full">Registro de cambios completo</string>
+    <string-array name="whats_new_latest">
+        <item>Espacios más ligeros: los espacios nuevos ya no traen una copia de cada app preinstalada, como YouTube, Cámara y Galería. Para los espacios anteriores, usa Quitar apps de sobra en el menú del espacio.</item>
+        <item>Aviso de actualización: si TwinnDroid no está configurado para descargar las actualizaciones por sí mismo, envía una notificación cuando sale una versión nueva.</item>
+        <item>Lista de Añadir app: en el sandbox ahora se desplaza desde cualquier parte, no solo desde una zona.</item>
+        <item>Las notificaciones de actualización de clones ahora están en tu idioma.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Espacios: la pestaña Sandbox puede crear espacios extra en los teléfonos que lo permiten. Las apps entran sin cambios y con sus propios datos, así que las que rechazan los clones pueden ejecutarse más de una vez.</item>
         <item>Accesos directos a apps de espacios: añade uno desde el menú de la app, o desde tu launcher en App del sandbox.</item>

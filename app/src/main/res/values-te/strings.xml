@@ -2,6 +2,11 @@
 <!-- Telugu translation. -->
 <resources>
     <string name="channel_updates">క్లోన్ అప్‌డేట్‌లు</string>
+    <string name="channel_app_updates">TwinnDroid అప్‌డేట్‌లు</string>
+    <string name="update_notice_title">TwinnDroid %1$s వచ్చింది</string>
+    <string name="update_notice_text">కొత్తవి చూసి అప్‌డేట్ చేయడానికి నొక్కండి.</string>
+    <string name="clone_update_one">క్లోన్ అప్‌డేట్ అందుబాటులో ఉంది</string>
+    <string name="clone_update_many">అందుబాటులో ఉన్న క్లోన్ అప్‌డేట్‌లు: %1$d</string>
     <string name="ok">సరే</string>
     <string name="back">వెనుకకు</string>
     <string name="cancel">రద్దు చేయి</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">సరిచేసినవి</string>
     <string name="whats_new_removed_h">తీసివేసినవి</string>
     <string name="whats_new_full">పూర్తి చేంజ్‌లాగ్</string>
+    <string-array name="whats_new_latest">
+        <item>తేలికైన స్పేస్‌లు: కొత్త స్పేస్‌లకు ఇకపై YouTube, కెమెరా, గ్యాలరీ లాంటి ప్రతి అంతర్నిర్మిత యాప్ కాపీ రాదు. పాత స్పేస్‌ల కోసం, స్పేస్ మెనూలోని అదనపు యాప్‌లను తీసివేయి ఉపయోగించండి.</item>
+        <item>అప్‌డేట్ నోటిఫికేషన్: TwinnDroid తనే అప్‌డేట్‌లు డౌన్‌లోడ్ చేసేలా సెట్ చేయకపోతే, కొత్త వెర్షన్ వచ్చినప్పుడు ఒక నోటిఫికేషన్ పంపుతుంది.</item>
+        <item>యాప్ జోడించు జాబితా: శాండ్‌బాక్స్‌లో ఇప్పుడు ఒక భాగం నుండే కాదు, ఎక్కడి నుండైనా స్క్రోల్ అవుతుంది.</item>
+        <item>క్లోన్ అప్‌డేట్ నోటిఫికేషన్‌లు ఇప్పుడు మీ భాషలో ఉన్నాయి.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>స్పేస్‌లు: అనుమతించే ఫోన్‌లలో శాండ్‌బాక్స్ ట్యాబ్ అదనపు స్పేస్‌లను తయారు చేయగలదు. యాప్‌లు మార్పు లేకుండా సొంత డేటాతో లోపలికి వెళ్తాయి, కాబట్టి క్లోన్‌లను నిరాకరించే యాప్‌లు కూడా ఒకటి కంటే ఎక్కువసార్లు రన్ కావచ్చు.</item>
         <item>స్పేస్ యాప్‌లకు షార్ట్‌కట్‌లు: యాప్ మెనూ నుండి జోడించండి, లేదా మీ లాంచర్‌లో శాండ్‌బాక్స్ యాప్ కింద.</item>

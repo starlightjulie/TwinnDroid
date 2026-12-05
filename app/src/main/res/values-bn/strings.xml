@@ -2,6 +2,11 @@
 <!-- Bengali translation. -->
 <resources>
     <string name="channel_updates">ক্লোন আপডেট</string>
+    <string name="channel_app_updates">TwinnDroid আপডেট</string>
+    <string name="update_notice_title">TwinnDroid %1$s এসেছে</string>
+    <string name="update_notice_text">নতুন কী আছে দেখতে ও আপডেট করতে ট্যাপ করুন।</string>
+    <string name="clone_update_one">ক্লোনের আপডেট আছে</string>
+    <string name="clone_update_many">ক্লোনের আপডেট আছে: %1$d</string>
     <string name="ok">ঠিক আছে</string>
     <string name="back">ফিরে যান</string>
     <string name="cancel">বাতিল</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">ঠিক করা হয়েছে</string>
     <string name="whats_new_removed_h">সরানো হয়েছে</string>
     <string name="whats_new_full">পূর্ণ চেঞ্জলগ</string>
+    <string-array name="whats_new_latest">
+        <item>হালকা স্পেস: নতুন স্পেসে আর YouTube, ক্যামেরা, গ্যালারির মতো প্রতিটি বিল্ট-ইন অ্যাপের কপি আসে না। পুরোনো স্পেসের জন্য স্পেসের মেনুতে অতিরিক্ত অ্যাপ সরান ব্যবহার করুন।</item>
+        <item>আপডেট নোটিফিকেশন: TwinnDroid নিজে আপডেট ডাউনলোড করার জন্য সেট না থাকলে, নতুন সংস্করণ এলে একটি নোটিফিকেশন পাঠায়।</item>
+        <item>অ্যাপ যোগ করুন তালিকা: স্যান্ডবক্সে এখন এর যেকোনো জায়গা থেকে স্ক্রোল হয়, শুধু একটা অংশ থেকে নয়।</item>
+        <item>ক্লোন আপডেটের নোটিফিকেশন এখন আপনার ভাষায়।</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>স্পেস: যেসব ফোনে অনুমতি আছে সেখানে স্যান্ডবক্স ট্যাব বাড়তি স্পেস বানাতে পারে। অ্যাপ না বদলে নিজস্ব ডেটাসহ ঢোকে, তাই যে অ্যাপ ক্লোন মানে না সেগুলোও একাধিকবার চলতে পারে।</item>
         <item>স্পেসের অ্যাপের শর্টকাট: অ্যাপের মেনু থেকে যোগ করুন, অথবা আপনার লঞ্চারে স্যান্ডবক্স অ্যাপ-এর নিচ থেকে।</item>

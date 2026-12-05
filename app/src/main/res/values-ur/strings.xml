@@ -2,6 +2,11 @@
 <!-- Urdu translation. -->
 <resources>
     <string name="channel_updates">کلون اپ ڈیٹس</string>
+    <string name="channel_app_updates">TwinnDroid اپ ڈیٹس</string>
+    <string name="update_notice_title">TwinnDroid %1$s آ گیا ہے</string>
+    <string name="update_notice_text">نیا کیا ہے دیکھنے اور اپ ڈیٹ کرنے کے لیے ٹیپ کریں۔</string>
+    <string name="clone_update_one">کلون اپ ڈیٹ دستیاب ہے</string>
+    <string name="clone_update_many">دستیاب کلون اپ ڈیٹس: %1$d</string>
     <string name="ok">ٹھیک ہے</string>
     <string name="back">واپس</string>
     <string name="cancel">منسوخ کریں</string>
@@ -593,6 +598,12 @@
     <string name="whats_new_fixed_h">درست کیا گیا</string>
     <string name="whats_new_removed_h">ہٹایا گیا</string>
     <string name="whats_new_full">مکمل چینج لاگ</string>
+    <string-array name="whats_new_latest">
+        <item>ہلکی اسپیسز: نئی اسپیسز میں اب YouTube، کیمرا اور گیلری جیسی ہر پہلے سے موجود ایپ کی کاپی نہیں آتی۔ پرانی اسپیسز کے لیے، اسپیس کے مینو میں اضافی ایپس ہٹائیں استعمال کریں۔</item>
+        <item>اپ ڈیٹ اطلاع: اگر TwinnDroid خود اپ ڈیٹس ڈاؤن لوڈ کرنے کے لیے سیٹ نہیں ہے، تو نیا ورژن آنے پر وہ ایک اطلاع بھیجتا ہے۔</item>
+        <item>ایپ شامل کریں فہرست: سینڈ باکس میں اب یہ صرف ایک حصے سے نہیں بلکہ کہیں سے بھی اسکرول ہوتی ہے۔</item>
+        <item>کلون اپ ڈیٹ کی اطلاعات اب آپ کی زبان میں ہیں۔</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>اسپیسز: جن فونز میں اجازت ہو وہاں سینڈ باکس ٹیب اضافی اسپیسز بنا سکتا ہے۔ ایپس بغیر بدلے اپنے ڈیٹا کے ساتھ اندر جاتی ہیں، اس لیے کلون سے انکار کرنے والی ایپس بھی ایک سے زیادہ بار چل سکتی ہیں۔</item>
         <item>اسپیس کی ایپس کے شارٹ کٹ: ایپ کے مینو سے شامل کریں، یا اپنے لانچر میں سینڈ باکس ایپ کے نیچے سے۔</item>

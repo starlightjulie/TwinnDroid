@@ -2,6 +2,11 @@
 <!-- Indonesian translation. -->
 <resources>
     <string name="channel_updates">Pembaruan klon</string>
+    <string name="channel_app_updates">Pembaruan TwinnDroid</string>
+    <string name="update_notice_title">TwinnDroid %1$s sudah keluar</string>
+    <string name="update_notice_text">Ketuk untuk melihat yang baru dan memperbarui.</string>
+    <string name="clone_update_one">Ada pembaruan klon</string>
+    <string name="clone_update_many">Pembaruan klon tersedia: %1$d</string>
     <string name="ok">OK</string>
     <string name="back">Kembali</string>
     <string name="cancel">Batal</string>
@@ -589,6 +594,12 @@
     <string name="whats_new_fixed_h">Diperbaiki</string>
     <string name="whats_new_removed_h">Dihapus</string>
     <string name="whats_new_full">Changelog lengkap</string>
+    <string-array name="whats_new_latest">
+        <item>Ruang lebih ringan: ruang baru tidak lagi berisi salinan setiap aplikasi bawaan, seperti YouTube, Kamera, dan Galeri. Untuk ruang lama, pakai Hapus aplikasi tambahan di menu ruang.</item>
+        <item>Notifikasi pembaruan: jika TwinnDroid tidak diatur untuk mengunduh pembaruan sendiri, ia mengirim satu notifikasi saat versi baru keluar.</item>
+        <item>Daftar Tambah aplikasi: di sandbox sekarang bisa digulir dari mana saja, bukan hanya dari satu bagian.</item>
+        <item>Notifikasi pembaruan klon sekarang dalam bahasamu.</item>
+    </string-array>
     <string-array name="whats_new_added">
         <item>Ruang: tab Sandbox bisa membuat ruang tambahan di ponsel yang mengizinkannya. Aplikasi masuk tanpa diubah dan dengan datanya sendiri, jadi aplikasi yang menolak klon tetap bisa dijalankan lebih dari sekali.</item>
         <item>Pintasan ke aplikasi ruang: tambahkan dari menu aplikasi, atau dari launcher Anda di bawah Aplikasi sandbox.</item>
