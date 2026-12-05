@@ -57,6 +57,8 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.AlertDialog
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.animation.AnimatedVisibility
@@ -84,6 +86,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.twinndroid.data.IconMode
+import com.twinndroid.ui.hints.HintCatalog
+import com.twinndroid.ui.hints.HintIds
+import com.twinndroid.ui.hints.ScreenHints
+import com.twinndroid.ui.hints.hintTarget
+import com.twinndroid.data.IssueFields
+import com.twinndroid.data.IssueKind
 import com.twinndroid.data.SourceKind
 import com.twinndroid.engine.TamperRisk
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -102,8 +110,46 @@ private val SENSITIVE = setOf(
 fun EditorScreen(vm: MainViewModel) {
     val state = vm.editor ?: return
     val c = state.config
+    ScreenHints(HintCatalog.editor, active = !vm.peek)
     var permsExpanded by rememberSaveable { mutableStateOf(false) }
     val sandbox: SandboxViewModel = viewModel()
+    val spaces: SpacesViewModel = viewModel()
+    var pickingSpace by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(Unit) { spaces.loadLimit() }
+    val lab = rememberLabAccess()
+    var reporting by rememberSaveable { mutableStateOf(false) }
+    if (reporting) {
+        val tamper = state.tamper
+        ReportSheet(
+            ReportStart(
+                IssueKind.APP_COMPAT,
+                buildMap {
+                    put(IssueFields.APP_NAME, c.sourceLabel)
+                    put(IssueFields.PACKAGE, c.sourcePackage)
+                    state.sourceVersion?.let { put(IssueFields.APP_VERSION, it) }
+                    put(IssueFields.TAMPER, tamper.product?.let { "${tamper.risk.name}: $it" } ?: tamper.risk.name)
+                },
+            ),
+            onDismiss = { reporting = false },
+        )
+    }
+
+    if (pickingSpace) {
+        SpacePickerDialog(
+            spaces.spaces,
+            canCreate = spaces.canCreate,
+            onPick = { pickingSpace = false; spaces.installOriginal(c.sourcePackage, it.userId) },
+            onNew = { pickingSpace = false; spaces.installOriginal(c.sourcePackage, null) },
+            onDismiss = { pickingSpace = false },
+        )
+    }
+    spaces.message?.let { text ->
+        AlertDialog(
+            onDismissRequest = { spaces.message = null },
+            confirmButton = { TextButton(onClick = { spaces.message = null }) { Text(stringResource(R.string.ok)) } },
+            text = { Text(text) },
+        )
+    }
 
     Scaffold(
         containerColor = Color.Transparent,
@@ -118,7 +164,7 @@ fun EditorScreen(vm: MainViewModel) {
             Surface(color = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.92f)) {
                 Button(
                     onClick = vm::saveAndBuild,
-                    modifier = Modifier.fillMaxWidth().navigationBarsPadding().padding(16.dp).height(52.dp),
+                    modifier = Modifier.fillMaxWidth().navigationBarsPadding().padding(16.dp).height(52.dp).hintTarget(HintIds.EDITOR_BUILD),
                 ) {
                     Icon(Icons.Rounded.Check, null)
                     Spacer(Modifier.width(8.dp))
@@ -156,7 +202,7 @@ fun EditorScreen(vm: MainViewModel) {
 
             if (state.tamper.risk != TamperRisk.NONE) {
                 val shield = state.tamper.risk == TamperRisk.SHIELD
-                TwinnCard(container = if (shield) MaterialTheme.colorScheme.errorContainer else MaterialTheme.colorScheme.surfaceContainerHigh) {
+                TwinnCard(modifier = Modifier.hintTarget(HintIds.EDITOR_TAMPER), container = if (shield) MaterialTheme.colorScheme.errorContainer else MaterialTheme.colorScheme.surfaceContainerHigh) {
                     Row(Modifier.padding(16.dp)) {
                         Icon(
                             if (shield) Icons.Rounded.GppBad else Icons.Rounded.Info,
@@ -189,6 +235,13 @@ fun EditorScreen(vm: MainViewModel) {
                                 Spacer(Modifier.width(8.dp))
                                 Text(stringResource(R.string.tamper_add_to_sandbox))
                             }
+                            Spacer(Modifier.height(4.dp))
+                            // The source app's package, not the clone's.
+                            OutlinedButton(onClick = { lab.onClick(c.sourcePackage) }) {
+                                Text(stringResource(if (lab.installed) R.string.lab_open_app else R.string.lab_get))
+                            }
+                            Spacer(Modifier.height(4.dp))
+                            TextButton(onClick = { reporting = true }) { Text(stringResource(R.string.report_this_app)) }
                         }
                     }
                 }
@@ -271,6 +324,16 @@ fun EditorScreen(vm: MainViewModel) {
                         )
                     }
                     Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, null)
+                }
+                // Needs the app to be on this phone, since a space copies what's installed. Without Shizuku the limit is unknown, so it's shown.
+                if (spaces.limit != 0 && c.sourceKind == SourceKind.INSTALLED) {
+                    Spacer(Modifier.height(4.dp))
+                    TextButton(onClick = { spaces.refresh(); pickingSpace = true }) { Text(stringResource(R.string.spaces_install_original)) }
+                    Text(
+                        stringResource(R.string.spaces_install_original_hint),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
                 }
             }
 

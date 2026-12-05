@@ -52,25 +52,45 @@ import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.Verified
 import androidx.compose.material.icons.rounded.WarningAmber
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import com.twinndroid.BuildConfig
 import com.twinndroid.R
 import com.twinndroid.data.Languages
 import com.twinndroid.data.OfficialBuild
 import com.twinndroid.data.BackupManager
+import com.twinndroid.spaces.SpacePlan
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.TextButton
+import androidx.lifecycle.viewmodel.compose.viewModel
 import com.twinndroid.engine.SigningKeys
 import com.twinndroid.install.ShizukuInstaller
+import com.twinndroid.ui.hints.HintCatalog
+import com.twinndroid.ui.hints.HintIds
+import com.twinndroid.ui.hints.HintPrefs
+import com.twinndroid.ui.hints.ScreenHints
+import com.twinndroid.ui.hints.hintTarget
+import com.twinndroid.ui.theme.ThemeRepository
+import androidx.compose.runtime.collectAsState
+import android.widget.Toast
 import rikka.shizuku.Shizuku
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(vm: MainViewModel) {
     val context = LocalContext.current
+    ScreenHints(HintCatalog.settings, active = !vm.peek)
     var tick by remember { mutableIntStateOf(0) }
     var useShizuku by remember { mutableStateOf(vm.settings.useShizuku) }
     var autoUpdate by remember { mutableStateOf(vm.settings.autoUpdate) }
     var checkUpdates by remember { mutableStateOf(vm.settings.checkUpdates) }
+    var installInApp by remember { mutableStateOf(vm.settings.installUpdatesInApp) }
+    val spaces: SpacesViewModel = viewModel()
+    // Spaces a restored backup listed, kept until the user recreates them or says no.
+    var spacePlans by remember { mutableStateOf<List<SpacePlan>>(emptyList()) }
     val official = remember { OfficialBuild.isOfficial(context) }
+    val themeRepo = remember { ThemeRepository.get(context) }
+    val themeCfg by themeRepo.config.collectAsState()
     var fingerprint by remember { mutableStateOf(runCatching { SigningKeys.fingerprint(context) }.getOrDefault("?")) }
 
     DisposableEffect(Unit) {
@@ -110,7 +130,31 @@ fun SettingsScreen(vm: MainViewModel) {
             fingerprint = SigningKeys.fingerprint(context)
             useShizuku = vm.settings.useShizuku
             autoUpdate = vm.settings.autoUpdate
+            spacePlans = BackupManager.restoredSpaces(context)
         }.onSuccess { vm.message = context.getString(R.string.backup_restored) }.onFailure { vm.message = context.getString(R.string.restore_failed, it.message) }
+    }
+
+    if (spacePlans.isNotEmpty()) {
+        AlertDialog(
+            onDismissRequest = { spacePlans = emptyList(); BackupManager.clearRestoredSpaces(context) },
+            title = { Text(pluralStringResource(R.plurals.spaces_restore_title, spacePlans.size, spacePlans.size)) },
+            text = { Text(stringResource(R.string.spaces_restore_desc)) },
+            confirmButton = {
+                TextButton(enabled = !spaces.busy, onClick = {
+                    spaces.recreate(spacePlans) { spacePlans = emptyList(); BackupManager.clearRestoredSpaces(context) }
+                }) { Text(stringResource(R.string.spaces_recreate)) }
+            },
+            dismissButton = {
+                TextButton(onClick = { spacePlans = emptyList(); BackupManager.clearRestoredSpaces(context) }) { Text(stringResource(R.string.cancel)) }
+            },
+        )
+    }
+    spaces.message?.let { text ->
+        AlertDialog(
+            onDismissRequest = { spaces.message = null },
+            confirmButton = { TextButton(onClick = { spaces.message = null }) { Text(stringResource(R.string.ok)) } },
+            text = { Text(text) },
+        )
     }
 
     Scaffold(
@@ -140,10 +184,15 @@ fun SettingsScreen(vm: MainViewModel) {
                 }
             }
 
-            SettingsCard(stringResource(R.string.appearance)) {
+            SettingsCard(stringResource(R.string.appearance), Modifier.hintTarget(HintIds.SETTINGS_APPEARANCE)) {
                 Text(stringResource(R.string.appearance_desc), style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(8.dp))
                 OutlinedButton(onClick = { vm.screen = Screen.Appearance }) { Text(stringResource(R.string.appearance_open)) }
+                // The same setting as in Appearance, so the intro can be turned off without going in there.
+                Spacer(Modifier.height(12.dp))
+                Text(stringResource(R.string.opening_animation), style = MaterialTheme.typography.labelLarge)
+                Spacer(Modifier.height(6.dp))
+                OpeningAnimationPicker(themeCfg.openingAnimation, onChange = { v -> themeRepo.update { it.copy(openingAnimation = v) } })
             }
 
             SettingsCard(stringResource(R.string.shizuku_title)) {
@@ -178,6 +227,9 @@ fun SettingsScreen(vm: MainViewModel) {
                 ToggleRow(stringResource(R.string.check_app_updates), stringResource(R.string.check_app_updates_desc), checkUpdates) {
                     checkUpdates = it; vm.settings.checkUpdates = it
                 }
+                ToggleRow(stringResource(R.string.update_in_app), stringResource(R.string.update_in_app_desc), installInApp && official, enabled = official) {
+                    installInApp = it; vm.settings.installUpdatesInApp = it
+                }
                 Spacer(Modifier.height(8.dp))
                 OutlinedButton(onClick = { vm.checkForAppUpdate(manual = true) }) { Text(stringResource(R.string.check_now)) }
             }
@@ -209,6 +261,32 @@ fun SettingsScreen(vm: MainViewModel) {
                 }
             }
 
+            var reporting by remember { mutableStateOf(false) }
+            SettingsCard(stringResource(R.string.help_feedback), Modifier.hintTarget(HintIds.SETTINGS_HELP)) {
+                Text(stringResource(R.string.help_feedback_desc), style = MaterialTheme.typography.bodyMedium)
+                Spacer(Modifier.height(12.dp))
+                ButtonRow {
+                    OutlinedButton(onClick = { reporting = true }) { Text(stringResource(R.string.report_title)) }
+                    OutlinedButton(onClick = {
+                        HintPrefs(context).apply { reset(); decided = true; enabled = true }
+                        Toast.makeText(context, R.string.hints_back_on, Toast.LENGTH_SHORT).show()
+                    }) { Text(stringResource(R.string.hints_show_again)) }
+                }
+            }
+            if (reporting) ReportSheet(ReportStart(), onDismiss = { reporting = false })
+
+            // TwinnDroid Lab is a separate app on purpose: apps in it share its identity, so it must never be TwinnDroid itself.
+            SettingsCard(stringResource(R.string.lab_title)) {
+                val lab = rememberLabAccess()
+                Text(stringResource(R.string.lab_desc), style = MaterialTheme.typography.bodyMedium)
+                Spacer(Modifier.height(12.dp))
+                ButtonRow {
+                    OutlinedButton(onClick = { lab.onClick(null) }) {
+                        Text(stringResource(if (lab.installed) R.string.lab_open else R.string.lab_get))
+                    }
+                }
+            }
+
             SettingsCard(stringResource(R.string.about)) {
                 Text("TwinnDroid ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.titleMedium)
                 Spacer(Modifier.height(4.dp))
@@ -218,6 +296,7 @@ fun SettingsScreen(vm: MainViewModel) {
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 Spacer(Modifier.height(10.dp))
+                var whatsNewOpen by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(
                         if (official) Icons.Rounded.Verified else Icons.Rounded.WarningAmber, null,
@@ -229,7 +308,9 @@ fun SettingsScreen(vm: MainViewModel) {
                         stringResource(if (official) R.string.official_build else R.string.unofficial_build),
                         style = MaterialTheme.typography.labelLarge,
                         color = if (official) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error,
+                        modifier = Modifier.weight(1f),
                     )
+                    WhatsNewButton(whatsNewOpen, Modifier.hintTarget(HintIds.SETTINGS_WHATS_NEW)) { whatsNewOpen = !whatsNewOpen }
                 }
                 if (!official) {
                     Text(
@@ -238,6 +319,7 @@ fun SettingsScreen(vm: MainViewModel) {
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
+                WhatsNewSection(whatsNewOpen)
                 Spacer(Modifier.height(8.dp))
                 ButtonRow {
                     OutlinedButton(onClick = { context.openUrl(CREATOR_GITHUB) }) {
@@ -264,8 +346,8 @@ fun SettingsScreen(vm: MainViewModel) {
 }
 
 @Composable
-private fun SettingsCard(title: String, content: @Composable () -> Unit) {
-    TwinnCard {
+private fun SettingsCard(title: String, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    TwinnCard(modifier) {
         Column(Modifier.fillMaxWidth().padding(16.dp)) {
             Text(title, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
             Spacer(Modifier.height(8.dp))

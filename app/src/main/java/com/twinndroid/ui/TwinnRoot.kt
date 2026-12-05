@@ -18,6 +18,10 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -44,6 +48,8 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.util.lerp
 import com.twinndroid.R
+import com.twinndroid.ui.hints.HintHost
+import com.twinndroid.ui.hints.HintPrefs
 import com.twinndroid.ui.theme.AnimatedBackground
 import com.twinndroid.ui.theme.Backdrop
 import com.twinndroid.ui.theme.LocalBackdrop
@@ -59,8 +65,13 @@ private fun tabs() = listOf(
     TabItem(stringResource(R.string.tab_extract), Icons.Rounded.Unarchive),
 )
 
+/**
+ * The whole app. [playIntro] and [introMs] come from MainActivity, which decides once per activity
+ * whether the opening animation plays; hints and the update dialog wait until it's over.
+ * [onIntroDone] runs once it has ended, or straight away when it doesn't play.
+ */
 @Composable
-fun TwinnRoot(vm: MainViewModel) {
+fun TwinnRoot(vm: MainViewModel, playIntro: Boolean = false, introMs: Int = 0, onIntroDone: () -> Unit = {}) {
     BackHandler(enabled = vm.screen != Screen.Home && vm.build == null) {
         when (vm.screen) {
             Screen.Editor -> vm.closeEditor()
@@ -72,12 +83,28 @@ fun TwinnRoot(vm: MainViewModel) {
     }
     BackHandler(enabled = vm.build?.running == false) { vm.dismissBuild() }
 
+    // True at once when the intro doesn't play, so nothing extra is drawn then.
+    var introFinished by remember { mutableStateOf(!playIntro) }
+    val introDone by androidx.compose.runtime.rememberUpdatedState(onIntroDone)
+    LaunchedEffect(introFinished) { if (introFinished) introDone() }
     val backdrop = rememberBackdrop()
+    // Settles once, on the first launch, whether this install gets hints. The host follows the stored flag.
+    val appContext = androidx.compose.ui.platform.LocalContext.current
+    LaunchedEffect(Unit) {
+        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { HintPrefs(appContext).decideOnce(appContext) }
+    }
     // Pages aren't inside a Scaffold/Surface, so set the content colour explicitly.
-    androidx.compose.runtime.CompositionLocalProvider(
-        androidx.compose.material3.LocalContentColor provides androidx.compose.material3.MaterialTheme.colorScheme.onBackground,
-        LocalBackdrop provides backdrop,
-    ) { RootContent(vm, backdrop) }
+    Box(Modifier.fillMaxSize()) {
+        // HintHost follows the hints pref itself; here it only waits for the intro.
+        HintHost(enabled = introFinished) {
+            androidx.compose.runtime.CompositionLocalProvider(
+                androidx.compose.material3.LocalContentColor provides androidx.compose.material3.MaterialTheme.colorScheme.onBackground,
+                LocalBackdrop provides backdrop,
+            ) { RootContent(vm, backdrop) }
+        }
+        // Drawn over the real first screen, so the app is ready underneath when it ends.
+        if (!introFinished) IntroOverlay(introMs) { introFinished = true }
+    }
 
     vm.message?.let { msg ->
         AlertDialog(
@@ -87,7 +114,15 @@ fun TwinnRoot(vm: MainViewModel) {
         )
     }
 
-    vm.appUpdate?.let { UpdateDialog(it) { vm.appUpdate = null } }
+    vm.appUpdate?.let { update ->
+        // Wait while a Get Lab dialog is up; once ours has opened its own gate entry must not hide it.
+        var opened by remember(update) { mutableStateOf(false) }
+        // The update stays in vm.appUpdate meanwhile, so it appears once the permission question is answered.
+        if (introFinished && !vm.notificationsPending && (opened || !ApkInstallGate.active)) {
+            SideEffect { opened = true }
+            UpdateDialog(update) { vm.appUpdate = null }
+        }
+    }
 }
 
 @Composable
@@ -152,6 +187,7 @@ private fun RootContent(vm: MainViewModel, backdrop: Backdrop) {
         ) {
             vm.build?.let { BuildOverlay(vm, it) }
         }
+        vm.startCheck?.let { StartCheckSheet(vm, it) }
     }
 }
 
@@ -180,10 +216,10 @@ private fun MainTabs(vm: MainViewModel) {
                 },
             ) {
                 when (page) {
-                    0 -> ClonesPage(vm, onNewClone = { scope.launch { pager.animateScrollToPage(1) } })
-                    1 -> NewClonePage(vm)
+                    0 -> ClonesPage(vm, onNewClone = { scope.launch { pager.animateScrollToPage(1) } }, active = pager.settledPage == 0)
+                    1 -> NewClonePage(vm, active = pager.settledPage == 1)
                     MainViewModel.SANDBOX_TAB -> SandboxPage(vm, sandbox, active = pager.settledPage == MainViewModel.SANDBOX_TAB)
-                    else -> ExtractPage(vm)
+                    else -> ExtractPage(vm, active = pager.settledPage == 3)
                 }
             }
         }

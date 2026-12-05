@@ -4,6 +4,26 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.clickable
+import androidx.annotation.StringRes
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.layout.offset
+import androidx.compose.material.icons.rounded.Download
+import androidx.compose.material.icons.rounded.Verified
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -28,6 +48,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -35,6 +56,24 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import com.twinndroid.data.ApkSpecs
+import com.twinndroid.data.OfficialBuild
+import com.twinndroid.data.Settings
+import com.twinndroid.data.UpdateDownloader
+import com.twinndroid.data.VerifyResult
+import com.twinndroid.install.InstallResult
+import com.twinndroid.install.SessionInstaller
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.cancelAndJoin
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -93,38 +132,38 @@ private fun CreditLink(icon: @Composable () -> Unit, label: String, onClick: () 
     }
 }
 
-/** Startup pop-up when GitHub has a newer release. */
+/** Startup pop-up when GitHub has a newer release. A thin wrapper over [ApkInstallDialog]. */
 @Composable
 fun UpdateDialog(update: AppUpdate, onDismiss: () -> Unit) {
     val context = LocalContext.current
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        icon = { Icon(Icons.Rounded.SystemUpdate, null) },
-        title = { Text(stringResource(R.string.update_title)) },
-        text = {
-            Column {
-                Text(
-                    stringResource(R.string.update_versions, update.version, BuildConfig.VERSION_NAME),
-                    style = MaterialTheme.typography.bodyMedium,
-                    fontWeight = FontWeight.SemiBold,
-                )
-                Spacer(Modifier.padding(top = 8.dp))
-                HorizontalDivider()
-                Column(Modifier.heightIn(max = 320.dp).verticalScroll(rememberScrollState()).padding(top = 8.dp)) {
-                    Text(update.title, style = MaterialTheme.typography.titleSmall)
-                    if (update.notes.isNotBlank()) {
-                        Spacer(Modifier.padding(top = 4.dp))
-                        Text(update.notes, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    }
+    // Needs the switch, a verified-official asset URL and an official build (a different signer can't update us).
+    val inApp = remember(update) {
+        update.apkUrl != null && Settings(context).installUpdatesInApp && OfficialBuild.isOfficial(context)
+    }
+    ApkInstallDialog(
+        spec = ApkSpecs.TWINNDROID,
+        title = stringResource(R.string.update_title),
+        url = update.apkUrl,
+        onDone = { onDismiss() },
+        startOnShow = false,
+        confirmLabel = stringResource(R.string.update_now),
+        onConfirmWithoutInstall = if (inApp) null else ({ context.openUrl(UpdateChecker.LATEST_RELEASE_URL); onDismiss() }),
+        details = {
+            Text(
+                stringResource(R.string.update_versions, update.version, BuildConfig.VERSION_NAME),
+                style = MaterialTheme.typography.bodyMedium,
+                fontWeight = FontWeight.SemiBold,
+            )
+            Spacer(Modifier.padding(top = 8.dp))
+            HorizontalDivider()
+            Column(Modifier.heightIn(max = 320.dp).verticalScroll(rememberScrollState()).padding(top = 8.dp)) {
+                Text(update.title, style = MaterialTheme.typography.titleSmall)
+                if (update.notes.isNotBlank()) {
+                    Spacer(Modifier.padding(top = 4.dp))
+                    Text(update.notes, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         },
-        confirmButton = {
-            Button(onClick = { context.openUrl(UpdateChecker.LATEST_RELEASE_URL); onDismiss() }) {
-                Text(stringResource(R.string.update_now))
-            }
-        },
-        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.update_dismiss)) } },
     )
 }
 

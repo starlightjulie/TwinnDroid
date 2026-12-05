@@ -3,6 +3,7 @@ package com.twinndroid.ui
 import android.app.Application
 import android.content.Intent
 import android.content.pm.ApplicationInfo
+import android.content.pm.PackageManager
 import android.graphics.drawable.Drawable
 import android.net.Uri
 import androidx.compose.runtime.getValue
@@ -20,12 +21,16 @@ import com.twinndroid.R
 import com.twinndroid.data.AppUpdate
 import com.twinndroid.data.CloneConfig
 import com.twinndroid.data.UpdateChecker
+import com.twinndroid.data.UpdateDownloader
 import com.twinndroid.data.CloneRepository
 import com.twinndroid.data.IconMode
 import com.twinndroid.data.Settings
 import com.twinndroid.data.SourceKind
 import com.twinndroid.engine.ApkExporter
 import com.twinndroid.engine.ApkSources
+import com.twinndroid.engine.CrashClassifier
+import com.twinndroid.engine.CrashCause
+import com.twinndroid.engine.CrashResult
 import com.twinndroid.engine.ExportFormat
 import com.twinndroid.engine.IconFactory
 import com.twinndroid.engine.SigningKeys
@@ -37,6 +42,8 @@ import com.twinndroid.engine.TamperRisk
 import com.twinndroid.install.InstallResult
 import com.twinndroid.sandbox.Sandbox
 import com.twinndroid.sandbox.SandboxStatus
+import rikka.shizuku.Shizuku
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -67,6 +74,26 @@ data class EditorState(
     val preview: ImageBitmap?,
     val tamper: TamperReport = TamperReport(TamperRisk.NONE, null, ""),
     val packageError: String? = null,
+)
+
+/**
+ * The "Why won't it start?" check for one clone. [result] is null while it [running] or when Shizuku is
+ * needed ([needsShizuku]); then [tamper] (a scan of the original) is all there is to go on.
+ */
+data class StartCheck(
+    val packageName: String,
+    val label: String,
+    val running: Boolean,
+    val result: CrashResult?,
+    val needsShizuku: Boolean,
+    val sourcePackage: String = "",
+    val sourceLabel: String = "",
+    val sourceVersion: String? = null,
+    val tamper: TamperReport? = null,
+    /** The clone has no launcher screen, so nothing could be started. */
+    val noLauncher: Boolean = false,
+    /** Why the check itself couldn't run, when it threw. Not a log line. */
+    val error: String? = null,
 )
 
 data class BuildState(
@@ -112,14 +139,33 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     var tab by mutableIntStateOf(0)
     /** Hides the UI so the background animation can be seen on its own. */
     var peek by mutableStateOf(false)
+    /** True from launch until the first-run notification question has been answered; the update dialog waits. */
+    var notificationsPending by mutableStateOf(false)
     /** Set when GitHub has a newer TwinnDroid release than this one. */
     var appUpdate by mutableStateOf<AppUpdate?>(null)
     var message by mutableStateOf<String?>(null)
     var busy by mutableStateOf(false)
         private set
+    /** The open "Why won't it start?" sheet, or null. */
+    var startCheck by mutableStateOf<StartCheck?>(null)
+        private set
+
+    /** Counts checks, so one that was closed or replaced can't write its answer over a newer one. */
+    private var checkRun = 0
+    /** What to do once Shizuku says yes, so the check starts without another tap. */
+    private var afterPermission: (() -> Unit)? = null
+    private val permissionListener = Shizuku.OnRequestPermissionResultListener { code, result ->
+        if (code != ShizukuInstaller.PERMISSION_REQUEST_CODE) return@OnRequestPermissionResultListener
+        val next = afterPermission
+        afterPermission = null
+        if (result == PackageManager.PERMISSION_GRANTED && next != null) viewModelScope.launch(Dispatchers.Main) { next() }
+    }
 
     init {
+        runCatching { Shizuku.addRequestPermissionResultListener(permissionListener) }
         if (settings.checkUpdates) checkForAppUpdate()
+        // A finished self-update kills the process before its dialog can clean up, so the old APK is removed here. No download runs at start.
+        viewModelScope.launch(Dispatchers.IO) { runCatching { UpdateDownloader.cleanup(ctx) } }
         viewModelScope.launch { repo.clones.collect { refreshClones() } }
     }
 
@@ -365,6 +411,95 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         screen = Screen.Home
         return e
     }
+
+    override fun onCleared() {
+        runCatching { Shizuku.removeRequestPermissionResultListener(permissionListener) }
+    }
+
+    // ---- why won't it start -------------------------------------------------------------------
+
+    private fun cloneConfig(packageName: String): CloneConfig? = repo.clones.value.firstOrNull { it.clonePackage == packageName }
+
+    /**
+     * Starts the clone, watches it for a few seconds and explains what happened. Without Shizuku it says so
+     * (asking for the permission first if Shizuku is running) and shows the original's tamper scan instead.
+     */
+    fun checkStart(packageName: String) {
+        val c = cloneConfig(packageName) ?: return
+        val mine = ++checkRun
+        val base = StartCheck(packageName, c.label, running = false, result = null, needsShizuku = false, sourcePackage = c.sourcePackage, sourceLabel = c.sourceLabel)
+        val component = ctx.packageManager.getLaunchIntentForPackage(packageName)?.component?.flattenToShortString()
+        if (component == null) {
+            startCheck = base.copy(noLauncher = true)
+            return
+        }
+        if (!ShizukuInstaller.hasPermission()) {
+            startCheck = base.copy(needsShizuku = true)
+            if (ShizukuInstaller.isRunning()) {
+                afterPermission = { checkStart(packageName) }
+                ShizukuInstaller.requestPermission()
+            }
+            viewModelScope.launch {
+                val source = withContext(Dispatchers.IO) { runCatching { CloneOperations.resolveSource(ctx, c) }.getOrNull() }
+                val tamper = source?.let { s -> withContext(Dispatchers.IO) { runCatching { s.tamper }.getOrNull() } }
+                val now = startCheck
+                if (mine == checkRun && now != null && now.needsShizuku) {
+                    startCheck = now.copy(sourceVersion = source?.versionName, tamper = tamper)
+                }
+            }
+            return
+        }
+        startCheck = base.copy(running = true)
+        viewModelScope.launch {
+            var error: String? = null
+            val result = try {
+                val out = ShizukuInstaller.testLaunch(ctx, component)
+                withContext(Dispatchers.Default) { CrashClassifier.classify(packageName, out) }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (t: Throwable) {
+                error = t.message ?: t.javaClass.simpleName
+                CrashResult(CrashCause.UNKNOWN, null, emptyList())
+            }
+            val version = withContext(Dispatchers.IO) { runCatching { CloneOperations.resolveSource(ctx, c).versionName }.getOrNull() }
+            if (mine == checkRun) startCheck = startCheck?.copy(running = false, result = result, sourceVersion = version, error = error)
+        }
+    }
+
+    fun closeStartCheck() {
+        checkRun++
+        afterPermission = null
+        startCheck = null
+    }
+
+    /**
+     * "Use the sandbox" from the check: shows the Sandbox tab and hands [onReady] the clone's source app
+     * as an editor state, which is what the sandbox adds unchanged (the same path the editor's button takes).
+     */
+    fun startCheckToSandbox(onReady: (EditorState) -> Unit) {
+        val check = startCheck ?: return
+        val c = cloneConfig(check.packageName) ?: return
+        closeStartCheck()
+        launchBusy {
+            val source = withContext(Dispatchers.IO) { CloneOperations.resolveSource(ctx, c) }
+            tab = SANDBOX_TAB
+            screen = Screen.Home
+            onReady(
+                EditorState(
+                    config = c,
+                    isNew = false,
+                    sourceIcon = source.icon,
+                    sourceVersion = source.versionName,
+                    permissions = emptyList(),
+                    preview = null,
+                ),
+            )
+        }
+    }
+
+    /** Whether the clone's original app is installed on the phone. */
+    fun sourceInstalled(packageName: String): Boolean =
+        runCatching { ctx.packageManager.getPackageInfo(packageName, 0) }.isSuccess
 
     /** Whether clones can be sent to the sandbox right now. */
     fun sandboxReady(): Boolean = Sandbox.status(ctx) == SandboxStatus.READY
