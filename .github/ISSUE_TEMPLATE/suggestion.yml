@@ -1,0 +1,12 @@
+name: Suggestion
+description: An idea to make TwinnDroid better
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Your idea
+      description: What would you like TwinnDroid to do?
+    validations:
+      required: true

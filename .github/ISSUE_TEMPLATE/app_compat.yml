@@ -1,0 +1,65 @@
+name: App compatibility
+description: An app that doesn't work as a clone, in the sandbox, in a space or in Lab
+title: "[App]: "
+labels: ["app compatibility"]
+body:
+  - type: input
+    id: app-name
+    attributes:
+      label: App name
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Package name
+      description: Looks like com.example.app
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+  - type: input
+    id: tamper-scan
+    attributes:
+      label: Tamper scan result
+      description: What the tamper scan said about this app, if you ran it.
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What goes wrong?
+      options:
+        - Won't install
+        - Closes straight away
+        - Crashes later
+        - Sign-in fails
+        - Other
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: Where did you try it?
+      options:
+        - label: As a clone
+        - label: In the sandbox
+        - label: In a space
+        - label: In Lab
+  - type: input
+    id: twinndroid-version
+    attributes:
+      label: TwinnDroid version
+  - type: input
+    id: android-version
+    attributes:
+      label: Android version
+  - type: input
+    id: phone-model
+    attributes:
+      label: Phone model
+  - type: input
+    id: official-build
+    attributes:
+      label: Official build?
+      description: Yes, No or Not sure.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
