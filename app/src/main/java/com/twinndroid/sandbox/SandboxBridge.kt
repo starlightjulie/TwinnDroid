@@ -4,6 +4,7 @@ import android.content.ClipData
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ApplicationInfo
 import android.net.Uri
 import android.os.Bundle
 import android.os.Handler
@@ -43,13 +44,21 @@ object SandboxBridge {
     private fun action(context: Context) =
         if (SandboxPolicy.isOwner(context)) ACTION_OUT_OF_SANDBOX else ACTION_INTO_SANDBOX
 
-    /** Android's forwarding activity into the other profile, or null if there's no bridge to cross. */
+    /**
+     * Android's forwarding activity into the other profile, or null if there's no bridge to cross.
+     * Any app can declare these actions, so only the framework's own forwarder is trusted. Picking
+     * anything else would hand that app the command, read access to the files and the reply channel.
+     */
     fun forwarder(context: Context): ComponentName? {
         val query = Intent(action(context)).addCategory(Intent.CATEGORY_DEFAULT)
         return context.packageManager.queryIntentActivities(query, 0)
-            .firstOrNull { it.activityInfo.packageName != context.packageName }
+            .firstOrNull { isSystemForwarder(it.activityInfo.packageName, it.activityInfo.applicationInfo.flags) }
             ?.activityInfo?.let { ComponentName(it.packageName, it.name) }
     }
+
+    /** True only for the framework package, which is where Android's intent forwarder lives. */
+    internal fun isSystemForwarder(packageName: String?, appFlags: Int): Boolean =
+        packageName == "android" && (appFlags and ApplicationInfo.FLAG_SYSTEM) != 0
 
     /**
      * Runs [command] on the far side. [uris] are readable there until the command finishes.
