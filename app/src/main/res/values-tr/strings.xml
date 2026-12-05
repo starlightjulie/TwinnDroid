@@ -411,4 +411,204 @@
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk veya .apkm dosyası</string>
     <string name="sandbox_send_files_desc">Dosyaları korumalı alandaki Download/TwinnDroid klasörüne kopyalar</string>
     <string name="sandbox_bring_files_desc">Dosyaları korumalı alandan senin Download/TwinnDroid klasörüne kopyalar</string>
+    <string name="spaces_new">Yeni alan</string>
+    <string name="spaces_default_name">Alan %1$d</string>
+    <string name="spaces_create">Oluştur</string>
+    <string name="spaces_about">Android\'in diğer uygulamalarından ayrı tuttuğu ayrı bir alan. Burada uygulamalar gerçek adlarını korur, bu yüzden klonlanmayı reddeden uygulamalar da burada çalışır. Her alanın kendi uygulama verileri vardır ama fotoğraflar ve medya kişisel tarafınla paylaşılır.</string>
+    <string name="spaces_empty">Bu alanda henüz bir şey yok. Başlamak için bir uygulama ekle.</string>
+    <string name="spaces_rename">Yeniden adlandır</string>
+    <string name="spaces_delete">Alanı sil</string>
+    <string name="spaces_delete_title">%1$s silinsin mi?</string>
+    <string name="spaces_delete_desc">Bu, alanı ve içindeki her şeyi siler; her uygulamanın verileri ve oturumları da dahil. Geri alınamaz.</string>
+    <string name="spaces_remove_app">Alandan kaldır</string>
+    <string name="spaces_need_shizuku">Alan oluşturmak ve alanlara uygulama eklemek için Shizuku gerekir. Zaten bir alanda olan uygulamaları açmak onsuz da çalışır.</string>
+    <string name="spaces_unsupported">Bu telefon ek alanlara izin vermiyor.</string>
+    <string name="spaces_full">Bu telefon daha fazla alana izin vermiyor.</string>
+    <string name="spaces_failed">Olmadı: %1$s</string>
+    <string name="spaces_add_hint">Uygulamanın değiştirilmemiş bir kopyasını bu alana ekler. Temiz verilerle başlar.</string>
+    <string name="lab_title">TwinnDroid Lab (deneysel)</string>
+    <string name="lab_desc">Uygulamaları kendi içinde çalıştıran ayrı bir uygulama, sayı sınırı yok. Ama onları birbirinden ayırmaz: Lab içindeki uygulamalar birbirinin verilerini okuyabilir, bu yüzden hassas bir şey koyma. Gerçek ayrım için korumalı alanı ya da alanları kullan.</string>
+    <string name="lab_open">Lab\'ı aç</string>
+    <string name="lab_get">Lab\'ı indir</string>
+    <string name="update_in_app">Güncellemeleri TwinnDroid içinde indir ve kur</string>
+    <string name="update_in_app_desc">Tarayıcıya gerek kalmaz. İndirme önce resmî imza anahtarıyla kontrol edilir.</string>
+    <string name="update_downloading">Güncelleme indiriliyor…</string>
+    <string name="update_checking">İndirme kontrol ediliyor…</string>
+    <string name="update_installing">Android\'e devrediliyor…</string>
+    <string name="update_open_page">Sürüm sayfasını aç</string>
+    <string name="update_err_download">İndirme tamamlanmadı.</string>
+    <string name="update_err_signer">İndirme resmî TwinnDroid anahtarıyla imzalanmamış, bu yüzden kurulmadı.</string>
+    <string name="update_err_older">İndirilen dosya sahip olduğun sürümden daha yeni değil.</string>
+    <string name="update_err_unreadable">İndirilen dosya bir TwinnDroid güncellemesi olarak okunamadı.</string>
+    <string name="update_err_install">Android güncellemeyi kuramadı.</string>
+    <string name="spaces_pause">Yeniden başlatmaya kadar duraklat</string>
+    <string name="spaces_resume">Alanı sürdür</string>
+    <string name="spaces_paused">Duraklatıldı</string>
+    <string name="spaces_install_original">Orijinali bir alana kur</string>
+    <string name="spaces_install_original_hint">Bu uygulamanın değiştirilmemiş bir kopyasını temiz verilerle bir alana koyar.</string>
+    <string name="spaces_pick">Bir alan seç</string>
+    <string name="spaces_installed">%1$s alanına eklendi.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="one">%1$d alan yeniden oluşturulsun mu?</item>
+        <item quantity="other">%1$d alan yeniden oluşturulsun mu?</item>
+    </plurals>
+    <string name="spaces_restore_desc">Bu yedek alanlar içeriyordu. TwinnDroid onları yeniden oluşturup bu telefonda kurulu uygulamaları ekleyebilir. Verileri ve oturumları yedekte yok, bu yüzden sıfırdan başlarlar. Shizuku gerekir.</string>
+    <string name="spaces_restore_skipped">Burada kurulu olmadıkları için atlandı: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="one">%1$d alan yeniden oluşturuldu.</item>
+        <item quantity="other">%1$d alan yeniden oluşturuldu.</item>
+    </plurals>
+    <string name="spaces_recreate">Yeniden oluştur</string>
+    <string name="lab_open_app">Lab\'da aç</string>
+    <string name="help_feedback">Yardım ve geri bildirim</string>
+    <string name="help_feedback_desc">Bir hata mı buldun, bir fikrin mi var, ya da çalışmayan bir uygulama mı? GitHub\'da bana söyle.</string>
+    <string name="report_title">Sorun bildir</string>
+    <string name="report_bug">Hata bildirimi</string>
+    <string name="report_bug_desc">TwinnDroid\'de bir şey düzgün çalışmıyor.</string>
+    <string name="report_suggestion">Öneri</string>
+    <string name="report_suggestion_desc">TwinnDroid\'i daha iyi yapacak bir fikir.</string>
+    <string name="report_app">Uygulama klonlanmıyor veya çalışmıyor</string>
+    <string name="report_app_desc">Belirli bir uygulama klon olarak, korumalı alanda veya bir alanda başarısız oluyor.</string>
+    <string name="report_send">Gönder</string>
+    <string name="report_continue">Yine de GitHub\'ı aç</string>
+    <string name="report_footer">Bu, tarayıcında GitHub\'ı açar. Sen orada göndermeden hiçbir şey gönderilmez.</string>
+    <string name="report_trimmed">Sığması için bazı metinler kısaltıldı. Gerisini GitHub\'da ekleyebilirsin.</string>
+    <string name="report_no_browser">Tarayıcı açılamadı. Bağlantıyı kopyalayıp kendin aç.</string>
+    <string name="report_copy_link">Bağlantıyı kopyala</string>
+    <string name="report_link_copied">Bağlantı kopyalandı</string>
+    <string name="report_device">Telefon ayrıntıları</string>
+    <string name="report_this_app">Bu uygulamayı bildir</string>
+    <string name="report_field_title">Başlık</string>
+    <string name="report_field_what">Ne oldu?</string>
+    <string name="report_field_expected">Ne olmasını bekliyordun?</string>
+    <string name="report_field_steps">Yeniden oluşturma adımları</string>
+    <string name="report_field_idea">Fikrin</string>
+    <string name="report_field_app_name">Uygulama adı</string>
+    <string name="report_field_package">Paket adı</string>
+    <string name="report_field_app_version">Uygulama sürümü</string>
+    <string name="report_field_tamper">Kurcalama taraması sonucu</string>
+    <string name="report_field_problem">Ne ters gidiyor?</string>
+    <string name="report_field_tried">Nerede denedin?</string>
+    <string name="report_field_version">TwinnDroid sürümü</string>
+    <string name="report_field_official">Bu resmî sürüm mü?</string>
+    <string name="report_field_android">Android sürümü</string>
+    <string name="report_field_phone">Telefon modeli</string>
+    <string name="report_official_yes">Evet</string>
+    <string name="report_official_no">Hayır</string>
+    <string name="report_official_unsure">Emin değilim</string>
+    <string name="report_problem_install">Kurulmuyor</string>
+    <string name="report_problem_closes">Hemen kapanıyor</string>
+    <string name="report_problem_crashes">Sonradan çöküyor</string>
+    <string name="report_problem_signin">Oturum açılamıyor</string>
+    <string name="report_problem_other">Diğer</string>
+    <string name="report_tried_clone">Klon olarak</string>
+    <string name="report_tried_sandbox">Korumalı alanda</string>
+    <string name="report_tried_space">Bir alanda</string>
+    <string name="report_tried_lab">Lab\'da</string>
+    <string name="start_check">Neden başlamıyor?</string>
+    <string name="start_check_running">%1$s başlatılıyor ve birkaç saniye izleniyor…</string>
+    <string name="start_cause_signature">Uygulama kendi imzasını kontrol ediyor. Klon farklı bir anahtarla imzalandığı için çalışmayı reddediyor.</string>
+    <string name="start_cause_tamper">Kurcalama koruması durdurdu. Uygulama yeniden imzalanmış kopyaları reddedecek şekilde yapılmış ve root gerektirmeyen hiçbir klonlayıcı bunu aşamaz.</string>
+    <string name="start_cause_missing">Uygulamanın ihtiyaç duyduğu bir şey yok, örneğin Google Play hizmetleri ya da beklediği bir kitaplık.</string>
+    <string name="start_cause_permission">Uygulamanın başlamak için ihtiyaç duyduğu izin reddedildi.</string>
+    <string name="start_cause_fine">Başladı ve çalışmaya devam etti.</string>
+    <string name="start_cause_unknown">Kapandı ama günlük nedenini net söylemiyor.</string>
+    <string name="start_no_launcher">Bu klonun açılacak bir ekranı yok, bu yüzden test amaçlı başlatılamaz.</string>
+    <string name="start_check_failed">Kontrol çalıştırılamadı: %1$s</string>
+    <string name="start_evidence">Günlük satırı: %1$s</string>
+    <string name="start_show_log">Günlüğü göster</string>
+    <string name="start_hide_log">Günlüğü gizle</string>
+    <string name="start_copy_log">Günlüğü kopyala</string>
+    <string name="start_needs_shizuku">Bu kontrol uygulamayı başlatıp günlüğünü okur, bunun için Shizuku gerekir. Onun yerine uygulama taramasının söyledikleri burada.</string>
+    <string name="start_no_scan_result">Tarama bu uygulamada bilinen bir koruma bulamadı.</string>
+    <string name="start_try_space">Bir alanda dene</string>
+    <string name="start_try_sandbox">Korumalı alanı kullan</string>
+    <string name="test_launch">Test başlatma</string>
+    <string name="lab_getting">TwinnDroid Lab alınıyor</string>
+    <string name="lab_downloading">TwinnDroid Lab indiriliyor…</string>
+    <string name="lab_err_install">Android Lab\'ı kuramadı.</string>
+    <string name="lab_looking">En son Lab aranıyor…</string>
+    <string name="lab_not_attached">Lab henüz en son sürüme eklenmemiş.</string>
+    <string name="lab_err_signer">İndirilen dosya Lab\'ın anahtarıyla imzalanmamış, bu yüzden kurulmadı.</string>
+    <string name="lab_err_unreadable">İndirilen dosya TwinnDroid Lab olarak okunamadı.</string>
+    <string name="lab_play_protect">Play Protect büyük ihtimalle Lab\'i güvenli olmayan bir uygulama olarak gösterecek, çünkü Android\'in eski bir sürümü için yapıldı. Lab\'in başka uygulamaları kendi içinde çalıştırabilmesi için bu gerekli. Yüklemek için Diğer ayrıntılar\'a, ardından Yine de yükle\'ye dokun.</string>
+    <string name="hints_got_it">Anladım</string>
+    <string name="hints_skip">İpuçlarını atla</string>
+    <string name="hints_more_title">Bunun hakkında daha fazlası</string>
+    <string name="hints_skipped">İpuçları kapalı. Ayarlar → Yardım ve geri bildirim bölümünden tekrar açabilirsin.</string>
+    <string name="hints_show_again">İpuçlarını tekrar göster</string>
+    <string name="hints_back_on">İpuçları tekrar açık. Her ekranı açtıkça görünecekler.</string>
+    <string name="hint_home_list_title">Klonların</string>
+    <string name="hint_home_list_body">Yaptığın her klon burada görünür.</string>
+    <string name="hint_home_list_more">Klon, kendi paket adı olan bir uygulama kopyasıdır, bu yüzden orijinalin yanına kurulur. İstediğin kadar klonun olabilir, her birinin kendi adı ve simgesi vardır.</string>
+    <string name="hint_home_menu_title">Klon menüsü</string>
+    <string name="hint_home_menu_body">Bir klonu bu menüden düzenle, yeniden derle veya kaldır.</string>
+    <string name="hint_home_menu_more">Yeniden derle yeni bir kopya yapar; orijinal uygulama güncellendikten sonra tam da bunu istersin. Listeden kaldır klonu yalnızca burada unutturur; kaldırmak ayrı bir öğedir.</string>
+    <string name="hint_new_pick_title">Bir uygulama seç</string>
+    <string name="hint_new_pick_body">Klonunu yapmak için bir uygulamaya dokun.</string>
+    <string name="hint_new_pick_more">Bu telefonda kurulu bir uygulamayı klonlayabilir ya da üstteki düğmeyle bir APK dosyasından başlayabilirsin. Sonra, derlenmeden önce adı ve simgeyi değiştirebilirsin.</string>
+    <string name="hint_editor_tamper_title">Klon algılama</string>
+    <string name="hint_editor_tamper_body">Bu uygulama klon olduğunu fark edip çalışmayı reddedebilir.</string>
+    <string name="hint_editor_tamper_more">Bankacılık uygulamaları ve bazı oyunlar değiştirilip değiştirilmediklerini kontrol eder. Klon olarak çalışmazsa orijinalini bunun yerine Korumalı alana veya bir alana ekle ya da TwinnDroid Lab\'da dene.</string>
+    <string name="hint_editor_build_title">Klonu derle</string>
+    <string name="hint_editor_build_body">Bu, klonunu derler ve kurar.</string>
+    <string name="hint_editor_build_more">Uygulama yeni bir paket adı ve imza alır, bu yüzden orijinale dokunmaz. İstediğin zaman geri gelip bir şeyleri değiştirebilir, sonra yeniden derleyebilirsin.</string>
+    <string name="hint_sandbox_add_title">Uygulama ekle</string>
+    <string name="hint_sandbox_add_body">Korumalı alana bir uygulama, APK veya dosya koy.</string>
+    <string name="hint_sandbox_add_more">Korumalı alan, uygulamaları Android\'in iş profilinde değiştirilmeden çalıştırır ve telefonunun geri kalanından ayrı tutar. Hiçbir şey değiştirilmediği için klonu reddeden uygulamalar burada genellikle çalışır.</string>
+    <string name="hint_sandbox_rules_title">Korumalı alan kuralları</string>
+    <string name="hint_sandbox_rules_body">Korumalı alanın uygulamalara neye izin vereceğini seç.</string>
+    <string name="hint_sandbox_rules_more">Kurallar, Korumalı alan ile telefonunun geri kalanı arasında nelerin geçeceğini belirler. Önem verdiğin uygulamaları eklemeden önce bir göz at.</string>
+    <string name="hint_sandbox_spaces_title">Alanlar</string>
+    <string name="hint_sandbox_spaces_body">Alanlar orijinal uygulamanın daha fazla kopyasını çalıştırır.</string>
+    <string name="hint_sandbox_spaces_more">Her alan, Android\'in kendi klon profillerinden biridir ve kendi uygulamaları ile verisi vardır. Uygulamalar değiştirilmeden girer, böylece aynı uygulamayı farklı hesaplarla birden fazla kez çalıştırabilirsin. Alan oluşturmak için Shizuku gerekir.</string>
+    <string name="hint_extract_main_title">APK çıkar</string>
+    <string name="hint_extract_main_body">APK dosyasını kaydetmek için bir uygulamaya dokun.</string>
+    <string name="hint_extract_main_more">Çıkar, kurulu bir uygulamayı saklayabileceğin, paylaşabileceğin veya sonra klonlayabileceğin bir dosya olarak kopyalar.</string>
+    <string name="hint_settings_appearance_title">Görünüm</string>
+    <string name="hint_settings_appearance_body">Temayı ve arka planı buradan değiştir.</string>
+    <string name="hint_settings_appearance_more">Renkleri, bir arka planı, bir üst alanı, cam kartları ve daha fazlasını seç. Kendi temalarını da kaydedebilirsin.</string>
+    <string name="hint_settings_help_title">Yardım ve geri bildirim</string>
+    <string name="hint_settings_help_body">Bir hata mı buldun? Buradan bildirebilirsin.</string>
+    <string name="hint_settings_help_more">Sorun bildir, GitHub\'a giden kısa bir form açar. İpuçlarını geçip geri istersen İpuçlarını tekrar göster de burada.</string>
+    <string name="hint_settings_whats_new_title">Yenilikler</string>
+    <string name="hint_settings_whats_new_body">Bu sürümde nelerin değiştiğine bak.</string>
+    <string name="hint_settings_whats_new_more">Sahip olduğun sürümde nelerin yeni, değişmiş, düzeltilmiş veya kaldırılmış olduğunu listeler. Güncellemelerden sonra da burada kalır.</string>
+    <string name="hint_appearance_intro_title">Açılış animasyonu</string>
+    <string name="hint_appearance_intro_body">Uygulamanın nasıl açılacağını seç.</string>
+    <string name="hint_appearance_intro_more">Uygulama başlarken tema renklerinde kısa bir giriş oynar. Kapalı, Hızlı veya Varsayılan seç.</string>
+    <string name="opening_animation">Açılış animasyonu</string>
+    <string name="opening_animation_desc">Uygulamayı açtığında tema renklerinde kısa bir giriş. Atlamak için dokun.</string>
+    <string name="opening_off">Kapalı</string>
+    <string name="opening_fast">Hızlı</string>
+    <string name="opening_default">Varsayılan</string>
+    <string name="whats_new_see">Yenilikleri gör</string>
+    <string name="whats_new_hide">Yenilikleri gizle</string>
+    <string name="whats_new_title">%1$s sürümündeki yenilikler</string>
+    <string name="whats_new_new">Yeni</string>
+    <string name="whats_new_changed_h">Değişti</string>
+    <string name="whats_new_fixed_h">Düzeltildi</string>
+    <string name="whats_new_removed_h">Kaldırıldı</string>
+    <string name="whats_new_full">Tam değişiklik günlüğü</string>
+    <string-array name="whats_new_added">
+        <item>Alanlar: Korumalı alan sekmesi, izin veren telefonlarda ek alanlar oluşturabilir. Uygulamalar kendi verileriyle ve değiştirilmeden girer, böylece klonu reddeden uygulamalar da birden fazla kez çalışabilir.</item>
+        <item>Alan uygulamalarına kısayollar: uygulamanın menüsünden ekle ya da başlatıcında Korumalı alan uygulaması altından bul.</item>
+        <item>Alanlar için daha fazlası: orijinal uygulamayı düzenleyiciden bir alana kur ve bir alanı yeniden başlatmaya kadar duraklat.</item>
+        <item>Sorun bildir: Ayarlar → Yardım ve geri bildirim, uygulaman, sürümün ve telefonunla önceden doldurulmuş bir GitHub formu açar. GitHub\'da sen göndermeden hiçbir şey gönderilmez.</item>
+        <item>Uygulama içi güncellemeler: varsayılan olarak kapalı. Ayarlar → Güncellemeler bölümünden aç; TwinnDroid resmi güncellemeyi indirir, benim anahtarımla imzalandığını kontrol eder, sonra Android sana sorar.</item>
+        <item>Lab\'ı uygulamada indir: uygulama içi güncellemelerle aynı anahtarı kullanır ve Android\'in yükleyicisi açılmadan önce Lab\'ın kendi anahtarını kontrol eder.</item>
+        <item>Neden başlamıyor? Bir klonun menüsünde ve derlemeden sonra Test başlatma ekranında. Klonu birkaç saniye çalıştırır ve neden kapandığını sade sözlerle söyler.</item>
+        <item>TwinnDroid Lab: deneysel bir yardımcı uygulama ve ayrı bir indirme; Lab\'da aç bağlantısı var.</item>
+        <item>İlk seferlik ipuçları: yeni kurulumda ekran başına bir kez görünür. İstediğin zaman atla, Ayarlar → Yardım ve geri bildirim → İpuçlarını tekrar göster ile geri getir.</item>
+        <item>Açılış animasyonu: tema renklerinde kısa bir giriş. Görünüm\'de veya ana Ayarlar ekranında Kapalı, Hızlı veya Varsayılan seç.</item>
+        <item>Yenilikler: bu liste, tam burada Ayarlar\'da.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>Yedekler: alanlar artık yedeklerinde ve geri yüklerken onları yeniden oluşturmayı önerir. Verileri ve oturumları yedekte yok, bu yüzden sıfırdan başlarlar.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Shizuku kurulumları artık zaman aşımına uğramıyor.</item>
+        <item>Özel erişim artık Android 8 ve 9\'da doğru görünüyor.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

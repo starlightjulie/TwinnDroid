@@ -411,4 +411,204 @@
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk or .apkm file</string>
     <string name="sandbox_send_files_desc">E go copy files enter Download/TwinnDroid inside sandbox</string>
     <string name="sandbox_bring_files_desc">E go copy files from sandbox enter your Download/TwinnDroid</string>
+    <string name="spaces_new">New space</string>
+    <string name="spaces_default_name">Space %1$d</string>
+    <string name="spaces_create">Create</string>
+    <string name="spaces_about">Separate space wey Android keep far from your other apps. Apps inside dey keep their real name, so apps wey no gree clone go work here. Each space get im own app data, but photos and media dey shared with your personal side.</string>
+    <string name="spaces_empty">Nothing dey this space yet. Add app to start.</string>
+    <string name="spaces_rename">Change name</string>
+    <string name="spaces_delete">Delete space</string>
+    <string name="spaces_delete_title">Delete %1$s?</string>
+    <string name="spaces_delete_desc">This one go delete the space and everything inside, including every app data and logins. You no fit undo am.</string>
+    <string name="spaces_remove_app">Comot from space</string>
+    <string name="spaces_need_shizuku">To make spaces and add apps inside need Shizuku. To open apps wey don dey inside space go work without am.</string>
+    <string name="spaces_unsupported">This phone no allow extra spaces.</string>
+    <string name="spaces_full">This phone no allow more spaces again.</string>
+    <string name="spaces_failed">E no work: %1$s</string>
+    <string name="spaces_add_hint">E go add copy of the app to this space, without change. E go start with fresh data.</string>
+    <string name="lab_title">TwinnDroid Lab (experiment)</string>
+    <string name="lab_desc">Separate app wey dey run apps inside am, no limit for how many. E no dey keep them apart: apps inside Lab fit read each other data, so no put anything wey sensitive inside. For real separation, use sandbox or spaces.</string>
+    <string name="lab_open">Open Lab</string>
+    <string name="lab_get">Get Lab</string>
+    <string name="update_in_app">Download and install updates inside TwinnDroid</string>
+    <string name="update_in_app_desc">E no go browser. Dem go check the download with the official signing key first.</string>
+    <string name="update_downloading">E dey download the update…</string>
+    <string name="update_checking">E dey check the download…</string>
+    <string name="update_installing">E dey give Android…</string>
+    <string name="update_open_page">Open release page</string>
+    <string name="update_err_download">The download no finish.</string>
+    <string name="update_err_signer">Dem no sign the download with the official TwinnDroid key, so dem no install am.</string>
+    <string name="update_err_older">The download no new pass the version wey you get.</string>
+    <string name="update_err_unreadable">E no possible to read the download as TwinnDroid update.</string>
+    <string name="update_err_install">Android no fit install the update.</string>
+    <string name="spaces_pause">Pause till restart</string>
+    <string name="spaces_resume">Resume space</string>
+    <string name="spaces_paused">E don pause</string>
+    <string name="spaces_install_original">Install original inside space</string>
+    <string name="spaces_install_original_hint">E go put copy of this app wey nobody touch inside space, with fresh data.</string>
+    <string name="spaces_pick">Pick space</string>
+    <string name="spaces_installed">Dem don add am to %1$s.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="one">Make %1$d space again?</item>
+        <item quantity="other">Make %1$d spaces again?</item>
+    </plurals>
+    <string name="spaces_restore_desc">This backup get spaces inside. TwinnDroid fit make dem again and add the apps wey dey this phone. Their data and logins no dey the backup, so dem go start fresh. E need Shizuku.</string>
+    <string name="spaces_restore_skipped">Dem leave dem because dem no dey this phone: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="one">E don make %1$d space again.</item>
+        <item quantity="other">E don make %1$d spaces again.</item>
+    </plurals>
+    <string name="spaces_recreate">Make again</string>
+    <string name="lab_open_app">Open for Lab</string>
+    <string name="help_feedback">Help and feedback</string>
+    <string name="help_feedback_desc">You see bug, you get idea, or app no wan work? Tell me for GitHub.</string>
+    <string name="report_title">Report problem</string>
+    <string name="report_bug">Bug report</string>
+    <string name="report_bug_desc">Something for TwinnDroid no dey work well.</string>
+    <string name="report_suggestion">Suggestion</string>
+    <string name="report_suggestion_desc">Idea to make TwinnDroid better.</string>
+    <string name="report_app">App no wan clone or run</string>
+    <string name="report_app_desc">One particular app dey fail as clone, for sandbox or for space.</string>
+    <string name="report_send">Send</string>
+    <string name="report_continue">Open GitHub anyway</string>
+    <string name="report_footer">This go open GitHub for your browser. Nothing go send until you submit am there.</string>
+    <string name="report_trimmed">Dem cut some text make e fit. You fit add the rest for GitHub.</string>
+    <string name="report_no_browser">E no fit open browser. Copy the link and open am yourself.</string>
+    <string name="report_copy_link">Copy link</string>
+    <string name="report_link_copied">Link don copy</string>
+    <string name="report_device">Phone details</string>
+    <string name="report_this_app">Report this app</string>
+    <string name="report_field_title">Title</string>
+    <string name="report_field_what">Wetin happen?</string>
+    <string name="report_field_expected">Wetin you expect make e happen?</string>
+    <string name="report_field_steps">Steps to make am happen again</string>
+    <string name="report_field_idea">Your idea</string>
+    <string name="report_field_app_name">App name</string>
+    <string name="report_field_package">Package name</string>
+    <string name="report_field_app_version">App version</string>
+    <string name="report_field_tamper">Tamper scan result</string>
+    <string name="report_field_problem">Wetin dey go wrong?</string>
+    <string name="report_field_tried">Where you try am?</string>
+    <string name="report_field_version">TwinnDroid version</string>
+    <string name="report_field_official">Na the official build be this?</string>
+    <string name="report_field_android">Android version</string>
+    <string name="report_field_phone">Phone model</string>
+    <string name="report_official_yes">Yes</string>
+    <string name="report_official_no">No</string>
+    <string name="report_official_unsure">I no sure</string>
+    <string name="report_problem_install">E no wan install</string>
+    <string name="report_problem_closes">E dey close sharp sharp</string>
+    <string name="report_problem_crashes">E dey crash later</string>
+    <string name="report_problem_signin">Sign-in dey fail</string>
+    <string name="report_problem_other">Other</string>
+    <string name="report_tried_clone">As clone</string>
+    <string name="report_tried_sandbox">For sandbox</string>
+    <string name="report_tried_space">For space</string>
+    <string name="report_tried_lab">For Lab</string>
+    <string name="start_check">Why e no wan start?</string>
+    <string name="start_check_running">E dey start %1$s and dey watch am for few seconds…</string>
+    <string name="start_cause_signature">The app dey check im own signature. Dem sign clone with different key, so e dey refuse run.</string>
+    <string name="start_cause_tamper">Anti-tamper protection stop am. Dem build the app to refuse copies wey dem sign again, and no cloner wey no need root fit pass that one.</string>
+    <string name="start_cause_missing">Something wey the app need no dey, like Google Play services or library wey e dey expect.</string>
+    <string name="start_cause_permission">Dem refuse give the app permission wey e need to start.</string>
+    <string name="start_cause_fine">E start and e dey run.</string>
+    <string name="start_cause_unknown">E close, but the log no talk clear why.</string>
+    <string name="start_no_launcher">This clone no get screen to open, so we no fit test-start am.</string>
+    <string name="start_check_failed">The check no fit run: %1$s</string>
+    <string name="start_evidence">Log line: %1$s</string>
+    <string name="start_show_log">Show log</string>
+    <string name="start_hide_log">Hide log</string>
+    <string name="start_copy_log">Copy log</string>
+    <string name="start_needs_shizuku">This check dey start the app and read im log, and e need Shizuku. Na wetin the scan of the app talk dey here instead.</string>
+    <string name="start_no_scan_result">The scan no see any protection wey we know for this app.</string>
+    <string name="start_try_space">Try am for space</string>
+    <string name="start_try_sandbox">Use the sandbox</string>
+    <string name="test_launch">Test launch</string>
+    <string name="lab_getting">Dey get TwinnDroid Lab</string>
+    <string name="lab_downloading">Dey download TwinnDroid Lab…</string>
+    <string name="lab_err_install">Android no fit install Lab.</string>
+    <string name="lab_looking">Dey look for the latest Lab…</string>
+    <string name="lab_not_attached">Lab never dey attach to the latest release.</string>
+    <string name="lab_err_signer">The download no get Lab key sign am, so we no install am.</string>
+    <string name="lab_err_unreadable">We no fit read the download as TwinnDroid Lab.</string>
+    <string name="lab_play_protect">Play Protect fit talk say Lab na unsafe app, because dem build am for older Android. Lab must be like dat so e fit run other apps inside am. To install am, tap More details, then Install anyway.</string>
+    <string name="hints_got_it">I don understand</string>
+    <string name="hints_skip">Skip hints</string>
+    <string name="hints_more_title">More about this</string>
+    <string name="hints_skipped">Hints don off. Turn dem on again for Settings → Help and feedback.</string>
+    <string name="hints_show_again">Show hints again</string>
+    <string name="hints_back_on">Hints don come back. Dem go show as you dey open each screen.</string>
+    <string name="hint_home_list_title">Your clones</string>
+    <string name="hint_home_list_body">Every clone wey you make go show here.</string>
+    <string name="hint_home_list_more">Clone na copy of app wey get im own package name, so e dey install beside the original. You fit get as many as you want, each one get im own name and icon.</string>
+    <string name="hint_home_menu_title">Clone menu</string>
+    <string name="hint_home_menu_body">Edit, rebuild or remove clone from this menu.</string>
+    <string name="hint_home_menu_more">Rebuild dey make fresh copy, na wetin you need after the original app update. Comot from list only dey forget the clone here; to uninstall am na another item.</string>
+    <string name="hint_new_pick_title">Pick app</string>
+    <string name="hint_new_pick_body">Tap app to make clone of am.</string>
+    <string name="hint_new_pick_more">You fit clone app wey dey installed for this phone, or start from APK file with the button for top. After that you fit change the name and icon before dem build am.</string>
+    <string name="hint_editor_tamper_title">Clone detection</string>
+    <string name="hint_editor_tamper_body">This app fit notice say e be clone and refuse to run.</string>
+    <string name="hint_editor_tamper_more">Bank apps and some games dey check if dem don change am. If e no run as clone, add the original to the Sandbox or to space instead, or try am for TwinnDroid Lab.</string>
+    <string name="hint_editor_build_title">Build the clone</string>
+    <string name="hint_editor_build_body">This one go build your clone and install am.</string>
+    <string name="hint_editor_build_more">The app go get new package name and signature, so e no go touch the original. You fit come back any time change things, then build again.</string>
+    <string name="hint_sandbox_add_title">Add app</string>
+    <string name="hint_sandbox_add_body">Put app, APK or some files inside the Sandbox.</string>
+    <string name="hint_sandbox_add_more">Sandbox dey run apps as dem be, no change, inside Android work profile, wey dey separate from the rest of your phone. Because nothing change, apps wey dey refuse clone dey usually work here.</string>
+    <string name="hint_sandbox_rules_title">Sandbox rules</string>
+    <string name="hint_sandbox_rules_body">Choose wetin Sandbox go allow apps do.</string>
+    <string name="hint_sandbox_rules_more">The rules dey cover wetin fit pass between Sandbox and the rest of your phone. Check dem before you add apps wey you care about.</string>
+    <string name="hint_sandbox_spaces_title">Spaces</string>
+    <string name="hint_sandbox_spaces_body">Spaces dey run more copies of the original app.</string>
+    <string name="hint_sandbox_spaces_more">Each space na one of Android own clone profiles, wey get im own apps and data. Apps dey enter as dem be, no change, so you fit run the same app many times with different accounts. To make space, you need Shizuku.</string>
+    <string name="hint_extract_main_title">Comot APK</string>
+    <string name="hint_extract_main_body">Tap app to save im APK file.</string>
+    <string name="hint_extract_main_more">Comot dey copy app wey dey installed come out as file wey you fit keep, share or clone later.</string>
+    <string name="hint_settings_appearance_title">Look and feel</string>
+    <string name="hint_settings_appearance_body">Change the theme and backdrop here.</string>
+    <string name="hint_settings_appearance_more">Pick colours, background, header, glass cards and more. You fit save your own themes too.</string>
+    <string name="hint_settings_help_title">Help and feedback</string>
+    <string name="hint_settings_help_body">You see bug? You fit report am from here.</string>
+    <string name="hint_settings_help_more">Report problem dey open short form wey go GitHub. Na here Show hints again dey too, if you skip dem and you want dem back.</string>
+    <string name="hint_settings_whats_new_title">Wetin new</string>
+    <string name="hint_settings_whats_new_body">See wetin change for this version.</string>
+    <string name="hint_settings_whats_new_more">E dey list wetin new, wetin change, wetin dem fix or wetin dem remove for the version wey you get. E dey stay here after updates.</string>
+    <string name="hint_appearance_intro_title">Opening animation</string>
+    <string name="hint_appearance_intro_body">Pick how the app go open.</string>
+    <string name="hint_appearance_intro_more">Short intro for your theme colours go play when the app start. Choose Off, Fast or Default.</string>
+    <string name="opening_animation">Opening animation</string>
+    <string name="opening_animation_desc">Short intro for your theme colours when you open the app. Tap am to skip.</string>
+    <string name="opening_off">Off</string>
+    <string name="opening_fast">Fast</string>
+    <string name="opening_default">Default</string>
+    <string name="whats_new_see">See wetin new</string>
+    <string name="whats_new_hide">Hide wetin new</string>
+    <string name="whats_new_title">Wetin new for %1$s</string>
+    <string name="whats_new_new">New</string>
+    <string name="whats_new_changed_h">Changed</string>
+    <string name="whats_new_fixed_h">Fixed</string>
+    <string name="whats_new_removed_h">Removed</string>
+    <string name="whats_new_full">Full changelog</string>
+    <string-array name="whats_new_added">
+        <item>Spaces: the Sandbox tab fit make extra spaces for phones wey allow am. Apps dey enter as dem be with their own data, so apps wey refuse clone fit still run more than once.</item>
+        <item>Shortcuts to space apps: add one from the app menu, or from your launcher under Sandbox app.</item>
+        <item>More for spaces: install the original app inside space from the editor, and pause space till restart.</item>
+        <item>Report problem: Settings → Help and feedback dey open GitHub form wey don already carry your app, version and phone. Nothing go send until you submit am for GitHub.</item>
+        <item>In-app updates: dem off by default. Turn am on for Settings → Updates and TwinnDroid go download the official update, check say my key sign am, then Android go ask you.</item>
+        <item>Get Lab inside the app: e dey use the same switch as in-app updates, and e dey check Lab own key before Android installer open.</item>
+        <item>Why e no wan start? E dey for clone menu, and for Test launch after build. E dey run the clone for few seconds and tell you for plain words why e close.</item>
+        <item>TwinnDroid Lab: experimental companion app and separate download, with Open for Lab link.</item>
+        <item>First-time hints: dem dey show once for each screen for fresh install. Skip dem any time, and bring dem back from Settings → Help and feedback → Show hints again.</item>
+        <item>Opening animation: short intro for your theme colours. Choose Off, Fast or Default for Appearance or for the main Settings screen.</item>
+        <item>Wetin new: this list, right here for Settings.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>Backups: spaces dey inside your backups now, and restore dey offer to make dem again. Their data and logins no dey inside the backup, so dem go start fresh.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Shizuku installs no dey time out again.</item>
+        <item>Special access dey show correct now for Android 8 and 9.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

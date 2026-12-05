@@ -419,4 +419,212 @@
     <string name="sandbox_add_apk_desc">ملف ‎.apk أو ‎.apks أو ‎.xapk أو ‎.apkm</string>
     <string name="sandbox_send_files_desc">بينسخ الملفات لـ Download/TwinnDroid جوه مساحة العزل</string>
     <string name="sandbox_bring_files_desc">بينسخ الملفات من مساحة العزل لـ Download/TwinnDroid عندك</string>
+    <string name="spaces_new">مساحة جديدة</string>
+    <string name="spaces_default_name">مساحة %1$d</string>
+    <string name="spaces_create">إنشاء</string>
+    <string name="spaces_about">مساحة منفصلة أندرويد بيفصلها عن باقي تطبيقاتك. التطبيقات فيها بتفضل باسمها الحقيقي، فالتطبيقات اللي بترفض النسخ بتشتغل هنا. كل مساحة ليها بيانات تطبيقات لوحدها، بس الصور والوسائط مشتركة مع الجانب الشخصي.</string>
+    <string name="spaces_empty">مفيش حاجة في المساحة دي لسه. ضيف تطبيق عشان تبدأ.</string>
+    <string name="spaces_rename">إعادة تسمية</string>
+    <string name="spaces_delete">امسح المساحة</string>
+    <string name="spaces_delete_title">تمسح %1$s؟</string>
+    <string name="spaces_delete_desc">ده هيمسح المساحة وكل حاجة فيها، ومعاها بيانات كل تطبيق وتسجيلات الدخول. مش هتقدر ترجعها.</string>
+    <string name="spaces_remove_app">شيل من المساحة</string>
+    <string name="spaces_need_shizuku">عمل مساحات وإضافة تطبيقات ليها محتاج Shizuku. فتح التطبيقات اللي موجودة في مساحة بيشتغل من غيره.</string>
+    <string name="spaces_unsupported">الموبايل ده مش بيسمح بمساحات زيادة.</string>
+    <string name="spaces_full">الموبايل ده مش بيسمح بمساحات تانية.</string>
+    <string name="spaces_failed">ماشتغلش: %1$s</string>
+    <string name="spaces_add_hint">بيضيف نسخة من التطبيق للمساحة دي من غير تعديل. بتبدأ ببيانات جديدة.</string>
+    <string name="lab_title">TwinnDroid Lab (تجريبي)</string>
+    <string name="lab_desc">تطبيق منفصل بيشغّل التطبيقات جواه من غير حد لعددها. بس مش بيفصل بينهم: تطبيقات Lab تقدر تقرا بيانات بعض، فماتحطش فيه حاجة حساسة. للفصل الحقيقي، استخدم مساحة العزل أو المساحات.</string>
+    <string name="lab_open">افتح Lab</string>
+    <string name="lab_get">هات Lab</string>
+    <string name="update_in_app">نزّل التحديثات وثبّتها جوه TwinnDroid</string>
+    <string name="update_in_app_desc">من غير المتصفح. التنزيل بيتفحص الأول على مفتاح التوقيع الرسمي.</string>
+    <string name="update_downloading">بينزّل التحديث…</string>
+    <string name="update_checking">بيفحص التنزيل…</string>
+    <string name="update_installing">بيسلّمه لأندرويد…</string>
+    <string name="update_open_page">افتح صفحة الإصدار</string>
+    <string name="update_err_download">التنزيل ماخلصش.</string>
+    <string name="update_err_signer">التنزيل مش متوقّع بمفتاح TwinnDroid الرسمي، عشان كده ماتثبّتش.</string>
+    <string name="update_err_older">التنزيل مش أحدث من النسخة اللي عندك.</string>
+    <string name="update_err_unreadable">ماقدرناش نقرأ التنزيل كتحديث لـ TwinnDroid.</string>
+    <string name="update_err_install">أندرويد ماقدرش يثبّت التحديث.</string>
+    <string name="spaces_pause">وقّف مؤقتًا لحد إعادة التشغيل</string>
+    <string name="spaces_resume">كمّل المساحة</string>
+    <string name="spaces_paused">واقفة مؤقتًا</string>
+    <string name="spaces_install_original">ثبّت الأصلي في مساحة</string>
+    <string name="spaces_install_original_hint">بيحط نسخة من التطبيق ده من غير تعديل في مساحة، ببيانات جديدة.</string>
+    <string name="spaces_pick">اختار مساحة</string>
+    <string name="spaces_installed">اتضاف لـ %1$s.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="zero">تعيد إنشاء %1$d مساحة؟</item>
+        <item quantity="one">تعيد إنشاء مساحة (%1$d)؟</item>
+        <item quantity="two">تعيد إنشاء مساحتين (%1$d)؟</item>
+        <item quantity="few">تعيد إنشاء %1$d مساحات؟</item>
+        <item quantity="many">تعيد إنشاء %1$d مساحة؟</item>
+        <item quantity="other">تعيد إنشاء %1$d مساحة؟</item>
+    </plurals>
+    <string name="spaces_restore_desc">النسخة الاحتياطية دي فيها مساحات. TwinnDroid يقدر يعملها تاني ويضيف التطبيقات اللي متثبتة على الموبايل ده. بياناتها وتسجيلات الدخول مش في النسخة الاحتياطية، فبتبدأ من الصفر. محتاج Shizuku.</string>
+    <string name="spaces_restore_skipped">اتسابت عشان مش متثبتة هنا: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="zero">اتعمل تاني %1$d مساحة.</item>
+        <item quantity="one">اتعملت تاني مساحة (%1$d).</item>
+        <item quantity="two">اتعملت تاني مساحتين (%1$d).</item>
+        <item quantity="few">اتعملت تاني %1$d مساحات.</item>
+        <item quantity="many">اتعملت تاني %1$d مساحة.</item>
+        <item quantity="other">اتعملت تاني %1$d مساحة.</item>
+    </plurals>
+    <string name="spaces_recreate">أعد الإنشاء</string>
+    <string name="lab_open_app">افتح في Lab</string>
+    <string name="help_feedback">المساعدة والملاحظات</string>
+    <string name="help_feedback_desc">لقيت مشكلة، أو عندك فكرة، أو تطبيق مش شغّال؟ قولي عليه على GitHub.</string>
+    <string name="report_title">بلّغ عن مشكلة</string>
+    <string name="report_bug">بلاغ عن مشكلة</string>
+    <string name="report_bug_desc">حاجة في TwinnDroid مش شغّالة صح.</string>
+    <string name="report_suggestion">اقتراح</string>
+    <string name="report_suggestion_desc">فكرة تخلّي TwinnDroid أحسن.</string>
+    <string name="report_app">تطبيق مابيتنسخش أو مابيشتغلش</string>
+    <string name="report_app_desc">تطبيق معيّن بيفشل كنسخة أو في مساحة العزل أو في مساحة.</string>
+    <string name="report_send">ابعت</string>
+    <string name="report_continue">افتح GitHub برضه</string>
+    <string name="report_footer">ده بيفتح GitHub في المتصفح. مفيش حاجة بتتبعت غير لما تبعتها إنت من هناك.</string>
+    <string name="report_trimmed">في كلام اتقصّر عشان يناسب. تقدر تضيف الباقي على GitHub.</string>
+    <string name="report_no_browser">ماقدرناش نفتح متصفح. انسخ الرابط وافتحه بنفسك.</string>
+    <string name="report_copy_link">انسخ الرابط</string>
+    <string name="report_link_copied">الرابط اتنسخ</string>
+    <string name="report_device">تفاصيل الموبايل</string>
+    <string name="report_this_app">بلّغ عن التطبيق ده</string>
+    <string name="report_field_title">العنوان</string>
+    <string name="report_field_what">إيه اللي حصل؟</string>
+    <string name="report_field_expected">كنت متوقع يحصل إيه؟</string>
+    <string name="report_field_steps">خطوات تكرار المشكلة</string>
+    <string name="report_field_idea">فكرتك</string>
+    <string name="report_field_app_name">اسم التطبيق</string>
+    <string name="report_field_package">اسم الحزمة</string>
+    <string name="report_field_app_version">إصدار التطبيق</string>
+    <string name="report_field_tamper">نتيجة فحص التلاعب</string>
+    <string name="report_field_problem">إيه اللي بيحصل غلط؟</string>
+    <string name="report_field_tried">جرّبته فين؟</string>
+    <string name="report_field_version">إصدار TwinnDroid</string>
+    <string name="report_field_official">ده الإصدار الرسمي؟</string>
+    <string name="report_field_android">إصدار أندرويد</string>
+    <string name="report_field_phone">موديل الموبايل</string>
+    <string name="report_official_yes">أيوه</string>
+    <string name="report_official_no">لأ</string>
+    <string name="report_official_unsure">مش متأكد</string>
+    <string name="report_problem_install">مابيتثبّتش</string>
+    <string name="report_problem_closes">بيقفل على طول</string>
+    <string name="report_problem_crashes">بيقفل بعد شوية</string>
+    <string name="report_problem_signin">تسجيل الدخول بيفشل</string>
+    <string name="report_problem_other">حاجة تانية</string>
+    <string name="report_tried_clone">كنسخة</string>
+    <string name="report_tried_sandbox">في مساحة العزل</string>
+    <string name="report_tried_space">في مساحة</string>
+    <string name="report_tried_lab">في Lab</string>
+    <string name="start_check">ليه مش بيشتغل؟</string>
+    <string name="start_check_running">بيشغّل %1$s ويراقبه كام ثانية…</string>
+    <string name="start_cause_signature">التطبيق بيتحقق من توقيعه. النسخة متوقّعة بمفتاح تاني، عشان كده بيرفض يشتغل.</string>
+    <string name="start_cause_tamper">حماية مكافحة التلاعب وقّفته. التطبيق متصمم يرفض النسخ اللي اتوقّعت تاني، ومفيش برنامج استنساخ من غير روت بيعدّي ده.</string>
+    <string name="start_cause_missing">في حاجة التطبيق محتاجها مش موجودة، زي خدمات Google Play أو مكتبة كان مستنيها.</string>
+    <string name="start_cause_permission">التطبيق اترفض يتاخد إذن محتاجه عشان يبدأ.</string>
+    <string name="start_cause_fine">بدأ وفضل شغّال.</string>
+    <string name="start_cause_unknown">اتقفل، بس السجل مش موضّح السبب أوي.</string>
+    <string name="start_no_launcher">النسخة دي ملهاش شاشة تتفتح، فمينفعش نجرّب تشغيلها.</string>
+    <string name="start_check_failed">الفحص ماقدرش يشتغل: %1$s</string>
+    <string name="start_evidence">سطر السجل: %1$s</string>
+    <string name="start_show_log">اعرض السجل</string>
+    <string name="start_hide_log">أخفي السجل</string>
+    <string name="start_copy_log">انسخ السجل</string>
+    <string name="start_needs_shizuku">الفحص ده بيشغّل التطبيق ويقرا سجله، ومحتاج Shizuku. دي نتيجة فحص التطبيق بدل كده.</string>
+    <string name="start_no_scan_result">الفحص مالقاش أي حماية معروفة في التطبيق ده.</string>
+    <string name="start_try_space">جرّبه في مساحة</string>
+    <string name="start_try_sandbox">استخدم مساحة العزل</string>
+    <string name="test_launch">تشغيل تجريبي</string>
+    <string name="lab_getting">بنجيب TwinnDroid Lab</string>
+    <string name="lab_downloading">بنزّل TwinnDroid Lab…</string>
+    <string name="lab_err_install">أندرويد معرفش يسطّب Lab.</string>
+    <string name="lab_looking">بندوّر على آخر نسخة من Lab…</string>
+    <string name="lab_not_attached">Lab لسه مش مرفوع على آخر إصدار.</string>
+    <string name="lab_err_signer">التنزيل مش موقّع بمفتاح Lab، عشان كده ما اتسطّبش.</string>
+    <string name="lab_err_unreadable">التنزيل ماينفعش يتقري على إنه TwinnDroid Lab.</string>
+    <string name="lab_play_protect">غالبًا Play Protect هيقول إن Lab تطبيق مش آمن، علشان معمول لإصدار أقدم من Android. Lab لازم يبقى كده علشان يشغّل تطبيقات تانية جواه. علشان تثبّته، دوس على مزيد من التفاصيل، وبعدين على التثبيت على أي حال.</string>
+    <string name="hints_got_it">تمام</string>
+    <string name="hints_skip">عدّي التلميحات</string>
+    <string name="hints_more_title">المزيد عن ده</string>
+    <string name="hints_skipped">التلميحات مقفولة. شغّلها تاني من الإعدادات → المساعدة والملاحظات.</string>
+    <string name="hints_show_again">وريني التلميحات تاني</string>
+    <string name="hints_back_on">التلميحات رجعت. هتظهر كل ما تفتح شاشة.</string>
+    <string name="hint_home_list_title">النسخ بتاعتك</string>
+    <string name="hint_home_list_body">كل نسخة بتعملها بتظهر هنا.</string>
+    <string name="hint_home_list_more">النسخة هي نسخة من التطبيق باسم حزمة خاص بيها، فبتتسطّب جنب الأصل. تقدر تعمل منها قد ما تحب، وكل واحدة ليها اسمها وأيقونتها.</string>
+    <string name="hint_home_menu_title">قايمة النسخة</string>
+    <string name="hint_home_menu_body">عدّل نسخة أو ابنيها تاني أو شيلها من القايمة دي.</string>
+    <string name="hint_home_menu_more">ابني تاني بتعمل نسخة جديدة، وده اللي محتاجه بعد ما التطبيق الأصلي يتحدّث. شيلها من القايمة بتنسى النسخة هنا بس؛ أما إلغاء التسطيب فخيار تاني لوحده.</string>
+    <string name="hint_new_pick_title">اختار تطبيق</string>
+    <string name="hint_new_pick_body">دوس على تطبيق عشان تعمل نسخة منه.</string>
+    <string name="hint_new_pick_more">تقدر تستنسخ تطبيق مسطّب على الموبايل ده، أو تبدأ من ملف APK بالزرار اللي فوق. وبعدين تقدر تغيّر الاسم والأيقونة قبل ما يتبني.</string>
+    <string name="hint_editor_tamper_title">اكتشاف النسخ</string>
+    <string name="hint_editor_tamper_body">التطبيق ده ممكن يحس إنه نسخة ويرفض يشتغل.</string>
+    <string name="hint_editor_tamper_more">تطبيقات البنوك وبعض الألعاب بتتأكد إنها ما اتعدّلتش. لو ما اشتغلش كنسخة، ضيف الأصل في مساحة العزل أو في مساحة بدل كده، أو جرّبه في TwinnDroid Lab.</string>
+    <string name="hint_editor_build_title">ابني النسخة</string>
+    <string name="hint_editor_build_body">ده بيبني نسختك ويسطّبها.</string>
+    <string name="hint_editor_build_more">التطبيق بياخد اسم حزمة وتوقيع جديدين، فمش بيلمس الأصل. تقدر ترجع وتغيّر أي حاجة في أي وقت، وبعدين تبني تاني.</string>
+    <string name="hint_sandbox_add_title">ضيف تطبيق</string>
+    <string name="hint_sandbox_add_body">حط تطبيق أو APK أو شوية ملفات في مساحة العزل.</string>
+    <string name="hint_sandbox_add_more">مساحة العزل بتشغّل التطبيقات من غير تعديل جوه ملف العمل بتاع أندرويد، منفصلة عن باقي موبايلك. ولأن مفيش حاجة بتتعدّل، التطبيقات اللي بترفض النسخ بتشتغل هنا غالبًا.</string>
+    <string name="hint_sandbox_rules_title">قواعد مساحة العزل</string>
+    <string name="hint_sandbox_rules_body">اختار مساحة العزل بتسمح للتطبيقات بإيه.</string>
+    <string name="hint_sandbox_rules_more">القواعد بتحدد إيه اللي بيعدّي بين مساحة العزل وباقي موبايلك. بُص عليها قبل ما تضيف تطبيقات مهمة بالنسبة لك.</string>
+    <string name="hint_sandbox_spaces_title">المساحات</string>
+    <string name="hint_sandbox_spaces_body">المساحات بتشغّل نسخ أكتر من التطبيق الأصلي.</string>
+    <string name="hint_sandbox_spaces_more">كل مساحة هي واحدة من ملفات النسخ بتاعة أندرويد نفسه، ليها تطبيقاتها وبياناتها. التطبيقات بتدخل من غير تعديل، فتقدر تشغّل نفس التطبيق أكتر من مرة بحسابات مختلفة. عمل مساحة محتاج Shizuku.</string>
+    <string name="hint_extract_main_title">استخراج APK</string>
+    <string name="hint_extract_main_body">دوس على تطبيق عشان تحفظ ملف APK بتاعه.</string>
+    <string name="hint_extract_main_more">الاستخراج بينسخ تطبيق مسطّب في ملف تقدر تحتفظ بيه أو تشاركه أو تستنسخه بعدين.</string>
+    <string name="hint_settings_appearance_title">الشكل والمظهر</string>
+    <string name="hint_settings_appearance_body">غيّر الثيم والخلفية من هنا.</string>
+    <string name="hint_settings_appearance_more">اختار ألوان وخلفية وهيدر وكروت زجاجية وغير كده. وتقدر تحفظ ثيمات بتاعتك كمان.</string>
+    <string name="hint_settings_help_title">المساعدة والملاحظات</string>
+    <string name="hint_settings_help_body">لقيت مشكلة؟ تقدر تبلّغ عنها من هنا.</string>
+    <string name="hint_settings_help_more">بلّغ عن مشكلة بيفتح نموذج قصير بيروح على GitHub. وهنا كمان وريني التلميحات تاني، لو عدّيتها وعايزها ترجع.</string>
+    <string name="hint_settings_whats_new_title">إيه الجديد</string>
+    <string name="hint_settings_whats_new_body">شوف إيه اللي اتغيّر في الإصدار ده.</string>
+    <string name="hint_settings_whats_new_more">بيعرض الجديد والمتغيّر والمتصلّح والمتشال في الإصدار اللي معاك. وبيفضل هنا بعد التحديثات.</string>
+    <string name="hint_appearance_intro_title">حركة الافتتاح</string>
+    <string name="hint_appearance_intro_body">اختار التطبيق يفتح إزاي.</string>
+    <string name="hint_appearance_intro_more">مقدمة قصيرة بألوان الثيم بتاعك بتشتغل لما التطبيق يبدأ. اختار إيقاف أو سريعة أو افتراضية.</string>
+    <string name="opening_animation">حركة الافتتاح</string>
+    <string name="opening_animation_desc">مقدمة قصيرة بألوان الثيم بتاعك لما تفتح التطبيق. دوس عليها عشان تعدّيها.</string>
+    <string name="opening_off">إيقاف</string>
+    <string name="opening_fast">سريعة</string>
+    <string name="opening_default">افتراضية</string>
+    <string name="whats_new_see">شوف إيه الجديد</string>
+    <string name="whats_new_hide">اخفي إيه الجديد</string>
+    <string name="whats_new_title">إيه الجديد في %1$s</string>
+    <string name="whats_new_new">جديد</string>
+    <string name="whats_new_changed_h">اتغيّر</string>
+    <string name="whats_new_fixed_h">اتصلّح</string>
+    <string name="whats_new_removed_h">اتشال</string>
+    <string name="whats_new_full">سجل التغييرات الكامل</string>
+    <string-array name="whats_new_added">
+        <item>المساحات: تبويب مساحة العزل يقدر يعمل مساحات زيادة على الموبايلات اللي بتسمح بكده. التطبيقات بتدخل من غير تعديل وببياناتها الخاصة، فالتطبيقات اللي بترفض النسخ تقدر تشتغل أكتر من مرة.</item>
+        <item>اختصارات لتطبيقات المساحات: ضيف واحد من قايمة التطبيق، أو من اللانشر تحت تطبيق في مساحة العزل.</item>
+        <item>المزيد للمساحات: سطّب التطبيق الأصلي في مساحة من المحرر، ووقّف مساحة مؤقتًا لحد إعادة التشغيل.</item>
+        <item>بلّغ عن مشكلة: الإعدادات → المساعدة والملاحظات بيفتح نموذج GitHub متعبّي بتطبيقك وإصدارك وموبايلك. مفيش حاجة بتتبعت لحد ما تبعتها إنت على GitHub.</item>
+        <item>التحديثات جوه التطبيق: مقفولة تلقائيًا. شغّلها من الإعدادات → التحديثات، وTwinnDroid بينزّل التحديث الرسمي ويتأكد إنه موقّع بمفتاحي، وبعدين أندرويد بيسألك.</item>
+        <item>هات Lab جوه التطبيق: بيستخدم نفس مفتاح التشغيل بتاع التحديثات جوه التطبيق، وبيتأكد من مفتاح Lab نفسه قبل ما مسطّب أندرويد يفتح.</item>
+        <item>ليه مش بيشتغل؟ هتلاقيه في قايمة النسخة، وفي تشغيل تجريبي بعد البناء. بيشغّل النسخة كام ثانية وبيقولك بكلام بسيط ليه اتقفلت.</item>
+        <item>TwinnDroid Lab: تطبيق مرافق تجريبي وتنزيل لوحده، فيه لينك افتح في Lab.</item>
+        <item>تلميحات أول مرة: بتظهر مرة لكل شاشة على تسطيب جديد. عدّيها في أي وقت، وارجّعها من الإعدادات → المساعدة والملاحظات → وريني التلميحات تاني.</item>
+        <item>حركة الافتتاح: مقدمة قصيرة بألوان الثيم بتاعك. اختار إيقاف أو سريعة أو افتراضية من الشكل أو من شاشة الإعدادات الرئيسية.</item>
+        <item>إيه الجديد: القايمة دي، هنا في الإعدادات.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>النسخ الاحتياطية: المساحات بقت ضمن نسخك الاحتياطية، والاستعادة بتعرض عليك تعملها تاني. بياناتها وتسجيلات الدخول مش في النسخة الاحتياطية، فبتبدأ من جديد.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>تسطيب Shizuku مبقاش بيخلص عليه الوقت.</item>
+        <item>الوصول الخاص بقى بيظهر صح على أندرويد 8 و9.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

@@ -415,4 +415,208 @@
     <string name="sandbox_add_apk_desc">Файл .apk, .apks, .xapk или .apkm</string>
     <string name="sandbox_send_files_desc">Копирует файлы в Download/TwinnDroid внутри песочницы</string>
     <string name="sandbox_bring_files_desc">Копирует файлы из песочницы в ваш Download/TwinnDroid</string>
+    <string name="spaces_new">Новое пространство</string>
+    <string name="spaces_default_name">Пространство %1$d</string>
+    <string name="spaces_create">Создать</string>
+    <string name="spaces_about">Отдельное пространство, которое Android держит отдельно от других приложений. Приложения здесь сохраняют настоящее имя, поэтому работают даже те, что не дают себя клонировать. У каждого пространства свои данные приложений, но фото и медиафайлы общие с личным профилем.</string>
+    <string name="spaces_empty">В этом пространстве пока ничего нет. Добавьте приложение, чтобы начать.</string>
+    <string name="spaces_rename">Переименовать</string>
+    <string name="spaces_delete">Удалить пространство</string>
+    <string name="spaces_delete_title">Удалить %1$s?</string>
+    <string name="spaces_delete_desc">Пространство будет удалено вместе со всем содержимым, включая данные и входы во всех приложениях. Это нельзя отменить.</string>
+    <string name="spaces_remove_app">Убрать из пространства</string>
+    <string name="spaces_need_shizuku">Чтобы создавать пространства и добавлять в них приложения, нужен Shizuku. Открывать уже добавленные приложения можно и без него.</string>
+    <string name="spaces_unsupported">Этот телефон не позволяет создавать дополнительные пространства.</string>
+    <string name="spaces_full">Этот телефон не позволяет создать больше пространств.</string>
+    <string name="spaces_failed">Не получилось: %1$s</string>
+    <string name="spaces_add_hint">Добавляет в это пространство неизменённую копию приложения. Оно начнёт с чистыми данными.</string>
+    <string name="lab_title">TwinnDroid Lab (экспериментально)</string>
+    <string name="lab_desc">Отдельное приложение, которое запускает приложения внутри себя, без ограничения по количеству. Но оно их не разделяет: приложения в Lab могут читать данные друг друга, поэтому не кладите туда ничего важного. Для настоящего разделения используйте песочницу или пространства.</string>
+    <string name="lab_open">Открыть Lab</string>
+    <string name="lab_get">Скачать Lab</string>
+    <string name="update_in_app">Скачивать и устанавливать обновления прямо в TwinnDroid</string>
+    <string name="update_in_app_desc">Без браузера. Скачанный файл сначала проверяется по официальному ключу подписи.</string>
+    <string name="update_downloading">Скачиваем обновление…</string>
+    <string name="update_checking">Проверяем скачанный файл…</string>
+    <string name="update_installing">Передаём Android…</string>
+    <string name="update_open_page">Открыть страницу релиза</string>
+    <string name="update_err_download">Загрузка не завершилась.</string>
+    <string name="update_err_signer">Файл подписан не официальным ключом TwinnDroid, поэтому он не был установлен.</string>
+    <string name="update_err_older">Скачанная версия не новее вашей.</string>
+    <string name="update_err_unreadable">Не удалось прочитать скачанный файл как обновление TwinnDroid.</string>
+    <string name="update_err_install">Android не смог установить обновление.</string>
+    <string name="spaces_pause">Приостановить до перезапуска</string>
+    <string name="spaces_resume">Возобновить пространство</string>
+    <string name="spaces_paused">Приостановлено</string>
+    <string name="spaces_install_original">Установить оригинал в пространство</string>
+    <string name="spaces_install_original_hint">Помещает в пространство неизменённую копию этого приложения с чистыми данными.</string>
+    <string name="spaces_pick">Выберите пространство</string>
+    <string name="spaces_installed">Добавлено в %1$s.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="one">Создать заново %1$d пространство?</item>
+        <item quantity="few">Создать заново %1$d пространства?</item>
+        <item quantity="many">Создать заново %1$d пространств?</item>
+        <item quantity="other">Создать заново %1$d пространства?</item>
+    </plurals>
+    <string name="spaces_restore_desc">В этой резервной копии были пространства. TwinnDroid может создать их заново и добавить приложения, установленные на этом телефоне. Их данных и входов в копии нет, поэтому они начнут с чистого листа. Нужен Shizuku.</string>
+    <string name="spaces_restore_skipped">Пропущены, так как не установлены здесь: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="one">Создано заново %1$d пространство.</item>
+        <item quantity="few">Создано заново %1$d пространства.</item>
+        <item quantity="many">Создано заново %1$d пространств.</item>
+        <item quantity="other">Создано заново %1$d пространства.</item>
+    </plurals>
+    <string name="spaces_recreate">Создать заново</string>
+    <string name="lab_open_app">Открыть в Lab</string>
+    <string name="help_feedback">Помощь и отзывы</string>
+    <string name="help_feedback_desc">Нашли баг, есть идея или приложение не работает? Расскажите мне на GitHub.</string>
+    <string name="report_title">Сообщить о проблеме</string>
+    <string name="report_bug">Отчёт об ошибке</string>
+    <string name="report_bug_desc">Что-то в TwinnDroid работает не так.</string>
+    <string name="report_suggestion">Предложение</string>
+    <string name="report_suggestion_desc">Идея, как сделать TwinnDroid лучше.</string>
+    <string name="report_app">Приложение не клонируется или не запускается</string>
+    <string name="report_app_desc">Конкретное приложение не работает как клон, в песочнице или в пространстве.</string>
+    <string name="report_send">Отправить</string>
+    <string name="report_continue">Всё равно открыть GitHub</string>
+    <string name="report_footer">Откроется GitHub в браузере. Пока вы не отправите форму там, ничего не уходит.</string>
+    <string name="report_trimmed">Часть текста сократили, чтобы он поместился. Остальное можно дописать на GitHub.</string>
+    <string name="report_no_browser">Не удалось открыть браузер. Скопируйте ссылку и откройте её сами.</string>
+    <string name="report_copy_link">Копировать ссылку</string>
+    <string name="report_link_copied">Ссылка скопирована</string>
+    <string name="report_device">Данные телефона</string>
+    <string name="report_this_app">Сообщить об этом приложении</string>
+    <string name="report_field_title">Заголовок</string>
+    <string name="report_field_what">Что произошло?</string>
+    <string name="report_field_expected">Чего вы ожидали?</string>
+    <string name="report_field_steps">Шаги для воспроизведения</string>
+    <string name="report_field_idea">Ваша идея</string>
+    <string name="report_field_app_name">Название приложения</string>
+    <string name="report_field_package">Имя пакета</string>
+    <string name="report_field_app_version">Версия приложения</string>
+    <string name="report_field_tamper">Результат проверки на вмешательство</string>
+    <string name="report_field_problem">Что идёт не так?</string>
+    <string name="report_field_tried">Где вы это пробовали?</string>
+    <string name="report_field_version">Версия TwinnDroid</string>
+    <string name="report_field_official">Это официальная сборка?</string>
+    <string name="report_field_android">Версия Android</string>
+    <string name="report_field_phone">Модель телефона</string>
+    <string name="report_official_yes">Да</string>
+    <string name="report_official_no">Нет</string>
+    <string name="report_official_unsure">Не уверен</string>
+    <string name="report_problem_install">Не устанавливается</string>
+    <string name="report_problem_closes">Сразу закрывается</string>
+    <string name="report_problem_crashes">Вылетает позже</string>
+    <string name="report_problem_signin">Не удаётся войти</string>
+    <string name="report_problem_other">Другое</string>
+    <string name="report_tried_clone">Как клон</string>
+    <string name="report_tried_sandbox">В песочнице</string>
+    <string name="report_tried_space">В пространстве</string>
+    <string name="report_tried_lab">В Lab</string>
+    <string name="start_check">Почему не запускается?</string>
+    <string name="start_check_running">Запускаем %1$s и наблюдаем несколько секунд…</string>
+    <string name="start_cause_signature">Приложение проверяет собственную подпись. Клон подписан другим ключом, поэтому оно отказывается работать.</string>
+    <string name="start_cause_tamper">Остановила защита от вмешательства. Приложение создано так, чтобы отвергать пересобранные копии, и ни один клонер без root это не обходит.</string>
+    <string name="start_cause_missing">Не хватает того, что нужно приложению, например сервисов Google Play или библиотеки, которую оно ожидало.</string>
+    <string name="start_cause_permission">Приложению отказали в разрешении, которое нужно для запуска.</string>
+    <string name="start_cause_fine">Оно запустилось и продолжало работать.</string>
+    <string name="start_cause_unknown">Оно закрылось, но по журналу не ясно, почему.</string>
+    <string name="start_no_launcher">У этого клона нет экрана, который можно открыть, поэтому пробный запуск невозможен.</string>
+    <string name="start_check_failed">Не удалось выполнить проверку: %1$s</string>
+    <string name="start_evidence">Строка журнала: %1$s</string>
+    <string name="start_show_log">Показать журнал</string>
+    <string name="start_hide_log">Скрыть журнал</string>
+    <string name="start_copy_log">Копировать журнал</string>
+    <string name="start_needs_shizuku">Эта проверка запускает приложение и читает его журнал, для этого нужен Shizuku. Вместо этого показываем, что говорит сканирование приложения.</string>
+    <string name="start_no_scan_result">Сканирование не нашло в этом приложении известной защиты.</string>
+    <string name="start_try_space">Попробовать в пространстве</string>
+    <string name="start_try_sandbox">Использовать песочницу</string>
+    <string name="test_launch">Пробный запуск</string>
+    <string name="lab_getting">Получаем TwinnDroid Lab</string>
+    <string name="lab_downloading">Скачиваем TwinnDroid Lab…</string>
+    <string name="lab_err_install">Android не смог установить Lab.</string>
+    <string name="lab_looking">Ищем последнюю версию Lab…</string>
+    <string name="lab_not_attached">Lab ещё не прикреплён к последнему релизу.</string>
+    <string name="lab_err_signer">Загрузка не подписана ключом Lab, поэтому она не была установлена.</string>
+    <string name="lab_err_unreadable">Загрузку не удалось прочитать как TwinnDroid Lab.</string>
+    <string name="lab_play_protect">Play Защита, скорее всего, назовёт Lab небезопасным приложением, потому что оно создано для более старой версии Android. Так нужно, чтобы Lab мог запускать другие приложения внутри себя. Чтобы установить его, нажмите «Подробнее», а затем «Всё равно установить».</string>
+    <string name="hints_got_it">Понятно</string>
+    <string name="hints_skip">Пропустить подсказки</string>
+    <string name="hints_more_title">Подробнее</string>
+    <string name="hints_skipped">Подсказки выключены. Включить их снова можно в Настройки → Помощь и отзывы.</string>
+    <string name="hints_show_again">Показать подсказки снова</string>
+    <string name="hints_back_on">Подсказки снова включены. Они будут появляться при открытии каждого экрана.</string>
+    <string name="hint_home_list_title">Ваши клоны</string>
+    <string name="hint_home_list_body">Каждый созданный вами клон появляется здесь.</string>
+    <string name="hint_home_list_more">Клон — это копия приложения с собственным именем пакета, поэтому он устанавливается рядом с оригиналом. Клонов может быть сколько угодно, у каждого своё имя и значок.</string>
+    <string name="hint_home_menu_title">Меню клона</string>
+    <string name="hint_home_menu_body">В этом меню клон можно изменить, пересобрать или удалить.</string>
+    <string name="hint_home_menu_more">Пересборка делает свежую копию, она нужна после обновления оригинала. Убрать из списка только забывает клон здесь; удаление самого клона — отдельный пункт.</string>
+    <string name="hint_new_pick_title">Выберите приложение</string>
+    <string name="hint_new_pick_body">Нажмите на приложение, чтобы сделать его клон.</string>
+    <string name="hint_new_pick_more">Можно клонировать приложение, установленное на этом телефоне, или начать с файла APK кнопкой вверху. Дальше можно изменить имя и значок, прежде чем клон будет собран.</string>
+    <string name="hint_editor_tamper_title">Обнаружение клона</string>
+    <string name="hint_editor_tamper_body">Это приложение может заметить, что оно клон, и отказаться запускаться.</string>
+    <string name="hint_editor_tamper_more">Банковские приложения и некоторые игры проверяют, не были ли они изменены. Если оно не запускается как клон, добавьте оригинал в песочницу или в пространство либо попробуйте его в TwinnDroid Lab.</string>
+    <string name="hint_editor_build_title">Сборка клона</string>
+    <string name="hint_editor_build_body">Это собирает ваш клон и устанавливает его.</string>
+    <string name="hint_editor_build_more">Приложение получает новое имя пакета и новую подпись, поэтому не трогает оригинал. Вы можете вернуться и что-то изменить в любой момент, а потом собрать снова.</string>
+    <string name="hint_sandbox_add_title">Добавить приложение</string>
+    <string name="hint_sandbox_add_body">Поместите в песочницу приложение, APK или файлы.</string>
+    <string name="hint_sandbox_add_more">Песочница запускает приложения без изменений в рабочем профиле Android, отдельно от остального телефона. Поскольку ничего не изменяется, приложения, которые отказываются работать как клоны, здесь обычно работают.</string>
+    <string name="hint_sandbox_rules_title">Правила песочницы</string>
+    <string name="hint_sandbox_rules_body">Выберите, что песочница разрешает приложениям.</string>
+    <string name="hint_sandbox_rules_more">Правила определяют, что проходит между песочницей и остальным телефоном. Взгляните на них, прежде чем добавлять важные для вас приложения.</string>
+    <string name="hint_sandbox_spaces_title">Пространства</string>
+    <string name="hint_sandbox_spaces_body">Пространства запускают ещё копии оригинального приложения.</string>
+    <string name="hint_sandbox_spaces_more">Каждое пространство — это один из собственных профилей клонов Android со своими приложениями и данными. Приложения попадают туда без изменений, поэтому одно и то же приложение можно запускать несколько раз с разными аккаунтами. Для создания пространства нужен Shizuku.</string>
+    <string name="hint_extract_main_title">Извлечь APK</string>
+    <string name="hint_extract_main_body">Нажмите на приложение, чтобы сохранить его файл APK.</string>
+    <string name="hint_extract_main_more">Извлечение копирует установленное приложение в файл, который можно сохранить, отправить или позже клонировать.</string>
+    <string name="hint_settings_appearance_title">Внешний вид</string>
+    <string name="hint_settings_appearance_body">Здесь меняются тема и фон.</string>
+    <string name="hint_settings_appearance_more">Выбирайте цвета, фон, шапку, стеклянные карточки и многое другое. Можно сохранять и собственные темы.</string>
+    <string name="hint_settings_help_title">Помощь и отзывы</string>
+    <string name="hint_settings_help_body">Нашли ошибку? Сообщить о ней можно отсюда.</string>
+    <string name="hint_settings_help_more">Сообщить о проблеме открывает короткую форму, которая уходит на GitHub. Здесь же находится Показать подсказки снова, если вы их пропустили и хотите вернуть.</string>
+    <string name="hint_settings_whats_new_title">Что нового</string>
+    <string name="hint_settings_whats_new_body">Посмотрите, что изменилось в этой версии.</string>
+    <string name="hint_settings_whats_new_more">Здесь перечислено, что нового, изменено, исправлено или удалено в вашей версии. После обновлений список остаётся здесь.</string>
+    <string name="hint_appearance_intro_title">Анимация запуска</string>
+    <string name="hint_appearance_intro_body">Выберите, как открывается приложение.</string>
+    <string name="hint_appearance_intro_more">При запуске приложения проигрывается короткая заставка в цветах вашей темы. Выберите Выкл., Быстрая или По умолчанию.</string>
+    <string name="opening_animation">Анимация запуска</string>
+    <string name="opening_animation_desc">Короткая заставка в цветах вашей темы при открытии приложения. Нажмите на неё, чтобы пропустить.</string>
+    <string name="opening_off">Выкл.</string>
+    <string name="opening_fast">Быстрая</string>
+    <string name="opening_default">По умолчанию</string>
+    <string name="whats_new_see">Что нового</string>
+    <string name="whats_new_hide">Скрыть, что нового</string>
+    <string name="whats_new_title">Что нового в %1$s</string>
+    <string name="whats_new_new">Новое</string>
+    <string name="whats_new_changed_h">Изменено</string>
+    <string name="whats_new_fixed_h">Исправлено</string>
+    <string name="whats_new_removed_h">Удалено</string>
+    <string name="whats_new_full">Полный список изменений</string>
+    <string-array name="whats_new_added">
+        <item>Пространства: вкладка «Песочница» может создавать дополнительные пространства на телефонах, где это разрешено. Приложения попадают туда без изменений и со своими данными, так что приложения, отказывающиеся работать как клоны, всё равно можно запускать несколько раз.</item>
+        <item>Ярлыки на приложения из пространств: добавьте ярлык из меню приложения или найдите его в лаунчере в разделе «Приложение из песочницы».</item>
+        <item>Ещё для пространств: устанавливайте оригинальное приложение в пространство из редактора и приостанавливайте пространство до перезапуска.</item>
+        <item>Сообщить о проблеме: Настройки → Помощь и отзывы открывает форму GitHub, уже заполненную вашим приложением, версией и телефоном. Ничего не отправляется, пока вы сами не отправите форму на GitHub.</item>
+        <item>Обновления внутри приложения: по умолчанию выключены. Включите в Настройки → Обновления, и TwinnDroid скачает официальное обновление, проверит, что оно подписано моим ключом, а потом Android спросит вас.</item>
+        <item>Скачать Lab в приложении: использует тот же переключатель, что и обновления внутри приложения, и проверяет собственный ключ Lab, прежде чем откроется установщик Android.</item>
+        <item>Почему не запускается? Это в меню клона и на экране «Пробный запуск» после сборки. Оно запускает клон на несколько секунд и простыми словами объясняет, почему он закрылся.</item>
+        <item>TwinnDroid Lab: экспериментальное приложение-компаньон и отдельная загрузка, со ссылкой «Открыть в Lab».</item>
+        <item>Подсказки при первом запуске: показываются один раз на каждом экране после чистой установки. Их можно пропустить в любой момент и вернуть через Настройки → Помощь и отзывы → Показать подсказки снова.</item>
+        <item>Анимация запуска: короткая заставка в цветах вашей темы. Выберите Выкл., Быстрая или По умолчанию в разделе «Оформление» или на главном экране настроек.</item>
+        <item>Что нового: этот список прямо в настройках.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>Резервные копии: пространства теперь входят в резервные копии, а при восстановлении можно создать их заново. Их данных и входов в копии нет, поэтому они начинают с чистого листа.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Установки через Shizuku больше не обрываются по тайм-ауту.</item>
+        <item>Особый доступ теперь правильно отображается на Android 8 и 9.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

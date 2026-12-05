@@ -411,4 +411,204 @@
     <string name="sandbox_add_apk_desc">Arquivo .apk, .apks, .xapk ou .apkm</string>
     <string name="sandbox_send_files_desc">Copia arquivos para Download/TwinnDroid dentro do sandbox</string>
     <string name="sandbox_bring_files_desc">Copia arquivos do sandbox para o seu Download/TwinnDroid</string>
+    <string name="spaces_new">Novo espaço</string>
+    <string name="spaces_default_name">Espaço %1$d</string>
+    <string name="spaces_create">Criar</string>
+    <string name="spaces_about">Um espaço separado que o Android isola dos seus outros apps. Aqui os apps mantêm o nome real, então funcionam até os que recusam clones. Cada espaço tem seus próprios dados de apps, mas fotos e mídias são compartilhadas com seu lado pessoal.</string>
+    <string name="spaces_empty">Ainda não há nada neste espaço. Adicione um app para começar.</string>
+    <string name="spaces_rename">Renomear</string>
+    <string name="spaces_delete">Excluir espaço</string>
+    <string name="spaces_delete_title">Excluir %1$s?</string>
+    <string name="spaces_delete_desc">Isso exclui o espaço e tudo o que há nele, incluindo os dados e logins de cada app. Não dá para desfazer.</string>
+    <string name="spaces_remove_app">Remover do espaço</string>
+    <string name="spaces_need_shizuku">Criar espaços e adicionar apps a eles exige o Shizuku. Abrir apps que já estão em um espaço funciona sem ele.</string>
+    <string name="spaces_unsupported">Este celular não permite espaços extras.</string>
+    <string name="spaces_full">Este celular não permite mais espaços.</string>
+    <string name="spaces_failed">Não funcionou: %1$s</string>
+    <string name="spaces_add_hint">Adiciona uma cópia sem alterações do app a este espaço. Ele começa com dados novos.</string>
+    <string name="lab_title">TwinnDroid Lab (experimental)</string>
+    <string name="lab_desc">Um app separado que roda apps dentro de si, sem limite de quantidade. Ele não os mantém separados: os apps no Lab podem ler os dados uns dos outros, então não coloque nada sensível nele. Para uma separação de verdade, use o sandbox ou os espaços.</string>
+    <string name="lab_open">Abrir o Lab</string>
+    <string name="lab_get">Baixar o Lab</string>
+    <string name="update_in_app">Baixar e instalar atualizações dentro do TwinnDroid</string>
+    <string name="update_in_app_desc">Pula o navegador. O download é conferido antes com a chave de assinatura oficial.</string>
+    <string name="update_downloading">Baixando a atualização…</string>
+    <string name="update_checking">Conferindo o download…</string>
+    <string name="update_installing">Passando para o Android…</string>
+    <string name="update_open_page">Abrir a página da versão</string>
+    <string name="update_err_download">O download não terminou.</string>
+    <string name="update_err_signer">O download não está assinado com a chave oficial do TwinnDroid, então não foi instalado.</string>
+    <string name="update_err_older">O download não é mais novo que a versão que você tem.</string>
+    <string name="update_err_unreadable">Não foi possível ler o download como uma atualização do TwinnDroid.</string>
+    <string name="update_err_install">O Android não conseguiu instalar a atualização.</string>
+    <string name="spaces_pause">Pausar até reiniciar</string>
+    <string name="spaces_resume">Retomar espaço</string>
+    <string name="spaces_paused">Pausado</string>
+    <string name="spaces_install_original">Instalar o original em um espaço</string>
+    <string name="spaces_install_original_hint">Coloca em um espaço uma cópia sem alterações deste app, com dados novos.</string>
+    <string name="spaces_pick">Escolha um espaço</string>
+    <string name="spaces_installed">Adicionado a %1$s.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="one">Recriar %1$d espaço?</item>
+        <item quantity="other">Recriar %1$d espaços?</item>
+    </plurals>
+    <string name="spaces_restore_desc">Este backup listava espaços. O TwinnDroid pode recriá-los e adicionar os apps instalados neste celular. Os dados e logins deles não estão no backup, então começam do zero. Precisa do Shizuku.</string>
+    <string name="spaces_restore_skipped">Deixados de fora porque não estão instalados aqui: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="one">%1$d espaço recriado.</item>
+        <item quantity="other">%1$d espaços recriados.</item>
+    </plurals>
+    <string name="spaces_recreate">Recriar</string>
+    <string name="lab_open_app">Abrir no Lab</string>
+    <string name="help_feedback">Ajuda e feedback</string>
+    <string name="help_feedback_desc">Achou um bug, tem uma ideia ou um app que não funciona? Me conte no GitHub.</string>
+    <string name="report_title">Relatar um problema</string>
+    <string name="report_bug">Relato de bug</string>
+    <string name="report_bug_desc">Algo no TwinnDroid não está funcionando direito.</string>
+    <string name="report_suggestion">Sugestão</string>
+    <string name="report_suggestion_desc">Uma ideia para deixar o TwinnDroid melhor.</string>
+    <string name="report_app">App não clona ou não abre</string>
+    <string name="report_app_desc">Um app específico falha como clone, no sandbox ou em um espaço.</string>
+    <string name="report_send">Enviar</string>
+    <string name="report_continue">Abrir o GitHub mesmo assim</string>
+    <string name="report_footer">Isso abre o GitHub no seu navegador. Nada é enviado até você enviar lá.</string>
+    <string name="report_trimmed">Parte do texto foi encurtada para caber. Você pode acrescentar o resto no GitHub.</string>
+    <string name="report_no_browser">Não foi possível abrir um navegador. Copie o link e abra você mesmo.</string>
+    <string name="report_copy_link">Copiar link</string>
+    <string name="report_link_copied">Link copiado</string>
+    <string name="report_device">Detalhes do celular</string>
+    <string name="report_this_app">Relatar este app</string>
+    <string name="report_field_title">Título</string>
+    <string name="report_field_what">O que aconteceu?</string>
+    <string name="report_field_expected">O que você esperava que acontecesse?</string>
+    <string name="report_field_steps">Passos para reproduzir</string>
+    <string name="report_field_idea">Sua ideia</string>
+    <string name="report_field_app_name">Nome do app</string>
+    <string name="report_field_package">Nome do pacote</string>
+    <string name="report_field_app_version">Versão do app</string>
+    <string name="report_field_tamper">Resultado da verificação de adulteração</string>
+    <string name="report_field_problem">O que dá errado?</string>
+    <string name="report_field_tried">Onde você tentou?</string>
+    <string name="report_field_version">Versão do TwinnDroid</string>
+    <string name="report_field_official">É a versão oficial?</string>
+    <string name="report_field_android">Versão do Android</string>
+    <string name="report_field_phone">Modelo do celular</string>
+    <string name="report_official_yes">Sim</string>
+    <string name="report_official_no">Não</string>
+    <string name="report_official_unsure">Não tenho certeza</string>
+    <string name="report_problem_install">Não instala</string>
+    <string name="report_problem_closes">Fecha na hora</string>
+    <string name="report_problem_crashes">Trava depois</string>
+    <string name="report_problem_signin">O login falha</string>
+    <string name="report_problem_other">Outro</string>
+    <string name="report_tried_clone">Como clone</string>
+    <string name="report_tried_sandbox">No sandbox</string>
+    <string name="report_tried_space">Em um espaço</string>
+    <string name="report_tried_lab">No Lab</string>
+    <string name="start_check">Por que não abre?</string>
+    <string name="start_check_running">Iniciando %1$s e observando por alguns segundos…</string>
+    <string name="start_cause_signature">O app confere a própria assinatura. Um clone é assinado com outra chave, então ele se recusa a rodar.</string>
+    <string name="start_cause_tamper">A proteção antiadulteração o barrou. O app foi feito para recusar cópias reassinadas, e nenhum clonador sem root passa disso.</string>
+    <string name="start_cause_missing">Falta algo de que o app precisa, como os serviços do Google Play ou uma biblioteca que ele esperava.</string>
+    <string name="start_cause_permission">O app teve negada uma permissão de que precisa para iniciar.</string>
+    <string name="start_cause_fine">Ele iniciou e continuou rodando.</string>
+    <string name="start_cause_unknown">Ele fechou, mas o registro não diz claramente por quê.</string>
+    <string name="start_no_launcher">Este clone não tem tela para abrir, então não dá para testar a inicialização.</string>
+    <string name="start_check_failed">Não foi possível executar a verificação: %1$s</string>
+    <string name="start_evidence">Linha do registro: %1$s</string>
+    <string name="start_show_log">Mostrar registro</string>
+    <string name="start_hide_log">Ocultar registro</string>
+    <string name="start_copy_log">Copiar registro</string>
+    <string name="start_needs_shizuku">Esta verificação inicia o app e lê o registro dele, o que precisa do Shizuku. Em vez disso, veja o que a verificação do app diz.</string>
+    <string name="start_no_scan_result">A verificação não encontrou nenhuma proteção conhecida neste app.</string>
+    <string name="start_try_space">Tentar em um espaço</string>
+    <string name="start_try_sandbox">Usar o sandbox</string>
+    <string name="test_launch">Teste de inicialização</string>
+    <string name="lab_getting">Obtendo o TwinnDroid Lab</string>
+    <string name="lab_downloading">Baixando o TwinnDroid Lab…</string>
+    <string name="lab_err_install">O Android não conseguiu instalar o Lab.</string>
+    <string name="lab_looking">Procurando o Lab mais recente…</string>
+    <string name="lab_not_attached">O Lab ainda não está anexado à versão mais recente.</string>
+    <string name="lab_err_signer">O download não está assinado com a chave do Lab, então não foi instalado.</string>
+    <string name="lab_err_unreadable">Não foi possível ler o download como TwinnDroid Lab.</string>
+    <string name="lab_play_protect">O Play Protect provavelmente vai dizer que o Lab é um app não seguro, porque ele foi feito para uma versão mais antiga do Android. O Lab precisa disso para rodar outros apps dentro dele. Para instalar, toque em Mais detalhes e depois em Instalar mesmo assim.</string>
+    <string name="hints_got_it">Entendi</string>
+    <string name="hints_skip">Pular dicas</string>
+    <string name="hints_more_title">Mais sobre isso</string>
+    <string name="hints_skipped">As dicas estão desativadas. Ative de novo em Configurações → Ajuda e feedback.</string>
+    <string name="hints_show_again">Mostrar dicas de novo</string>
+    <string name="hints_back_on">As dicas voltaram. Elas aparecem conforme você abre cada tela.</string>
+    <string name="hint_home_list_title">Seus clones</string>
+    <string name="hint_home_list_body">Cada clone que você cria aparece aqui.</string>
+    <string name="hint_home_list_more">Um clone é uma cópia de um app com nome de pacote próprio, então ele é instalado ao lado do original. Você pode ter quantos quiser, cada um com seu nome e ícone.</string>
+    <string name="hint_home_menu_title">Menu do clone</string>
+    <string name="hint_home_menu_body">Edite, reconstrua ou remova um clone por este menu.</string>
+    <string name="hint_home_menu_more">Reconstruir faz uma cópia nova, que é o que você quer depois que o app original atualiza. Remover da lista só esquece o clone aqui; desinstalar é um item à parte.</string>
+    <string name="hint_new_pick_title">Escolha um app</string>
+    <string name="hint_new_pick_body">Toque em um app para fazer um clone dele.</string>
+    <string name="hint_new_pick_more">Você pode clonar um app instalado neste celular ou começar de um arquivo APK com o botão no topo. Depois dá para mudar o nome e o ícone antes de ele ser criado.</string>
+    <string name="hint_editor_tamper_title">Detecção de clone</string>
+    <string name="hint_editor_tamper_body">Este app pode perceber que é um clone e se recusar a abrir.</string>
+    <string name="hint_editor_tamper_more">Apps de banco e alguns jogos checam se foram alterados. Se não abrir como clone, coloque o original no Sandbox ou em um espaço, ou teste no TwinnDroid Lab.</string>
+    <string name="hint_editor_build_title">Criar o clone</string>
+    <string name="hint_editor_build_body">Isso cria o seu clone e o instala.</string>
+    <string name="hint_editor_build_more">O app ganha um novo nome de pacote e uma nova assinatura, então não mexe no original. Você pode voltar e mudar o que quiser quando quiser, e criar de novo.</string>
+    <string name="hint_sandbox_add_title">Adicionar um app</string>
+    <string name="hint_sandbox_add_body">Coloque um app, um APK ou alguns arquivos no Sandbox.</string>
+    <string name="hint_sandbox_add_more">O Sandbox roda apps sem alterações no perfil de trabalho do Android, separado do resto do celular. Como nada é modificado, apps que recusam clones geralmente funcionam aqui.</string>
+    <string name="hint_sandbox_rules_title">Regras do Sandbox</string>
+    <string name="hint_sandbox_rules_body">Escolha o que o Sandbox permite que os apps façam.</string>
+    <string name="hint_sandbox_rules_more">As regras cobrem o que passa entre o Sandbox e o resto do celular. Dê uma olhada antes de adicionar apps que importam para você.</string>
+    <string name="hint_sandbox_spaces_title">Espaços</string>
+    <string name="hint_sandbox_spaces_body">Espaços rodam mais cópias do app original.</string>
+    <string name="hint_sandbox_spaces_more">Cada espaço é um dos perfis de clone do próprio Android, com seus próprios apps e dados. Os apps entram sem alterações, então você pode usar o mesmo app mais de uma vez com contas diferentes. Criar um espaço exige o Shizuku.</string>
+    <string name="hint_extract_main_title">Extrair um APK</string>
+    <string name="hint_extract_main_body">Toque em um app para salvar o arquivo APK dele.</string>
+    <string name="hint_extract_main_more">Extrair copia um app instalado como arquivo que você pode guardar, compartilhar ou clonar depois.</string>
+    <string name="hint_settings_appearance_title">Aparência</string>
+    <string name="hint_settings_appearance_body">Mude o tema e o plano de fundo aqui.</string>
+    <string name="hint_settings_appearance_more">Escolha cores, um plano de fundo, um cabeçalho, cartões de vidro e mais. Você também pode salvar seus próprios temas.</string>
+    <string name="hint_settings_help_title">Ajuda e feedback</string>
+    <string name="hint_settings_help_body">Achou um bug? Você pode relatar por aqui.</string>
+    <string name="hint_settings_help_more">Relatar um problema abre um formulário curto que vai para o GitHub. É aqui também que fica Mostrar dicas de novo, caso você pule as dicas e queira de volta.</string>
+    <string name="hint_settings_whats_new_title">Novidades</string>
+    <string name="hint_settings_whats_new_body">Veja o que mudou nesta versão.</string>
+    <string name="hint_settings_whats_new_more">Lista o que é novo, mudou, foi corrigido ou removido na versão que você tem. Fica aqui depois das atualizações.</string>
+    <string name="hint_appearance_intro_title">Animação de abertura</string>
+    <string name="hint_appearance_intro_body">Escolha como o app abre.</string>
+    <string name="hint_appearance_intro_more">Uma intro curta nas cores do seu tema toca quando o app inicia. Escolha Desativada, Rápida ou Padrão.</string>
+    <string name="opening_animation">Animação de abertura</string>
+    <string name="opening_animation_desc">Uma intro curta nas cores do seu tema quando você abre o app. Toque nela para pular.</string>
+    <string name="opening_off">Desativada</string>
+    <string name="opening_fast">Rápida</string>
+    <string name="opening_default">Padrão</string>
+    <string name="whats_new_see">Ver novidades</string>
+    <string name="whats_new_hide">Ocultar novidades</string>
+    <string name="whats_new_title">Novidades do %1$s</string>
+    <string name="whats_new_new">Novo</string>
+    <string name="whats_new_changed_h">Alterado</string>
+    <string name="whats_new_fixed_h">Corrigido</string>
+    <string name="whats_new_removed_h">Removido</string>
+    <string name="whats_new_full">Changelog completo</string>
+    <string-array name="whats_new_added">
+        <item>Espaços: a aba Sandbox pode criar espaços extras em celulares que permitem. Os apps entram sem alterações e com dados próprios, então apps que recusam clones ainda podem rodar mais de uma vez.</item>
+        <item>Atalhos para apps de espaços: adicione um pelo menu do app ou pelo seu launcher em App do sandbox.</item>
+        <item>Mais para espaços: instale o app original em um espaço pelo editor e pause um espaço até reiniciar.</item>
+        <item>Relatar um problema: Configurações → Ajuda e feedback abre um formulário do GitHub já preenchido com seu app, versão e celular. Nada é enviado até você enviar no GitHub.</item>
+        <item>Atualizações no app: desativadas por padrão. Ative em Configurações → Atualizações e o TwinnDroid baixa a atualização oficial, confere se está assinada com a minha chave e depois o Android pergunta a você.</item>
+        <item>Baixar o Lab no app: usa a mesma chave de liga/desliga das atualizações no app e confere a chave própria do Lab antes de o instalador do Android abrir.</item>
+        <item>Por que não abre? Fica no menu de um clone e em Teste de inicialização depois de uma criação. Ele roda o clone por alguns segundos e diz em palavras simples por que fechou.</item>
+        <item>TwinnDroid Lab: um app companheiro experimental e um download separado, com um link Abrir no Lab.</item>
+        <item>Dicas de primeira vez: aparecem uma vez por tela em uma instalação nova. Pule quando quiser e traga de volta em Configurações → Ajuda e feedback → Mostrar dicas de novo.</item>
+        <item>Animação de abertura: uma intro curta nas cores do seu tema. Escolha Desativada, Rápida ou Padrão em Aparência ou na tela principal de Configurações.</item>
+        <item>Novidades: esta lista, bem aqui em Configurações.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>Backups: os espaços agora entram nos seus backups, e ao restaurar o app oferece recriá-los. Os dados e logins deles não estão no backup, então começam do zero.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>As instalações pelo Shizuku não dão mais timeout.</item>
+        <item>O acesso especial agora aparece corretamente no Android 8 e 9.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

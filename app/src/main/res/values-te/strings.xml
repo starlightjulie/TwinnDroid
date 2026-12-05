@@ -411,4 +411,204 @@
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk లేదా .apkm ఫైల్</string>
     <string name="sandbox_send_files_desc">శాండ్‌బాక్స్‌లోని Download/TwinnDroid‌కు ఫైల్‌లను కాపీ చేస్తుంది</string>
     <string name="sandbox_bring_files_desc">శాండ్‌బాక్స్ నుండి మీ Download/TwinnDroid‌కు ఫైల్‌లను కాపీ చేస్తుంది</string>
+    <string name="spaces_new">కొత్త స్పేస్</string>
+    <string name="spaces_default_name">స్పేస్ %1$d</string>
+    <string name="spaces_create">సృష్టించు</string>
+    <string name="spaces_about">మీ ఇతర యాప్‌ల నుండి Android వేరుగా ఉంచే ప్రత్యేక స్థలం. ఇక్కడ యాప్‌లు తమ అసలు పేరుతోనే ఉంటాయి, కాబట్టి క్లోన్‌ను ఒప్పుకోని యాప్‌లు కూడా ఇక్కడ పనిచేస్తాయి. ప్రతి స్పేస్‌కు సొంత యాప్ డేటా ఉంటుంది, కానీ ఫోటోలు, మీడియా మీ వ్యక్తిగత వైపుతో పంచుకోబడతాయి.</string>
+    <string name="spaces_empty">ఈ స్పేస్‌లో ఇంకా ఏమీ లేదు. ప్రారంభించడానికి ఒక యాప్‌ను జోడించండి.</string>
+    <string name="spaces_rename">పేరు మార్చు</string>
+    <string name="spaces_delete">స్పేస్ తొలగించు</string>
+    <string name="spaces_delete_title">%1$sను తొలగించాలా?</string>
+    <string name="spaces_delete_desc">ఇది స్పేస్‌ను, అందులోని ప్రతిదాన్నీ తొలగిస్తుంది, ప్రతి యాప్ డేటా, లాగిన్‌లతో సహా. దీన్ని తిరిగి తీసుకురాలేరు.</string>
+    <string name="spaces_remove_app">స్పేస్ నుండి తీసివేయి</string>
+    <string name="spaces_need_shizuku">స్పేస్‌లు సృష్టించడానికి, వాటిలో యాప్‌లు జోడించడానికి Shizuku కావాలి. ఇప్పటికే స్పేస్‌లో ఉన్న యాప్‌లను తెరవడానికి అది అవసరం లేదు.</string>
+    <string name="spaces_unsupported">ఈ ఫోన్ అదనపు స్పేస్‌లను అనుమతించదు.</string>
+    <string name="spaces_full">ఈ ఫోన్ ఇంకా స్పేస్‌లను అనుమతించదు.</string>
+    <string name="spaces_failed">అది పనిచేయలేదు: %1$s</string>
+    <string name="spaces_add_hint">యాప్‌కు మార్పులు లేని కాపీని ఈ స్పేస్‌కు జోడిస్తుంది. ఇది కొత్త డేటాతో మొదలవుతుంది.</string>
+    <string name="lab_title">TwinnDroid Lab (ప్రయోగాత్మకం)</string>
+    <string name="lab_desc">తనలోనే యాప్‌లను నడిపే ఒక వేరే యాప్, ఎన్ని అయినా పరిమితి లేదు. కానీ వాటిని వేరుగా ఉంచదు: Labలోని యాప్‌లు ఒకదాని డేటాను మరొకటి చదవగలవు, కాబట్టి అందులో సున్నితమైనది ఏదీ పెట్టకండి. నిజమైన వేర్పాటుకు శాండ్‌బాక్స్ లేదా స్పేస్‌లు వాడండి.</string>
+    <string name="lab_open">Lab తెరువు</string>
+    <string name="lab_get">Lab పొందు</string>
+    <string name="update_in_app">TwinnDroid లోనే అప్‌డేట్‌లను డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయి</string>
+    <string name="update_in_app_desc">బ్రౌజర్ అవసరం లేదు. డౌన్‌లోడ్‌ను ముందుగా అధికారిక సైనింగ్ కీతో తనిఖీ చేస్తుంది.</string>
+    <string name="update_downloading">అప్‌డేట్‌ను డౌన్‌లోడ్ చేస్తోంది…</string>
+    <string name="update_checking">డౌన్‌లోడ్‌ను తనిఖీ చేస్తోంది…</string>
+    <string name="update_installing">Android కి అప్పగిస్తోంది…</string>
+    <string name="update_open_page">రిలీజ్ పేజీని తెరువు</string>
+    <string name="update_err_download">డౌన్‌లోడ్ పూర్తికాలేదు.</string>
+    <string name="update_err_signer">డౌన్‌లోడ్‌పై TwinnDroid అధికారిక కీతో సంతకం లేదు, అందుకే ఇన్‌స్టాల్ చేయలేదు.</string>
+    <string name="update_err_older">డౌన్‌లోడ్ మీ దగ్గర ఉన్న వెర్షన్ కంటే కొత్తది కాదు.</string>
+    <string name="update_err_unreadable">డౌన్‌లోడ్‌ను TwinnDroid అప్‌డేట్‌గా చదవడం కుదరలేదు.</string>
+    <string name="update_err_install">Android అప్‌డేట్‌ను ఇన్‌స్టాల్ చేయలేకపోయింది.</string>
+    <string name="spaces_pause">రీస్టార్ట్ వరకు ఆపు</string>
+    <string name="spaces_resume">స్పేస్‌ను కొనసాగించు</string>
+    <string name="spaces_paused">ఆపి ఉంది</string>
+    <string name="spaces_install_original">అసలు యాప్‌ను స్పేస్‌లో ఇన్‌స్టాల్ చేయి</string>
+    <string name="spaces_install_original_hint">ఈ యాప్‌కు మార్పులు లేని కాపీని కొత్త డేటాతో ఒక స్పేస్‌లో ఉంచుతుంది.</string>
+    <string name="spaces_pick">ఒక స్పేస్‌ను ఎంచుకో</string>
+    <string name="spaces_installed">%1$s కు జోడించాం.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="one">%1$d స్పేస్‌ను మళ్లీ సృష్టించాలా?</item>
+        <item quantity="other">%1$d స్పేస్‌లను మళ్లీ సృష్టించాలా?</item>
+    </plurals>
+    <string name="spaces_restore_desc">ఈ బ్యాకప్‌లో స్పేస్‌లు ఉన్నాయి. TwinnDroid వాటిని మళ్లీ సృష్టించి, ఈ ఫోన్‌లో ఇన్‌స్టాల్ అయి ఉన్న యాప్‌లను జోడించగలదు. వాటి డేటా, లాగిన్‌లు బ్యాకప్‌లో లేవు, కాబట్టి అవి కొత్తగా మొదలవుతాయి. Shizuku కావాలి.</string>
+    <string name="spaces_restore_skipped">ఇక్కడ ఇన్‌స్టాల్ అయి లేనందున వదిలేశాం: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="one">%1$d స్పేస్‌ను మళ్లీ సృష్టించాం.</item>
+        <item quantity="other">%1$d స్పేస్‌లను మళ్లీ సృష్టించాం.</item>
+    </plurals>
+    <string name="spaces_recreate">మళ్లీ సృష్టించు</string>
+    <string name="lab_open_app">Lab లో తెరువు</string>
+    <string name="help_feedback">సహాయం, అభిప్రాయం</string>
+    <string name="help_feedback_desc">బగ్ దొరికిందా, ఐడియా ఉందా, లేదా పని చేయని యాప్‌ ఉందా? GitHub లో నాకు చెప్పండి.</string>
+    <string name="report_title">సమస్యను నివేదించు</string>
+    <string name="report_bug">బగ్ నివేదిక</string>
+    <string name="report_bug_desc">TwinnDroid లో ఏదో సరిగా పని చేయడం లేదు.</string>
+    <string name="report_suggestion">సూచన</string>
+    <string name="report_suggestion_desc">TwinnDroid ని మెరుగుపరచడానికి ఒక ఐడియా.</string>
+    <string name="report_app">యాప్‌ క్లోన్ కావడం లేదు లేదా నడవడం లేదు</string>
+    <string name="report_app_desc">ఒక నిర్దిష్ట యాప్‌ క్లోన్‌గా, శాండ్‌బాక్స్‌లో లేదా స్పేస్‌లో విఫలమవుతోంది.</string>
+    <string name="report_send">పంపు</string>
+    <string name="report_continue">అయినా GitHub తెరువు</string>
+    <string name="report_footer">ఇది మీ బ్రౌజర్‌లో GitHub ని తెరుస్తుంది. మీరు అక్కడ సమర్పించే వరకు ఏదీ పంపబడదు.</string>
+    <string name="report_trimmed">సరిపోయేలా కొంత టెక్స్ట్ కుదించాం. మిగతాది GitHub లో జోడించవచ్చు.</string>
+    <string name="report_no_browser">బ్రౌజర్‌ను తెరవలేకపోయాం. లింక్‌ను కాపీ చేసి మీరే తెరవండి.</string>
+    <string name="report_copy_link">లింక్ కాపీ చేయి</string>
+    <string name="report_link_copied">లింక్ కాపీ అయింది</string>
+    <string name="report_device">ఫోన్ వివరాలు</string>
+    <string name="report_this_app">ఈ యాప్‌ను నివేదించు</string>
+    <string name="report_field_title">శీర్షిక</string>
+    <string name="report_field_what">ఏం జరిగింది?</string>
+    <string name="report_field_expected">ఏం జరగాలని మీరు ఆశించారు?</string>
+    <string name="report_field_steps">మళ్లీ జరిగేలా చేసే దశలు</string>
+    <string name="report_field_idea">మీ ఐడియా</string>
+    <string name="report_field_app_name">యాప్‌ పేరు</string>
+    <string name="report_field_package">ప్యాకేజీ పేరు</string>
+    <string name="report_field_app_version">యాప్‌ వెర్షన్</string>
+    <string name="report_field_tamper">ట్యాంపర్ స్కాన్ ఫలితం</string>
+    <string name="report_field_problem">ఏం తప్పు జరుగుతోంది?</string>
+    <string name="report_field_tried">మీరు దీన్ని ఎక్కడ ప్రయత్నించారు?</string>
+    <string name="report_field_version">TwinnDroid వెర్షన్</string>
+    <string name="report_field_official">ఇది అధికారిక బిల్డా?</string>
+    <string name="report_field_android">Android వెర్షన్</string>
+    <string name="report_field_phone">ఫోన్ మోడల్</string>
+    <string name="report_official_yes">అవును</string>
+    <string name="report_official_no">కాదు</string>
+    <string name="report_official_unsure">ఖచ్చితంగా తెలియదు</string>
+    <string name="report_problem_install">ఇన్‌స్టాల్ కాదు</string>
+    <string name="report_problem_closes">వెంటనే మూసుకుంటుంది</string>
+    <string name="report_problem_crashes">తర్వాత క్రాష్ అవుతుంది</string>
+    <string name="report_problem_signin">సైన్-ఇన్ విఫలమవుతుంది</string>
+    <string name="report_problem_other">ఇతర</string>
+    <string name="report_tried_clone">క్లోన్‌గా</string>
+    <string name="report_tried_sandbox">శాండ్‌బాక్స్‌లో</string>
+    <string name="report_tried_space">స్పేస్‌లో</string>
+    <string name="report_tried_lab">Lab లో</string>
+    <string name="start_check">ఎందుకు మొదలవడం లేదు?</string>
+    <string name="start_check_running">%1$s ను మొదలుపెట్టి కొన్ని సెకన్లు గమనిస్తోంది…</string>
+    <string name="start_cause_signature">యాప్‌ తన సంతకాన్ని తానే తనిఖీ చేస్తుంది. క్లోన్‌కు వేరే కీతో సంతకం ఉంటుంది, అందుకే అది నడవడానికి నిరాకరిస్తుంది.</string>
+    <string name="start_cause_tamper">ట్యాంపర్ నిరోధక రక్షణ దీన్ని ఆపింది. మళ్లీ సంతకం చేసిన కాపీలను తిరస్కరించేలా యాప్‌ను రూపొందించారు, రూట్ అవసరం లేని ఏ క్లోనర్ కూడా దీన్ని దాటలేదు.</string>
+    <string name="start_cause_missing">యాప్‌కు కావాల్సినది ఏదో లేదు, ఉదాహరణకు Google Play సేవలు లేదా అది ఆశించిన లైబ్రరీ.</string>
+    <string name="start_cause_permission">మొదలవడానికి యాప్‌కు కావాల్సిన అనుమతి నిరాకరించబడింది.</string>
+    <string name="start_cause_fine">ఇది మొదలై, నడుస్తూనే ఉంది.</string>
+    <string name="start_cause_unknown">ఇది మూసుకుంది, కానీ ఎందుకో లాగ్ స్పష్టంగా చెప్పడం లేదు.</string>
+    <string name="start_no_launcher">ఈ క్లోన్‌కు తెరవడానికి స్క్రీన్ లేదు, కాబట్టి టెస్ట్-స్టార్ట్ చేయలేం.</string>
+    <string name="start_check_failed">తనిఖీని నడపలేకపోయాం: %1$s</string>
+    <string name="start_evidence">లాగ్ లైన్: %1$s</string>
+    <string name="start_show_log">లాగ్ చూపించు</string>
+    <string name="start_hide_log">లాగ్ దాచు</string>
+    <string name="start_copy_log">లాగ్ కాపీ చేయి</string>
+    <string name="start_needs_shizuku">ఈ తనిఖీ యాప్‌ను మొదలుపెట్టి దాని లాగ్‌ను చదువుతుంది, దీనికి Shizuku కావాలి. దానికి బదులుగా యాప్‌ స్కాన్ చెప్పేది ఇది.</string>
+    <string name="start_no_scan_result">ఈ యాప్‌లో తెలిసిన ఏ రక్షణనూ స్కాన్ కనుగొనలేదు.</string>
+    <string name="start_try_space">స్పేస్‌లో ప్రయత్నించు</string>
+    <string name="start_try_sandbox">శాండ్‌బాక్స్ వాడు</string>
+    <string name="test_launch">టెస్ట్ లాంచ్</string>
+    <string name="lab_getting">TwinnDroid Lab తెచ్చుకుంటోంది</string>
+    <string name="lab_downloading">TwinnDroid Lab డౌన్‌లోడ్ అవుతోంది…</string>
+    <string name="lab_err_install">Android Lab‌ను ఇన్‌స్టాల్ చేయలేకపోయింది.</string>
+    <string name="lab_looking">తాజా Lab కోసం వెతుకుతోంది…</string>
+    <string name="lab_not_attached">Lab ఇంకా తాజా రిలీజ్‌కు జోడించబడలేదు.</string>
+    <string name="lab_err_signer">డౌన్‌లోడ్ Lab కీతో సైన్ చేయబడలేదు, అందుకే ఇన్‌స్టాల్ చేయలేదు.</string>
+    <string name="lab_err_unreadable">డౌన్‌లోడ్‌ను TwinnDroid Labగా చదవలేకపోయాం.</string>
+    <string name="lab_play_protect">Play Protect బహుశా Lab ను సురక్షితం కాని యాప్ అని చెబుతుంది, ఎందుకంటే ఇది Android పాత వెర్షన్ కోసం తయారైంది. తనలో ఇతర యాప్‌లను రన్ చేయడానికి Lab అలా ఉండాలి. ఇన్‌స్టాల్ చేయడానికి, మరిన్ని వివరాలు నొక్కి, ఆ తర్వాత ఏదేమైనా ఇన్‌స్టాల్ చేయి నొక్కండి.</string>
+    <string name="hints_got_it">అర్థమైంది</string>
+    <string name="hints_skip">చిట్కాలను దాటవేయి</string>
+    <string name="hints_more_title">దీని గురించి మరింత</string>
+    <string name="hints_skipped">చిట్కాలు ఆఫ్‌లో ఉన్నాయి. వాటిని సెట్టింగ్‌లు → సహాయం, అభిప్రాయం లో మళ్లీ ఆన్ చేయండి.</string>
+    <string name="hints_show_again">చిట్కాలను మళ్లీ చూపించు</string>
+    <string name="hints_back_on">చిట్కాలు మళ్లీ ఆన్ అయ్యాయి. మీరు ప్రతి స్క్రీన్ తెరిచినప్పుడు అవి కనిపిస్తాయి.</string>
+    <string name="hint_home_list_title">మీ క్లోన్‌లు</string>
+    <string name="hint_home_list_body">మీరు చేసే ప్రతి క్లోన్ ఇక్కడ కనిపిస్తుంది.</string>
+    <string name="hint_home_list_more">క్లోన్ అంటే సొంత ప్యాకేజీ పేరు ఉన్న యాప్ కాపీ, అందుకే అది అసలు యాప్ పక్కనే ఇన్‌స్టాల్ అవుతుంది. మీకు కావలసినన్ని ఉండవచ్చు, ప్రతిదానికీ సొంత పేరు, ఐకాన్ ఉంటాయి.</string>
+    <string name="hint_home_menu_title">క్లోన్ మెనూ</string>
+    <string name="hint_home_menu_body">ఈ మెనూ నుండి క్లోన్‌ను ఎడిట్ చేయండి, మళ్లీ బిల్డ్ చేయండి లేదా తీసివేయండి.</string>
+    <string name="hint_home_menu_more">మళ్లీ బిల్డ్ చేయి కొత్త కాపీని తయారు చేస్తుంది; అసలు యాప్ అప్‌డేట్ అయ్యాక మీకు కావలసింది అదే. జాబితా నుండి తీసివేయి ఇక్కడ మాత్రమే క్లోన్‌ను మరచిపోతుంది; దాన్ని అన్‌ఇన్‌స్టాల్ చేయడం వేరే అంశం.</string>
+    <string name="hint_new_pick_title">ఒక యాప్‌ను ఎంచుకోండి</string>
+    <string name="hint_new_pick_body">దాని క్లోన్ చేయడానికి ఒక యాప్‌ను నొక్కండి.</string>
+    <string name="hint_new_pick_more">మీరు ఈ ఫోన్‌లో ఇన్‌స్టాల్ చేసిన యాప్‌ను క్లోన్ చేయవచ్చు, లేదా పైన ఉన్న బటన్‌తో APK ఫైల్ నుండి మొదలుపెట్టవచ్చు. బిల్డ్ అయ్యే ముందు పేరు, ఐకాన్ మార్చవచ్చు.</string>
+    <string name="hint_editor_tamper_title">క్లోన్ గుర్తింపు</string>
+    <string name="hint_editor_tamper_body">ఈ యాప్ తాను క్లోన్ అని గుర్తించి రన్ కావడానికి నిరాకరించవచ్చు.</string>
+    <string name="hint_editor_tamper_more">బ్యాంకింగ్ యాప్‌లు, కొన్ని గేమ్‌లు తమను మార్చారేమో చెక్ చేస్తాయి. క్లోన్‌గా రన్ కాకపోతే, బదులుగా అసలును శాండ్‌బాక్స్‌లో లేదా ఒక స్పేస్‌లో చేర్చండి, లేదా TwinnDroid Labలో ప్రయత్నించండి.</string>
+    <string name="hint_editor_build_title">క్లోన్‌ను బిల్డ్ చేయి</string>
+    <string name="hint_editor_build_body">ఇది మీ క్లోన్‌ను బిల్డ్ చేసి ఇన్‌స్టాల్ చేస్తుంది.</string>
+    <string name="hint_editor_build_more">యాప్‌కు కొత్త ప్యాకేజీ పేరు, సిగ్నేచర్ వస్తాయి, అందుకే అసలును తాకదు. మీరు ఎప్పుడైనా తిరిగి వచ్చి మార్చి, మళ్లీ బిల్డ్ చేయవచ్చు.</string>
+    <string name="hint_sandbox_add_title">యాప్ జోడించు</string>
+    <string name="hint_sandbox_add_body">శాండ్‌బాక్స్‌లో ఒక యాప్, APK లేదా కొన్ని ఫైల్‌లు ఉంచండి.</string>
+    <string name="hint_sandbox_add_more">శాండ్‌బాక్స్ యాప్‌లను మార్చకుండా Android వర్క్ ప్రొఫైల్‌లో రన్ చేస్తుంది, ఫోన్‌లోని మిగతా భాగం నుండి వేరుగా ఉంచి. ఏదీ మార్చబడదు కాబట్టి, క్లోన్‌లను నిరాకరించే యాప్‌లు ఇక్కడ సాధారణంగా పని చేస్తాయి.</string>
+    <string name="hint_sandbox_rules_title">శాండ్‌బాక్స్ నియమాలు</string>
+    <string name="hint_sandbox_rules_body">శాండ్‌బాక్స్ యాప్‌లను ఏమి చేయనిస్తుందో ఎంచుకోండి.</string>
+    <string name="hint_sandbox_rules_more">శాండ్‌బాక్స్‌కు, ఫోన్‌లోని మిగతా భాగానికి మధ్య ఏమేమి దాటగలవో నియమాలు నిర్ణయిస్తాయి. మీకు ముఖ్యమైన యాప్‌లను జోడించే ముందు వాటిని చూడండి.</string>
+    <string name="hint_sandbox_spaces_title">స్పేస్‌లు</string>
+    <string name="hint_sandbox_spaces_body">స్పేస్‌లు అసలు యాప్ మరిన్ని కాపీలను రన్ చేస్తాయి.</string>
+    <string name="hint_sandbox_spaces_more">ప్రతి స్పేస్ Android సొంత క్లోన్ ప్రొఫైల్‌లలో ఒకటి, దానికి సొంత యాప్‌లు, డేటా ఉంటాయి. యాప్‌లు మార్పు లేకుండా లోపలికి వెళ్తాయి, కాబట్టి ఒకే యాప్‌ను వేర్వేరు ఖాతాలతో చాలాసార్లు రన్ చేయవచ్చు. స్పేస్ తయారు చేయడానికి Shizuku అవసరం.</string>
+    <string name="hint_extract_main_title">APK సంగ్రహించు</string>
+    <string name="hint_extract_main_body">యాప్ APK ఫైల్‌ను సేవ్ చేయడానికి దాన్ని నొక్కండి.</string>
+    <string name="hint_extract_main_more">సంగ్రహించు ఇన్‌స్టాల్ చేసిన యాప్‌ను ఫైల్‌గా కాపీ చేస్తుంది, దాన్ని మీరు ఉంచుకోవచ్చు, షేర్ చేయవచ్చు లేదా తర్వాత క్లోన్ చేయవచ్చు.</string>
+    <string name="hint_settings_appearance_title">రూపం, అనుభూతి</string>
+    <string name="hint_settings_appearance_body">థీమ్, బ్యాక్‌డ్రాప్‌ను ఇక్కడ మార్చండి.</string>
+    <string name="hint_settings_appearance_more">రంగులు, బ్యాక్‌గ్రౌండ్, హెడర్, గ్లాస్ కార్డ్‌లు ఇంకా మరిన్ని ఎంచుకోండి. మీ సొంత థీమ్‌లనూ సేవ్ చేయవచ్చు.</string>
+    <string name="hint_settings_help_title">సహాయం, అభిప్రాయం</string>
+    <string name="hint_settings_help_body">బగ్ కనిపించిందా? ఇక్కడ నుండే చెప్పవచ్చు.</string>
+    <string name="hint_settings_help_more">సమస్యను నివేదించు GitHubకు వెళ్లే చిన్న ఫారమ్‌ను తెరుస్తుంది. చిట్కాలను దాటవేసి తిరిగి కావాలనుకుంటే చిట్కాలను మళ్లీ చూపించు కూడా ఇక్కడే ఉంది.</string>
+    <string name="hint_settings_whats_new_title">కొత్తవి ఏమిటి</string>
+    <string name="hint_settings_whats_new_body">ఈ వెర్షన్‌లో ఏం మారిందో చూడండి.</string>
+    <string name="hint_settings_whats_new_more">మీ వెర్షన్‌లో కొత్తవి, మారినవి, సరిచేసినవి, తీసివేసినవి దీనిలో ఉంటాయి. అప్‌డేట్‌ల తర్వాత కూడా ఇది ఇక్కడే ఉంటుంది.</string>
+    <string name="hint_appearance_intro_title">ఓపెనింగ్ యానిమేషన్</string>
+    <string name="hint_appearance_intro_body">యాప్ ఎలా తెరుచుకోవాలో ఎంచుకోండి.</string>
+    <string name="hint_appearance_intro_more">యాప్ మొదలైనప్పుడు మీ థీమ్ రంగులలో ఒక చిన్న ఇంట్రో ప్లే అవుతుంది. ఆఫ్, వేగం లేదా డిఫాల్ట్ ఎంచుకోండి.</string>
+    <string name="opening_animation">ఓపెనింగ్ యానిమేషన్</string>
+    <string name="opening_animation_desc">యాప్ తెరిచినప్పుడు మీ థీమ్ రంగులలో ఒక చిన్న ఇంట్రో. దాటవేయడానికి దాన్ని నొక్కండి.</string>
+    <string name="opening_off">ఆఫ్</string>
+    <string name="opening_fast">వేగం</string>
+    <string name="opening_default">డిఫాల్ట్</string>
+    <string name="whats_new_see">కొత్తవి చూడండి</string>
+    <string name="whats_new_hide">కొత్తవి దాచండి</string>
+    <string name="whats_new_title">%1$sలో కొత్తవి</string>
+    <string name="whats_new_new">కొత్తవి</string>
+    <string name="whats_new_changed_h">మార్చినవి</string>
+    <string name="whats_new_fixed_h">సరిచేసినవి</string>
+    <string name="whats_new_removed_h">తీసివేసినవి</string>
+    <string name="whats_new_full">పూర్తి చేంజ్‌లాగ్</string>
+    <string-array name="whats_new_added">
+        <item>స్పేస్‌లు: అనుమతించే ఫోన్‌లలో శాండ్‌బాక్స్ ట్యాబ్ అదనపు స్పేస్‌లను తయారు చేయగలదు. యాప్‌లు మార్పు లేకుండా సొంత డేటాతో లోపలికి వెళ్తాయి, కాబట్టి క్లోన్‌లను నిరాకరించే యాప్‌లు కూడా ఒకటి కంటే ఎక్కువసార్లు రన్ కావచ్చు.</item>
+        <item>స్పేస్ యాప్‌లకు షార్ట్‌కట్‌లు: యాప్ మెనూ నుండి జోడించండి, లేదా మీ లాంచర్‌లో శాండ్‌బాక్స్ యాప్ కింద.</item>
+        <item>స్పేస్‌లకు మరిన్ని: ఎడిటర్ నుండి అసలు యాప్‌ను ఒక స్పేస్‌లో ఇన్‌స్టాల్ చేయండి, ఒక స్పేస్‌ను రీస్టార్ట్ వరకు ఆపండి.</item>
+        <item>సమస్యను నివేదించు: సెట్టింగ్‌లు → సహాయం, అభిప్రాయం మీ యాప్, వెర్షన్, ఫోన్ వివరాలతో ముందే నింపిన GitHub ఫారమ్‌ను తెరుస్తుంది. మీరు GitHubలో సమర్పించే వరకు ఏదీ పంపబడదు.</item>
+        <item>యాప్‌లోనే అప్‌డేట్‌లు: డిఫాల్ట్‌గా ఆఫ్. సెట్టింగ్‌లు → అప్‌డేట్‌లు లో ఆన్ చేస్తే TwinnDroid అధికారిక అప్‌డేట్‌ను డౌన్‌లోడ్ చేసి, అది నా కీతో సైన్ చేయబడిందో చెక్ చేసి, తర్వాత Android మిమ్మల్ని అడుగుతుంది.</item>
+        <item>యాప్‌లోనే Lab పొందండి: యాప్‌లోని అప్‌డేట్‌ల స్విచ్‌నే వాడుతుంది, Android ఇన్‌స్టాలర్ తెరుచుకునే ముందు Lab సొంత కీని చెక్ చేస్తుంది.</item>
+        <item>ఎందుకు మొదలవడం లేదు? ఇది క్లోన్ మెనూలో ఉంది, బిల్డ్ తర్వాత టెస్ట్ లాంచ్‌లో కూడా. ఇది క్లోన్‌ను కొన్ని సెకన్లు రన్ చేసి, అది ఎందుకు మూసుకుపోయిందో సులభమైన మాటల్లో చెబుతుంది.</item>
+        <item>TwinnDroid Lab: ఒక ప్రయోగాత్మక తోడు యాప్, వేరే డౌన్‌లోడ్, Labలో తెరువు లింక్‌తో.</item>
+        <item>మొదటిసారి చిట్కాలు: కొత్త ఇన్‌స్టాల్‌లో ప్రతి స్క్రీన్‌కు ఒక్కసారి కనిపిస్తాయి. ఎప్పుడైనా దాటవేయవచ్చు, సెట్టింగ్‌లు → సహాయం, అభిప్రాయం → చిట్కాలను మళ్లీ చూపించు నుండి తిరిగి తెచ్చుకోవచ్చు.</item>
+        <item>ఓపెనింగ్ యానిమేషన్: మీ థీమ్ రంగులలో ఒక చిన్న ఇంట్రో. రూపం లో లేదా ప్రధాన సెట్టింగ్‌ల స్క్రీన్‌లో ఆఫ్, వేగం లేదా డిఫాల్ట్ ఎంచుకోండి.</item>
+        <item>కొత్తవి ఏమిటి: ఈ జాబితా, ఇక్కడే సెట్టింగ్‌లలో.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>బ్యాకప్‌లు: స్పేస్‌లు ఇప్పుడు మీ బ్యాకప్‌లలో ఉన్నాయి, రీస్టోర్ చేసేటప్పుడు వాటిని మళ్లీ తయారు చేయమని అడుగుతుంది. వాటి డేటా, లాగిన్‌లు బ్యాకప్‌లో లేవు, కాబట్టి అవి కొత్తగా మొదలవుతాయి.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Shizuku ఇన్‌స్టాల్‌లు ఇక టైమ్ అవుట్ కావు.</item>
+        <item>ప్రత్యేక యాక్సెస్ ఇప్పుడు Android 8, 9లో సరిగ్గా కనిపిస్తుంది.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

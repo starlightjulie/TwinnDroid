@@ -409,4 +409,202 @@
     <string name="sandbox_add_apk_desc">File .apk, .apks, .xapk, atau .apkm</string>
     <string name="sandbox_send_files_desc">Menyalin file ke Download/TwinnDroid di dalam sandbox</string>
     <string name="sandbox_bring_files_desc">Menyalin file dari sandbox ke Download/TwinnDroid Anda</string>
+    <string name="spaces_new">Ruang baru</string>
+    <string name="spaces_default_name">Ruang %1$d</string>
+    <string name="spaces_create">Buat</string>
+    <string name="spaces_about">Ruang terpisah yang dipisahkan Android dari aplikasi Anda yang lain. Aplikasi di sini tetap memakai nama aslinya, jadi aplikasi yang menolak dikloning bisa berjalan. Tiap ruang punya data aplikasi sendiri, tapi foto dan media dibagikan dengan sisi pribadi Anda.</string>
+    <string name="spaces_empty">Belum ada apa pun di ruang ini. Tambahkan aplikasi untuk mulai.</string>
+    <string name="spaces_rename">Ganti nama</string>
+    <string name="spaces_delete">Hapus ruang</string>
+    <string name="spaces_delete_title">Hapus %1$s?</string>
+    <string name="spaces_delete_desc">Ini menghapus ruang dan semua isinya, termasuk data dan login setiap aplikasi. Tidak bisa dibatalkan.</string>
+    <string name="spaces_remove_app">Keluarkan dari ruang</string>
+    <string name="spaces_need_shizuku">Membuat ruang dan menambahkan aplikasi ke dalamnya butuh Shizuku. Membuka aplikasi yang sudah ada di ruang tetap bisa tanpanya.</string>
+    <string name="spaces_unsupported">Ponsel ini tidak mengizinkan ruang tambahan.</string>
+    <string name="spaces_full">Ponsel ini tidak mengizinkan ruang lagi.</string>
+    <string name="spaces_failed">Gagal: %1$s</string>
+    <string name="spaces_add_hint">Menambahkan salinan aplikasi tanpa perubahan ke ruang ini. Dimulai dengan data baru.</string>
+    <string name="lab_title">TwinnDroid Lab (eksperimental)</string>
+    <string name="lab_desc">Aplikasi terpisah yang menjalankan aplikasi di dalam dirinya, tanpa batas jumlah. Aplikasi ini tidak memisahkan mereka: aplikasi di Lab bisa membaca data satu sama lain, jadi jangan taruh apa pun yang sensitif. Untuk pemisahan sungguhan, pakai sandbox atau ruang.</string>
+    <string name="lab_open">Buka Lab</string>
+    <string name="lab_get">Dapatkan Lab</string>
+    <string name="update_in_app">Unduh dan pasang pembaruan di dalam TwinnDroid</string>
+    <string name="update_in_app_desc">Tanpa lewat browser. Unduhan diperiksa dulu dengan kunci tanda tangan resmi.</string>
+    <string name="update_downloading">Mengunduh pembaruan…</string>
+    <string name="update_checking">Memeriksa unduhan…</string>
+    <string name="update_installing">Menyerahkannya ke Android…</string>
+    <string name="update_open_page">Buka halaman rilis</string>
+    <string name="update_err_download">Unduhan tidak selesai.</string>
+    <string name="update_err_signer">Unduhan tidak ditandatangani dengan kunci resmi TwinnDroid, jadi tidak dipasang.</string>
+    <string name="update_err_older">Unduhan tidak lebih baru dari versi yang kamu punya.</string>
+    <string name="update_err_unreadable">Unduhan tidak bisa dibaca sebagai pembaruan TwinnDroid.</string>
+    <string name="update_err_install">Android tidak bisa memasang pembaruan.</string>
+    <string name="spaces_pause">Jeda sampai restart</string>
+    <string name="spaces_resume">Lanjutkan ruang</string>
+    <string name="spaces_paused">Dijeda</string>
+    <string name="spaces_install_original">Pasang aplikasi asli ke ruang</string>
+    <string name="spaces_install_original_hint">Menaruh salinan aplikasi ini tanpa perubahan di sebuah ruang, dengan data baru.</string>
+    <string name="spaces_pick">Pilih ruang</string>
+    <string name="spaces_installed">Ditambahkan ke %1$s.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="other">Buat ulang %1$d ruang?</item>
+    </plurals>
+    <string name="spaces_restore_desc">Cadangan ini mencantumkan ruang. TwinnDroid bisa membuatnya lagi dan menambahkan aplikasi yang terpasang di ponsel ini. Data dan login-nya tidak ada di cadangan, jadi mulai dari nol. Butuh Shizuku.</string>
+    <string name="spaces_restore_skipped">Dilewati karena tidak terpasang di sini: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="other">Membuat ulang %1$d ruang.</item>
+    </plurals>
+    <string name="spaces_recreate">Buat ulang</string>
+    <string name="lab_open_app">Buka di Lab</string>
+    <string name="help_feedback">Bantuan dan masukan</string>
+    <string name="help_feedback_desc">Menemukan bug, punya ide, atau ada aplikasi yang tidak jalan? Kasih tahu aku di GitHub.</string>
+    <string name="report_title">Laporkan masalah</string>
+    <string name="report_bug">Laporan bug</string>
+    <string name="report_bug_desc">Ada yang tidak berfungsi dengan benar di TwinnDroid.</string>
+    <string name="report_suggestion">Saran</string>
+    <string name="report_suggestion_desc">Ide untuk membuat TwinnDroid lebih baik.</string>
+    <string name="report_app">Aplikasi tidak bisa diklon atau dijalankan</string>
+    <string name="report_app_desc">Aplikasi tertentu gagal sebagai klon, di sandbox, atau di ruang.</string>
+    <string name="report_send">Kirim</string>
+    <string name="report_continue">Tetap buka GitHub</string>
+    <string name="report_footer">Ini membuka GitHub di browser kamu. Tidak ada yang terkirim sampai kamu mengirimnya di sana.</string>
+    <string name="report_trimmed">Sebagian teks dipersingkat agar muat. Kamu bisa menambahkan sisanya di GitHub.</string>
+    <string name="report_no_browser">Tidak bisa membuka browser. Salin tautan dan buka sendiri.</string>
+    <string name="report_copy_link">Salin tautan</string>
+    <string name="report_link_copied">Tautan disalin</string>
+    <string name="report_device">Detail ponsel</string>
+    <string name="report_this_app">Laporkan aplikasi ini</string>
+    <string name="report_field_title">Judul</string>
+    <string name="report_field_what">Apa yang terjadi?</string>
+    <string name="report_field_expected">Apa yang kamu harapkan terjadi?</string>
+    <string name="report_field_steps">Langkah untuk mengulang</string>
+    <string name="report_field_idea">Idemu</string>
+    <string name="report_field_app_name">Nama aplikasi</string>
+    <string name="report_field_package">Nama paket</string>
+    <string name="report_field_app_version">Versi aplikasi</string>
+    <string name="report_field_tamper">Hasil pemindaian tamper</string>
+    <string name="report_field_problem">Apa yang salah?</string>
+    <string name="report_field_tried">Di mana kamu mencobanya?</string>
+    <string name="report_field_version">Versi TwinnDroid</string>
+    <string name="report_field_official">Apakah ini build resmi?</string>
+    <string name="report_field_android">Versi Android</string>
+    <string name="report_field_phone">Model ponsel</string>
+    <string name="report_official_yes">Ya</string>
+    <string name="report_official_no">Tidak</string>
+    <string name="report_official_unsure">Tidak yakin</string>
+    <string name="report_problem_install">Tidak mau terpasang</string>
+    <string name="report_problem_closes">Langsung menutup</string>
+    <string name="report_problem_crashes">Mogok kemudian</string>
+    <string name="report_problem_signin">Login gagal</string>
+    <string name="report_problem_other">Lainnya</string>
+    <string name="report_tried_clone">Sebagai klon</string>
+    <string name="report_tried_sandbox">Di sandbox</string>
+    <string name="report_tried_space">Di ruang</string>
+    <string name="report_tried_lab">Di Lab</string>
+    <string name="start_check">Kenapa tidak mau mulai?</string>
+    <string name="start_check_running">Memulai %1$s dan memantaunya beberapa detik…</string>
+    <string name="start_cause_signature">Aplikasi memeriksa tanda tangannya sendiri. Klon ditandatangani dengan kunci berbeda, jadi aplikasi menolak berjalan.</string>
+    <string name="start_cause_tamper">Perlindungan antimodifikasi menghentikannya. Aplikasi dibuat untuk menolak salinan yang ditandatangani ulang, dan tidak ada aplikasi kloning tanpa root yang bisa melewatinya.</string>
+    <string name="start_cause_missing">Ada yang dibutuhkan aplikasi tapi tidak ada, seperti layanan Google Play atau pustaka yang diharapkannya.</string>
+    <string name="start_cause_permission">Aplikasi ditolak untuk satu izin yang dibutuhkan agar bisa mulai.</string>
+    <string name="start_cause_fine">Aplikasi mulai dan terus berjalan.</string>
+    <string name="start_cause_unknown">Aplikasi menutup, tapi lognya tidak menjelaskan dengan jelas kenapa.</string>
+    <string name="start_no_launcher">Klon ini tidak punya layar untuk dibuka, jadi tidak bisa dicoba mulai.</string>
+    <string name="start_check_failed">Pemeriksaan tidak bisa dijalankan: %1$s</string>
+    <string name="start_evidence">Baris log: %1$s</string>
+    <string name="start_show_log">Tampilkan log</string>
+    <string name="start_hide_log">Sembunyikan log</string>
+    <string name="start_copy_log">Salin log</string>
+    <string name="start_needs_shizuku">Pemeriksaan ini menjalankan aplikasi dan membaca lognya, yang butuh Shizuku. Sebagai gantinya, ini hasil pindai aplikasinya.</string>
+    <string name="start_no_scan_result">Pindai tidak menemukan perlindungan yang dikenal di aplikasi ini.</string>
+    <string name="start_try_space">Coba di ruang</string>
+    <string name="start_try_sandbox">Pakai sandbox</string>
+    <string name="test_launch">Uji coba jalankan</string>
+    <string name="lab_getting">Mengambil TwinnDroid Lab</string>
+    <string name="lab_downloading">Mengunduh TwinnDroid Lab…</string>
+    <string name="lab_err_install">Android tidak bisa memasang Lab.</string>
+    <string name="lab_looking">Mencari Lab terbaru…</string>
+    <string name="lab_not_attached">Lab belum dilampirkan di rilis terbaru.</string>
+    <string name="lab_err_signer">Unduhan ini tidak ditandatangani dengan kunci Lab, jadi tidak dipasang.</string>
+    <string name="lab_err_unreadable">Unduhan tidak bisa dibaca sebagai TwinnDroid Lab.</string>
+    <string name="lab_play_protect">Play Protect kemungkinan akan menyebut Lab sebagai aplikasi tidak aman, karena dibuat untuk versi Android yang lebih lama. Lab memang harus begitu agar bisa menjalankan aplikasi lain di dalamnya. Untuk menginstalnya, ketuk Detail selengkapnya, lalu Tetap instal.</string>
+    <string name="hints_got_it">Mengerti</string>
+    <string name="hints_skip">Lewati petunjuk</string>
+    <string name="hints_more_title">Selengkapnya</string>
+    <string name="hints_skipped">Petunjuk dimatikan. Nyalakan lagi di Setelan → Bantuan dan masukan.</string>
+    <string name="hints_show_again">Tampilkan petunjuk lagi</string>
+    <string name="hints_back_on">Petunjuk menyala lagi. Petunjuk akan muncul saat Anda membuka tiap layar.</string>
+    <string name="hint_home_list_title">Klon Anda</string>
+    <string name="hint_home_list_body">Setiap klon yang Anda buat muncul di sini.</string>
+    <string name="hint_home_list_more">Klon adalah salinan aplikasi dengan nama paket sendiri, jadi terpasang berdampingan dengan aslinya. Anda bisa punya sebanyak yang Anda mau, masing-masing dengan nama dan ikon sendiri.</string>
+    <string name="hint_home_menu_title">Menu klon</string>
+    <string name="hint_home_menu_body">Ubah, bangun ulang, atau hapus klon dari menu ini.</string>
+    <string name="hint_home_menu_more">Bangun ulang membuat salinan baru, yang Anda perlukan setelah aplikasi aslinya diperbarui. Hapus dari daftar hanya melupakan klon di sini; mencopot pemasangannya adalah item terpisah.</string>
+    <string name="hint_new_pick_title">Pilih aplikasi</string>
+    <string name="hint_new_pick_body">Ketuk aplikasi untuk membuat kloningnya.</string>
+    <string name="hint_new_pick_more">Anda bisa mengklon aplikasi yang terpasang di ponsel ini, atau mulai dari file APK dengan tombol di atas. Selanjutnya Anda bisa mengubah nama dan ikon sebelum dibangun.</string>
+    <string name="hint_editor_tamper_title">Deteksi klon</string>
+    <string name="hint_editor_tamper_body">Aplikasi ini mungkin menyadari bahwa dirinya klon dan menolak berjalan.</string>
+    <string name="hint_editor_tamper_more">Aplikasi perbankan dan sebagian game memeriksa apakah mereka telah diubah. Jika tidak mau berjalan sebagai klon, tambahkan aslinya ke Sandbox atau ke sebuah ruang, atau coba di TwinnDroid Lab.</string>
+    <string name="hint_editor_build_title">Bangun klon</string>
+    <string name="hint_editor_build_body">Ini membangun klon Anda dan memasangnya.</string>
+    <string name="hint_editor_build_more">Aplikasi mendapat nama paket dan tanda tangan baru, jadi tidak menyentuh aslinya. Anda bisa kembali dan mengubah apa saja kapan pun, lalu membangun lagi.</string>
+    <string name="hint_sandbox_add_title">Tambah aplikasi</string>
+    <string name="hint_sandbox_add_body">Masukkan aplikasi, APK, atau beberapa file ke Sandbox.</string>
+    <string name="hint_sandbox_add_more">Sandbox menjalankan aplikasi tanpa diubah di profil kerja Android, terpisah dari bagian ponsel lainnya. Karena tidak ada yang dimodifikasi, aplikasi yang menolak klon biasanya berjalan di sini.</string>
+    <string name="hint_sandbox_rules_title">Aturan Sandbox</string>
+    <string name="hint_sandbox_rules_body">Pilih apa yang diizinkan Sandbox untuk aplikasi.</string>
+    <string name="hint_sandbox_rules_more">Aturan mencakup apa yang boleh lewat antara Sandbox dan bagian ponsel lainnya. Lihat dulu sebelum Anda menambahkan aplikasi yang penting bagi Anda.</string>
+    <string name="hint_sandbox_spaces_title">Ruang</string>
+    <string name="hint_sandbox_spaces_body">Ruang menjalankan lebih banyak salinan aplikasi asli.</string>
+    <string name="hint_sandbox_spaces_more">Tiap ruang adalah salah satu profil klon bawaan Android, dengan aplikasi dan datanya sendiri. Aplikasi masuk tanpa diubah, jadi Anda bisa menjalankan aplikasi yang sama lebih dari sekali dengan akun berbeda. Membuat ruang memerlukan Shizuku.</string>
+    <string name="hint_extract_main_title">Ekstrak APK</string>
+    <string name="hint_extract_main_body">Ketuk aplikasi untuk menyimpan file APK-nya.</string>
+    <string name="hint_extract_main_more">Ekstrak menyalin aplikasi terpasang menjadi file yang bisa Anda simpan, bagikan, atau klon nanti.</string>
+    <string name="hint_settings_appearance_title">Tampilan</string>
+    <string name="hint_settings_appearance_body">Ubah tema dan latar di sini.</string>
+    <string name="hint_settings_appearance_more">Pilih warna, latar belakang, header, kartu kaca, dan lainnya. Anda juga bisa menyimpan tema sendiri.</string>
+    <string name="hint_settings_help_title">Bantuan dan masukan</string>
+    <string name="hint_settings_help_body">Menemukan bug? Anda bisa melaporkannya dari sini.</string>
+    <string name="hint_settings_help_more">Laporkan masalah membuka formulir singkat yang dikirim ke GitHub. Di sini juga ada Tampilkan petunjuk lagi, kalau Anda melewatinya dan ingin memunculkannya lagi.</string>
+    <string name="hint_settings_whats_new_title">Yang baru</string>
+    <string name="hint_settings_whats_new_body">Lihat apa yang berubah di versi ini.</string>
+    <string name="hint_settings_whats_new_more">Daftar ini memuat yang baru, diubah, diperbaiki, atau dihapus di versi yang Anda pakai. Tetap ada di sini setelah pembaruan.</string>
+    <string name="hint_appearance_intro_title">Animasi pembuka</string>
+    <string name="hint_appearance_intro_body">Pilih cara aplikasi terbuka.</string>
+    <string name="hint_appearance_intro_more">Intro singkat dengan warna tema Anda diputar saat aplikasi dimulai. Pilih Mati, Cepat, atau Default.</string>
+    <string name="opening_animation">Animasi pembuka</string>
+    <string name="opening_animation_desc">Intro singkat dengan warna tema Anda saat Anda membuka aplikasi. Ketuk untuk melewatinya.</string>
+    <string name="opening_off">Mati</string>
+    <string name="opening_fast">Cepat</string>
+    <string name="opening_default">Default</string>
+    <string name="whats_new_see">Lihat yang baru</string>
+    <string name="whats_new_hide">Sembunyikan yang baru</string>
+    <string name="whats_new_title">Yang baru di %1$s</string>
+    <string name="whats_new_new">Baru</string>
+    <string name="whats_new_changed_h">Diubah</string>
+    <string name="whats_new_fixed_h">Diperbaiki</string>
+    <string name="whats_new_removed_h">Dihapus</string>
+    <string name="whats_new_full">Changelog lengkap</string>
+    <string-array name="whats_new_added">
+        <item>Ruang: tab Sandbox bisa membuat ruang tambahan di ponsel yang mengizinkannya. Aplikasi masuk tanpa diubah dan dengan datanya sendiri, jadi aplikasi yang menolak klon tetap bisa dijalankan lebih dari sekali.</item>
+        <item>Pintasan ke aplikasi ruang: tambahkan dari menu aplikasi, atau dari launcher Anda di bawah Aplikasi sandbox.</item>
+        <item>Lebih banyak untuk ruang: pasang aplikasi asli ke dalam ruang dari editor, dan jeda ruang sampai restart.</item>
+        <item>Laporkan masalah: Setelan → Bantuan dan masukan membuka formulir GitHub yang sudah terisi dengan aplikasi, versi, dan ponsel Anda. Tidak ada yang dikirim sampai Anda mengirimnya di GitHub.</item>
+        <item>Pembaruan di dalam aplikasi: mati secara default. Nyalakan di Setelan → Pembaruan dan TwinnDroid mengunduh pembaruan resmi, memeriksa bahwa itu ditandatangani dengan kunci saya, lalu Android bertanya kepada Anda.</item>
+        <item>Dapatkan Lab di aplikasi: memakai sakelar yang sama dengan pembaruan di dalam aplikasi, dan memeriksa kunci milik Lab sebelum penginstal Android terbuka.</item>
+        <item>Kenapa tidak mau mulai? Ada di menu klon, dan di Uji coba jalankan setelah build. Ini menjalankan klon beberapa detik dan memberi tahu Anda dengan kata-kata sederhana kenapa klon itu menutup.</item>
+        <item>TwinnDroid Lab: aplikasi pendamping eksperimental dan unduhan terpisah, dengan tautan Buka di Lab.</item>
+        <item>Petunjuk pertama kali: tampil sekali per layar pada pemasangan baru. Lewati kapan saja, dan munculkan lagi dari Setelan → Bantuan dan masukan → Tampilkan petunjuk lagi.</item>
+        <item>Animasi pembuka: intro singkat dengan warna tema Anda. Pilih Mati, Cepat, atau Default di Tampilan atau di layar Setelan utama.</item>
+        <item>Yang baru: daftar ini, langsung di Setelan.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>Cadangan: ruang sekarang ikut dalam cadangan Anda, dan saat memulihkan akan ditawari untuk membuatnya lagi. Data dan login-nya tidak ada di cadangan, jadi mulai dari kosong.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Pemasangan Shizuku tidak lagi kehabisan waktu.</item>
+        <item>Akses khusus sekarang tampil dengan benar di Android 8 dan 9.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

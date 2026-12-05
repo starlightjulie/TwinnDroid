@@ -409,4 +409,202 @@
     <string name="sandbox_add_apk_desc">.apk、.apks、.xapk 或 .apkm 檔案</string>
     <string name="sandbox_send_files_desc">將檔案複製去沙盒入面嘅 Download/TwinnDroid</string>
     <string name="sandbox_bring_files_desc">將檔案由沙盒複製去你嘅 Download/TwinnDroid</string>
+    <string name="spaces_new">新空間</string>
+    <string name="spaces_default_name">空間 %1$d</string>
+    <string name="spaces_create">建立</string>
+    <string name="spaces_about">Android 同你其他應用程式分開嘅獨立空間。應用程式喺度保留真實名稱，所以唔肯俾人複製嘅應用程式都用得到。每個空間都有自己嘅應用程式資料，不過相片同媒體會同個人嗰邊共用。</string>
+    <string name="spaces_empty">呢個空間仲未有嘢。加個應用程式開始啦。</string>
+    <string name="spaces_rename">改名</string>
+    <string name="spaces_delete">刪除空間</string>
+    <string name="spaces_delete_title">刪除 %1$s？</string>
+    <string name="spaces_delete_desc">咁會刪除個空間同入面所有嘢，包括每個應用程式嘅資料同登入。冇得還原。</string>
+    <string name="spaces_remove_app">由空間移除</string>
+    <string name="spaces_need_shizuku">建立空間同加應用程式入去要用 Shizuku。打開已經喺空間入面嘅應用程式就唔使。</string>
+    <string name="spaces_unsupported">呢部手機唔支援額外空間。</string>
+    <string name="spaces_full">呢部手機唔可以再開更多空間。</string>
+    <string name="spaces_failed">唔成功：%1$s</string>
+    <string name="spaces_add_hint">將應用程式未改過嘅副本加入呢個空間。佢會用全新資料開始。</string>
+    <string name="lab_title">TwinnDroid Lab（實驗性）</string>
+    <string name="lab_desc">一個獨立嘅應用程式，喺自己入面行其他應用程式，數量冇上限。不過佢唔會將應用程式分開：Lab 入面嘅應用程式可以睇到彼此嘅資料，所以唔好放任何敏感嘢入去。想真正分開就用沙盒或者空間。</string>
+    <string name="lab_open">開 Lab</string>
+    <string name="lab_get">下載 Lab</string>
+    <string name="update_in_app">喺 TwinnDroid 入面下載同安裝更新</string>
+    <string name="update_in_app_desc">唔使經瀏覽器。下載嘅檔案會先用官方簽署金鑰檢查。</string>
+    <string name="update_downloading">正在下載更新…</string>
+    <string name="update_checking">正在檢查下載嘅檔案…</string>
+    <string name="update_installing">正在交畀 Android…</string>
+    <string name="update_open_page">開啟發佈頁面</string>
+    <string name="update_err_download">下載未完成。</string>
+    <string name="update_err_signer">下載嘅檔案唔係用 TwinnDroid 官方金鑰簽署，所以冇安裝。</string>
+    <string name="update_err_older">下載嘅版本唔比你而家嘅版本新。</string>
+    <string name="update_err_unreadable">讀唔到呢個下載檔案係 TwinnDroid 更新。</string>
+    <string name="update_err_install">Android 裝唔到呢個更新。</string>
+    <string name="spaces_pause">暫停直至重新啟動</string>
+    <string name="spaces_resume">繼續空間</string>
+    <string name="spaces_paused">已暫停</string>
+    <string name="spaces_install_original">將原裝 App 安裝到空間</string>
+    <string name="spaces_install_original_hint">將呢個應用程式未改過嘅副本放入一個空間，資料係全新嘅。</string>
+    <string name="spaces_pick">揀一個空間</string>
+    <string name="spaces_installed">已加入 %1$s。</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="other">要重新建立 %1$d 個空間嗎？</item>
+    </plurals>
+    <string name="spaces_restore_desc">呢份備份入面有空間。TwinnDroid 可以重新建立佢哋，再加入呢部手機上已安裝嘅應用程式。空間嘅資料同登入唔喺備份入面，所以會由頭開始。需要 Shizuku。</string>
+    <string name="spaces_restore_skipped">因為呢度冇安裝而跳過咗：%1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="other">已重新建立 %1$d 個空間。</item>
+    </plurals>
+    <string name="spaces_recreate">重新建立</string>
+    <string name="lab_open_app">喺 Lab 開啟</string>
+    <string name="help_feedback">說明及意見</string>
+    <string name="help_feedback_desc">發現 bug、有想法，或者有應用程式用唔到？去 GitHub 話我知。</string>
+    <string name="report_title">回報問題</string>
+    <string name="report_bug">Bug 回報</string>
+    <string name="report_bug_desc">TwinnDroid 有啲地方唔正常。</string>
+    <string name="report_suggestion">建議</string>
+    <string name="report_suggestion_desc">等 TwinnDroid 更好嘅一個想法。</string>
+    <string name="report_app">應用程式複製唔到或者行唔到</string>
+    <string name="report_app_desc">某個應用程式作為分身、喺沙盒或者空間入面失敗。</string>
+    <string name="report_send">傳送</string>
+    <string name="report_continue">仍然開啟 GitHub</string>
+    <string name="report_footer">呢個會喺瀏覽器開啟 GitHub。你喺嗰度提交之前，唔會傳送任何嘢。</string>
+    <string name="report_trimmed">部分文字已縮短以便放得落。其餘可以去 GitHub 補充。</string>
+    <string name="report_no_browser">開唔到瀏覽器。請複製連結，自己開啟。</string>
+    <string name="report_copy_link">複製連結</string>
+    <string name="report_link_copied">已複製連結</string>
+    <string name="report_device">手機資料</string>
+    <string name="report_this_app">回報呢個應用程式</string>
+    <string name="report_field_title">標題</string>
+    <string name="report_field_what">發生咗咩事？</string>
+    <string name="report_field_expected">你預期會發生咩事？</string>
+    <string name="report_field_steps">重現步驟</string>
+    <string name="report_field_idea">你嘅想法</string>
+    <string name="report_field_app_name">應用程式名稱</string>
+    <string name="report_field_package">套件名稱</string>
+    <string name="report_field_app_version">應用程式版本</string>
+    <string name="report_field_tamper">篡改掃描結果</string>
+    <string name="report_field_problem">邊度出問題？</string>
+    <string name="report_field_tried">你喺邊度試過？</string>
+    <string name="report_field_version">TwinnDroid 版本</string>
+    <string name="report_field_official">呢個係官方版本嗎？</string>
+    <string name="report_field_android">Android 版本</string>
+    <string name="report_field_phone">手機型號</string>
+    <string name="report_official_yes">係</string>
+    <string name="report_official_no">唔係</string>
+    <string name="report_official_unsure">唔肯定</string>
+    <string name="report_problem_install">裝唔到</string>
+    <string name="report_problem_closes">即刻閂咗</string>
+    <string name="report_problem_crashes">過陣先當機</string>
+    <string name="report_problem_signin">登入失敗</string>
+    <string name="report_problem_other">其他</string>
+    <string name="report_tried_clone">作為分身</string>
+    <string name="report_tried_sandbox">喺沙盒</string>
+    <string name="report_tried_space">喺空間</string>
+    <string name="report_tried_lab">喺 Lab</string>
+    <string name="start_check">點解開唔到？</string>
+    <string name="start_check_running">正在啟動 %1$s，並觀察幾秒…</string>
+    <string name="start_cause_signature">應用程式會檢查自己嘅簽署。分身係用另一條金鑰簽署，所以佢拒絕運行。</string>
+    <string name="start_cause_tamper">防篡改保護攔截咗佢。呢個應用程式就係要拒絕重新簽署嘅副本，冇 root 嘅分身工具都繞唔過。</string>
+    <string name="start_cause_missing">應用程式需要嘅嘢唔見咗，例如 Google Play 服務，或者佢預期有嘅某個程式庫。</string>
+    <string name="start_cause_permission">應用程式啟動所需嘅權限被拒絕。</string>
+    <string name="start_cause_fine">佢已經啟動，並一直運行緊。</string>
+    <string name="start_cause_unknown">佢閂咗，但係記錄冇清楚講原因。</string>
+    <string name="start_no_launcher">呢個分身冇畫面可以開啟，所以試唔到啟動。</string>
+    <string name="start_check_failed">檢查行唔到：%1$s</string>
+    <string name="start_evidence">記錄行：%1$s</string>
+    <string name="start_show_log">顯示記錄</string>
+    <string name="start_hide_log">隱藏記錄</string>
+    <string name="start_copy_log">複製記錄</string>
+    <string name="start_needs_shizuku">呢個檢查會啟動應用程式並讀取佢嘅記錄，需要 Shizuku。喺度改為顯示應用程式嘅掃描結果。</string>
+    <string name="start_no_scan_result">掃描喺呢個應用程式入面搵唔到已知嘅保護。</string>
+    <string name="start_try_space">喺空間試下</string>
+    <string name="start_try_sandbox">使用沙盒</string>
+    <string name="test_launch">測試啟動</string>
+    <string name="lab_getting">正在取得 TwinnDroid Lab</string>
+    <string name="lab_downloading">正在下載 TwinnDroid Lab…</string>
+    <string name="lab_err_install">Android 安裝唔到 Lab。</string>
+    <string name="lab_looking">正在搵最新嘅 Lab…</string>
+    <string name="lab_not_attached">最新版本入面仲未附上 Lab。</string>
+    <string name="lab_err_signer">下載嘅檔案唔係用 Lab 嘅金鑰簽署，所以冇安裝。</string>
+    <string name="lab_err_unreadable">下載嘅檔案讀唔到做 TwinnDroid Lab。</string>
+    <string name="lab_play_protect">Play Protect 好可能會話 Lab 係唔安全嘅 App，因為佢係為舊版 Android 而整嘅。Lab 要咁樣先可以喺入面行其他 App。要安裝嘅話，撳「更多詳情」，再撳「仍要安裝」。</string>
+    <string name="hints_got_it">知道</string>
+    <string name="hints_skip">略過提示</string>
+    <string name="hints_more_title">了解更多</string>
+    <string name="hints_skipped">提示已關閉。可以喺 設定 → 說明及意見 再開返。</string>
+    <string name="hints_show_again">再次顯示提示</string>
+    <string name="hints_back_on">提示已重新開啟。開每個畫面嗰陣就會顯示。</string>
+    <string name="hint_home_list_title">你嘅分身</string>
+    <string name="hint_home_list_body">你建立嘅每個分身都會喺呢度顯示。</string>
+    <string name="hint_home_list_more">分身係一個有獨立套件名稱嘅應用程式副本，所以會同原版並排安裝。你想要幾多個都得，每個都有自己嘅名稱同圖示。</string>
+    <string name="hint_home_menu_title">分身選單</string>
+    <string name="hint_home_menu_body">喺呢個選單編輯、重新建置或者移除分身。</string>
+    <string name="hint_home_menu_more">重新建置會整一個全新嘅副本，原版應用程式更新之後就需要咁做。喺清單移除只係喺度忘記呢個分身，解除安裝係另一個獨立選項。</string>
+    <string name="hint_new_pick_title">揀應用程式</string>
+    <string name="hint_new_pick_body">撳一個應用程式就可以為佢建立分身。</string>
+    <string name="hint_new_pick_more">你可以為呢部手機已安裝嘅應用程式建立分身，亦可以用上面嘅按鈕由 APK 檔案開始。建置之前仲可以改名稱同圖示。</string>
+    <string name="hint_editor_tamper_title">分身偵測</string>
+    <string name="hint_editor_tamper_body">呢個應用程式可能會發現自己係分身，然後唔肯執行。</string>
+    <string name="hint_editor_tamper_more">銀行類應用程式同部分遊戲會檢查自己有冇被改動。如果佢作為分身行唔到，可以改為將原版加入沙盒或者某個空間，或者喺 TwinnDroid Lab 試吓。</string>
+    <string name="hint_editor_build_title">建置分身</string>
+    <string name="hint_editor_build_body">呢個會建置你嘅分身並安裝。</string>
+    <string name="hint_editor_build_more">應用程式會得到新嘅套件名稱同簽署，所以唔會掂到原版。你隨時可以返嚟改嘢，然後再建置。</string>
+    <string name="hint_sandbox_add_title">新增應用程式</string>
+    <string name="hint_sandbox_add_body">將應用程式、APK 或者檔案放入沙盒。</string>
+    <string name="hint_sandbox_add_more">沙盒喺 Android 嘅工作設定檔入面原樣執行應用程式，同手機其餘部分分開。因為冇改動任何嘢，唔肯俾人複製嘅應用程式喺呢度通常行到。</string>
+    <string name="hint_sandbox_rules_title">沙盒規則</string>
+    <string name="hint_sandbox_rules_body">揀沙盒俾應用程式做啲乜。</string>
+    <string name="hint_sandbox_rules_more">規則決定沙盒同手機其餘部分之間可以通過啲乜。加入你重視嘅應用程式之前，睇吓先。</string>
+    <string name="hint_sandbox_spaces_title">空間</string>
+    <string name="hint_sandbox_spaces_body">空間可以執行更多份原版應用程式。</string>
+    <string name="hint_sandbox_spaces_more">每個空間都係 Android 自己嘅分身設定檔之一，有自己嘅應用程式同資料。應用程式原樣放入，所以你可以用唔同帳戶執行同一個應用程式多次。建立空間需要 Shizuku。</string>
+    <string name="hint_extract_main_title">提取 APK</string>
+    <string name="hint_extract_main_body">撳一個應用程式就可以儲存佢嘅 APK 檔案。</string>
+    <string name="hint_extract_main_more">提取會將已安裝嘅應用程式複製成檔案，你可以保存、分享，或者之後再建立分身。</string>
+    <string name="hint_settings_appearance_title">外觀</string>
+    <string name="hint_settings_appearance_body">喺呢度改主題同背景。</string>
+    <string name="hint_settings_appearance_more">可以揀顏色、背景、頂部、玻璃卡片等等。你亦可以儲存自己嘅主題。</string>
+    <string name="hint_settings_help_title">說明及意見</string>
+    <string name="hint_settings_help_body">發現錯誤？可以喺呢度回報。</string>
+    <string name="hint_settings_help_more">回報問題會開一個送去 GitHub 嘅簡短表格。如果你略過咗提示又想攞返，再次顯示提示亦都喺呢度。</string>
+    <string name="hint_settings_whats_new_title">新變化</string>
+    <string name="hint_settings_whats_new_body">睇吓呢個版本改咗啲乜。</string>
+    <string name="hint_settings_whats_new_more">列出你而家版本入面嘅新增、更改、修正或者移除內容。更新之後都會留喺呢度。</string>
+    <string name="hint_appearance_intro_title">開場動畫</string>
+    <string name="hint_appearance_intro_body">揀應用程式點樣開啟。</string>
+    <string name="hint_appearance_intro_more">應用程式啟動嗰陣會用你主題嘅顏色播放一段簡短開場。可以揀關閉、快速或者預設。</string>
+    <string name="opening_animation">開場動畫</string>
+    <string name="opening_animation_desc">開啟應用程式嗰陣用你主題嘅顏色播放一段簡短開場。撳一下就可以略過。</string>
+    <string name="opening_off">關閉</string>
+    <string name="opening_fast">快速</string>
+    <string name="opening_default">預設</string>
+    <string name="whats_new_see">睇新變化</string>
+    <string name="whats_new_hide">隱藏新變化</string>
+    <string name="whats_new_title">%1$s 嘅新變化</string>
+    <string name="whats_new_new">新增</string>
+    <string name="whats_new_changed_h">更改</string>
+    <string name="whats_new_fixed_h">修正</string>
+    <string name="whats_new_removed_h">移除</string>
+    <string name="whats_new_full">完整更新日誌</string>
+    <string-array name="whats_new_added">
+        <item>空間：喺容許嘅手機上，沙盒分頁可以建立額外嘅空間。應用程式原樣放入，並帶住自己嘅資料，所以唔肯俾人複製嘅應用程式都可以執行多次。</item>
+        <item>空間應用程式嘅捷徑：可以喺應用程式選單加入，或者喺啟動器嘅沙盒應用程式下面搵到。</item>
+        <item>空間嘅更多功能：可以喺編輯器將原版應用程式安裝到某個空間，亦可以將空間暫停到重新啟動。</item>
+        <item>回報問題：設定 → 說明及意見會開一個已經填好你嘅應用程式、版本同手機資料嘅 GitHub 表格。喺 GitHub 提交之前，唔會送出任何嘢。</item>
+        <item>應用程式內更新：預設關閉。喺 設定 → 更新 開咗之後，TwinnDroid 會下載官方更新，檢查係咪用我嘅金鑰簽署，然後 Android 先會問你。</item>
+        <item>喺應用程式內取得 Lab：同應用程式內更新用同一個開關，喺 Android 嘅安裝程式開啟之前，會檢查 Lab 自己嘅金鑰。</item>
+        <item>點解開唔到？佢喺分身嘅選單入面，亦都喺建置之後嘅測試啟動度。佢會執行分身幾秒，然後用淺白嘅說話話你知佢點解關閉咗。</item>
+        <item>TwinnDroid Lab：一個實驗性嘅配套應用程式，要另外下載，有個喺 Lab 開啟嘅連結。</item>
+        <item>首次提示：全新安裝嗰陣，每個畫面只會顯示一次。隨時可以略過，之後可以喺 設定 → 說明及意見 → 再次顯示提示 攞返。</item>
+        <item>開場動畫：用你主題顏色播放嘅一段簡短開場。喺外觀或者設定主畫面揀關閉、快速或者預設。</item>
+        <item>新變化：呢份清單，就喺設定入面。</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>備份：空間而家包括喺備份入面，還原嗰陣會問你要唔要重新建立。佢哋嘅資料同登入資料唔喺備份入面，所以係全新開始。</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Shizuku 安裝唔會再逾時。</item>
+        <item>特殊存取權而家喺 Android 8 同 9 顯示正確。</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

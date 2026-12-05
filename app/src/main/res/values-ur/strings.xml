@@ -411,4 +411,204 @@
     <string name="sandbox_add_apk_desc">‎.apk، ‎.apks، ‎.xapk یا ‎.apkm فائل</string>
     <string name="sandbox_send_files_desc">سینڈ باکس کے Download/TwinnDroid میں فائلیں کاپی کرتا ہے</string>
     <string name="sandbox_bring_files_desc">سینڈ باکس سے آپ کے Download/TwinnDroid میں فائلیں کاپی کرتا ہے</string>
+    <string name="spaces_new">نیا اسپیس</string>
+    <string name="spaces_default_name">اسپیس %1$d</string>
+    <string name="spaces_create">بنائیں</string>
+    <string name="spaces_about">ایک الگ جگہ جسے Android آپ کی دوسری ایپس سے الگ رکھتا ہے۔ یہاں ایپس اپنا اصل نام رکھتی ہیں، اس لیے کلون ہونے سے انکار کرنے والی ایپس بھی یہاں چلتی ہیں۔ ہر اسپیس کا اپنا ایپ ڈیٹا ہوتا ہے، مگر تصاویر اور میڈیا آپ کی ذاتی طرف کے ساتھ شیئر ہوتے ہیں۔</string>
+    <string name="spaces_empty">اس اسپیس میں ابھی کچھ نہیں۔ شروع کرنے کے لیے کوئی ایپ شامل کریں۔</string>
+    <string name="spaces_rename">نام بدلیں</string>
+    <string name="spaces_delete">اسپیس حذف کریں</string>
+    <string name="spaces_delete_title">%1$s حذف کریں؟</string>
+    <string name="spaces_delete_desc">اس سے اسپیس اور اس میں موجود سب کچھ حذف ہو جائے گا، ہر ایپ کا ڈیٹا اور لاگ اِن بھی۔ اسے واپس نہیں لایا جا سکتا۔</string>
+    <string name="spaces_remove_app">اسپیس سے ہٹائیں</string>
+    <string name="spaces_need_shizuku">اسپیس بنانے اور ان میں ایپس شامل کرنے کے لیے Shizuku چاہیے۔ اسپیس میں پہلے سے موجود ایپس کھولنا اس کے بغیر بھی کام کرتا ہے۔</string>
+    <string name="spaces_unsupported">یہ فون اضافی اسپیس کی اجازت نہیں دیتا۔</string>
+    <string name="spaces_full">یہ فون مزید اسپیس کی اجازت نہیں دیتا۔</string>
+    <string name="spaces_failed">یہ کام نہیں ہوا: %1$s</string>
+    <string name="spaces_add_hint">ایپ کی بغیر تبدیلی والی کاپی اس اسپیس میں شامل کرتا ہے۔ یہ نئے ڈیٹا سے شروع ہوتی ہے۔</string>
+    <string name="lab_title">TwinnDroid Lab (تجرباتی)</string>
+    <string name="lab_desc">ایک الگ ایپ جو اپنے اندر ایپس چلاتی ہے، تعداد کی کوئی حد نہیں۔ مگر یہ انہیں الگ نہیں رکھتی: Lab کی ایپس ایک دوسرے کا ڈیٹا پڑھ سکتی ہیں، اس لیے اس میں کوئی حساس چیز نہ رکھیں۔ حقیقی علیحدگی کے لیے سینڈ باکس یا اسپیس استعمال کریں۔</string>
+    <string name="lab_open">Lab کھولیں</string>
+    <string name="lab_get">Lab حاصل کریں</string>
+    <string name="update_in_app">TwinnDroid ہی میں اپ ڈیٹس ڈاؤن لوڈ اور انسٹال کریں</string>
+    <string name="update_in_app_desc">براؤزر کی ضرورت نہیں پڑتی۔ ڈاؤن لوڈ کو پہلے سرکاری سائننگ چابی سے جانچا جاتا ہے۔</string>
+    <string name="update_downloading">اپ ڈیٹ ڈاؤن لوڈ ہو رہی ہے…</string>
+    <string name="update_checking">ڈاؤن لوڈ جانچا جا رہا ہے…</string>
+    <string name="update_installing">Android کے حوالے کیا جا رہا ہے…</string>
+    <string name="update_open_page">ریلیز پیج کھولیں</string>
+    <string name="update_err_download">ڈاؤن لوڈ مکمل نہیں ہوا۔</string>
+    <string name="update_err_signer">ڈاؤن لوڈ TwinnDroid کی سرکاری چابی سے سائن نہیں ہے، اس لیے انسٹال نہیں کیا گیا۔</string>
+    <string name="update_err_older">ڈاؤن لوڈ آپ کے موجودہ ورژن سے نیا نہیں ہے۔</string>
+    <string name="update_err_unreadable">ڈاؤن لوڈ کو TwinnDroid اپ ڈیٹ کے طور پر پڑھا نہیں جا سکا۔</string>
+    <string name="update_err_install">Android اپ ڈیٹ انسٹال نہیں کر سکا۔</string>
+    <string name="spaces_pause">ری اسٹارٹ تک روکیں</string>
+    <string name="spaces_resume">اسپیس دوبارہ شروع کریں</string>
+    <string name="spaces_paused">رکی ہوئی</string>
+    <string name="spaces_install_original">اصل ایپ کو اسپیس میں انسٹال کریں</string>
+    <string name="spaces_install_original_hint">اس ایپ کی بغیر تبدیلی والی کاپی نئے ڈیٹا کے ساتھ ایک اسپیس میں رکھتا ہے۔</string>
+    <string name="spaces_pick">ایک اسپیس چنیں</string>
+    <string name="spaces_installed">%1$s میں شامل کر دیا گیا۔</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="one">%1$d اسپیس دوبارہ بنائیں؟</item>
+        <item quantity="other">%1$d اسپیسز دوبارہ بنائیں؟</item>
+    </plurals>
+    <string name="spaces_restore_desc">اس بیک اپ میں اسپیسز تھیں۔ TwinnDroid انہیں دوبارہ بنا سکتا ہے اور اس فون پر انسٹال ایپس ان میں شامل کر سکتا ہے۔ ان کا ڈیٹا اور لاگ اِن بیک اپ میں نہیں ہیں، اس لیے وہ نئے سرے سے شروع ہوں گی۔ Shizuku چاہیے۔</string>
+    <string name="spaces_restore_skipped">چھوڑ دی گئیں کیونکہ یہاں انسٹال نہیں ہیں: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="one">%1$d اسپیس دوبارہ بنائی گئی۔</item>
+        <item quantity="other">%1$d اسپیسز دوبارہ بنائی گئیں۔</item>
+    </plurals>
+    <string name="spaces_recreate">دوبارہ بنائیں</string>
+    <string name="lab_open_app">Lab میں کھولیں</string>
+    <string name="help_feedback">مدد اور رائے</string>
+    <string name="help_feedback_desc">کوئی بگ ملا، کوئی خیال ہے، یا کوئی ایپ نہیں چل رہی؟ GitHub پر مجھے بتائیں۔</string>
+    <string name="report_title">مسئلے کی رپورٹ کریں</string>
+    <string name="report_bug">بگ رپورٹ</string>
+    <string name="report_bug_desc">TwinnDroid میں کچھ ٹھیک سے کام نہیں کر رہا۔</string>
+    <string name="report_suggestion">تجویز</string>
+    <string name="report_suggestion_desc">TwinnDroid کو بہتر بنانے کا ایک خیال۔</string>
+    <string name="report_app">ایپ کلون نہیں ہو رہی یا چل نہیں رہی</string>
+    <string name="report_app_desc">کوئی خاص ایپ کلون کے طور پر، سینڈ باکس میں یا اسپیس میں ناکام ہو جاتی ہے۔</string>
+    <string name="report_send">بھیجیں</string>
+    <string name="report_continue">پھر بھی GitHub کھولیں</string>
+    <string name="report_footer">یہ آپ کے براؤزر میں GitHub کھولتا ہے۔ جب تک آپ وہاں جمع نہیں کراتے، کچھ نہیں بھیجا جاتا۔</string>
+    <string name="report_trimmed">جگہ میں سمانے کے لیے کچھ متن مختصر کیا گیا۔ باقی آپ GitHub پر شامل کر سکتے ہیں۔</string>
+    <string name="report_no_browser">براؤزر نہیں کھل سکا۔ لنک کاپی کر کے خود کھولیں۔</string>
+    <string name="report_copy_link">لنک کاپی کریں</string>
+    <string name="report_link_copied">لنک کاپی ہو گیا</string>
+    <string name="report_device">فون کی تفصیلات</string>
+    <string name="report_this_app">اس ایپ کی رپورٹ کریں</string>
+    <string name="report_field_title">عنوان</string>
+    <string name="report_field_what">کیا ہوا؟</string>
+    <string name="report_field_expected">آپ کو کیا ہونے کی امید تھی؟</string>
+    <string name="report_field_steps">دوبارہ کرنے کے مراحل</string>
+    <string name="report_field_idea">آپ کا خیال</string>
+    <string name="report_field_app_name">ایپ کا نام</string>
+    <string name="report_field_package">پیکیج کا نام</string>
+    <string name="report_field_app_version">ایپ کا ورژن</string>
+    <string name="report_field_tamper">ٹیمپر اسکین کا نتیجہ</string>
+    <string name="report_field_problem">کیا گڑبڑ ہو رہی ہے؟</string>
+    <string name="report_field_tried">آپ نے اسے کہاں آزمایا؟</string>
+    <string name="report_field_version">TwinnDroid ورژن</string>
+    <string name="report_field_official">کیا یہ سرکاری بلڈ ہے؟</string>
+    <string name="report_field_android">Android ورژن</string>
+    <string name="report_field_phone">فون کا ماڈل</string>
+    <string name="report_official_yes">ہاں</string>
+    <string name="report_official_no">نہیں</string>
+    <string name="report_official_unsure">یقین نہیں</string>
+    <string name="report_problem_install">انسٹال نہیں ہوتی</string>
+    <string name="report_problem_closes">فوراً بند ہو جاتی ہے</string>
+    <string name="report_problem_crashes">بعد میں کریش ہوتی ہے</string>
+    <string name="report_problem_signin">سائن اِن ناکام ہوتا ہے</string>
+    <string name="report_problem_other">دیگر</string>
+    <string name="report_tried_clone">کلون کے طور پر</string>
+    <string name="report_tried_sandbox">سینڈ باکس میں</string>
+    <string name="report_tried_space">اسپیس میں</string>
+    <string name="report_tried_lab">Lab میں</string>
+    <string name="start_check">یہ شروع کیوں نہیں ہو رہی؟</string>
+    <string name="start_check_running">%1$s کو شروع کر کے چند سیکنڈ دیکھا جا رہا ہے…</string>
+    <string name="start_cause_signature">ایپ اپنا دستخط خود جانچتی ہے۔ کلون کسی دوسری چابی سے سائن ہوتا ہے، اس لیے وہ چلنے سے انکار کر دیتی ہے۔</string>
+    <string name="start_cause_tamper">اینٹی ٹیمپر تحفظ نے اسے روک دیا۔ ایپ دوبارہ سائن کی گئی کاپیوں کو مسترد کرنے کے لیے بنی ہے، اور کوئی بھی نو-روٹ کلونر اسے پار نہیں کر سکتا۔</string>
+    <string name="start_cause_missing">ایپ کو جو چیز چاہیے وہ موجود نہیں، جیسے Google Play services یا کوئی لائبریری جس کی اسے توقع تھی۔</string>
+    <string name="start_cause_permission">شروع ہونے کے لیے ایپ کو جو اجازت چاہیے تھی وہ نہیں ملی۔</string>
+    <string name="start_cause_fine">یہ شروع ہوئی اور چلتی رہی۔</string>
+    <string name="start_cause_unknown">یہ بند ہو گئی، لیکن لاگ صاف نہیں بتاتا کہ کیوں۔</string>
+    <string name="start_no_launcher">اس کلون میں کھولنے کے لیے کوئی اسکرین نہیں، اس لیے اسے ٹیسٹ اسٹارٹ نہیں کیا جا سکتا۔</string>
+    <string name="start_check_failed">جانچ چل نہیں سکی: %1$s</string>
+    <string name="start_evidence">لاگ کی لائن: %1$s</string>
+    <string name="start_show_log">لاگ دکھائیں</string>
+    <string name="start_hide_log">لاگ چھپائیں</string>
+    <string name="start_copy_log">لاگ کاپی کریں</string>
+    <string name="start_needs_shizuku">یہ جانچ ایپ کو شروع کر کے اس کا لاگ پڑھتی ہے، جس کے لیے Shizuku چاہیے۔ اس کی جگہ ایپ کے اسکین کا نتیجہ یہ ہے۔</string>
+    <string name="start_no_scan_result">اسکین کو اس ایپ میں کوئی معلوم تحفظ نہیں ملا۔</string>
+    <string name="start_try_space">اسپیس میں آزمائیں</string>
+    <string name="start_try_sandbox">سینڈ باکس استعمال کریں</string>
+    <string name="test_launch">ٹیسٹ لانچ</string>
+    <string name="lab_getting">TwinnDroid Lab حاصل کیا جا رہا ہے</string>
+    <string name="lab_downloading">TwinnDroid Lab ڈاؤن لوڈ ہو رہا ہے…</string>
+    <string name="lab_err_install">Android، Lab کو انسٹال نہیں کر سکا۔</string>
+    <string name="lab_looking">تازہ ترین Lab تلاش کیا جا رہا ہے…</string>
+    <string name="lab_not_attached">Lab ابھی تازہ ترین ریلیز کے ساتھ منسلک نہیں ہے۔</string>
+    <string name="lab_err_signer">ڈاؤن لوڈ Lab کی کلید سے سائن شدہ نہیں ہے، اس لیے انسٹال نہیں کیا گیا۔</string>
+    <string name="lab_err_unreadable">ڈاؤن لوڈ کو TwinnDroid Lab کے طور پر پڑھا نہیں جا سکا۔</string>
+    <string name="lab_play_protect">Play Protect شاید Lab کو غیر محفوظ ایپ کہے گا، کیونکہ یہ Android کے پرانے ورژن کے لیے بنی ہے۔ دوسری ایپس کو اپنے اندر چلانے کے لیے Lab کا ایسا ہونا ضروری ہے۔ انسٹال کرنے کے لیے پہلے مزید تفصیلات اور پھر بہرحال انسٹال کریں پر ٹیپ کریں۔</string>
+    <string name="hints_got_it">سمجھ گیا</string>
+    <string name="hints_skip">تجاویز چھوڑیں</string>
+    <string name="hints_more_title">اس بارے میں مزید</string>
+    <string name="hints_skipped">تجاویز بند ہیں۔ انہیں دوبارہ ترتیبات → مدد اور رائے میں آن کریں۔</string>
+    <string name="hints_show_again">تجاویز دوبارہ دکھائیں</string>
+    <string name="hints_back_on">تجاویز دوبارہ آن ہو گئی ہیں۔ ہر اسکرین کھولنے پر وہ دکھائی دیں گی۔</string>
+    <string name="hint_home_list_title">آپ کے کلون</string>
+    <string name="hint_home_list_body">آپ کا بنایا ہر کلون یہاں نظر آتا ہے۔</string>
+    <string name="hint_home_list_more">کلون کسی ایپ کی ایسی کاپی ہے جس کا اپنا پیکج نام ہوتا ہے، اس لیے وہ اصل کے ساتھ انسٹال ہوتا ہے۔ آپ جتنے چاہیں بنا سکتے ہیں، ہر ایک کا اپنا نام اور آئیکن ہوتا ہے۔</string>
+    <string name="hint_home_menu_title">کلون مینو</string>
+    <string name="hint_home_menu_body">اس مینو سے کلون میں ترمیم کریں، اسے دوبارہ بنائیں یا ہٹائیں۔</string>
+    <string name="hint_home_menu_more">دوبارہ بنائیں نئی کاپی بناتا ہے، جو اصل ایپ اپ ڈیٹ ہونے کے بعد آپ کو چاہیے ہوتی ہے۔ فہرست سے ہٹائیں صرف یہاں کلون کو بھلاتا ہے؛ اسے انسٹال سے ہٹانا الگ آئٹم ہے۔</string>
+    <string name="hint_new_pick_title">ایک ایپ چنیں</string>
+    <string name="hint_new_pick_body">کسی ایپ کا کلون بنانے کے لیے اس پر ٹیپ کریں۔</string>
+    <string name="hint_new_pick_more">آپ اس فون پر انسٹال شدہ ایپ کا کلون بنا سکتے ہیں، یا اوپر والے بٹن سے APK فائل سے شروع کر سکتے ہیں۔ بننے سے پہلے آپ نام اور آئیکن بدل سکتے ہیں۔</string>
+    <string name="hint_editor_tamper_title">کلون کی شناخت</string>
+    <string name="hint_editor_tamper_body">یہ ایپ پہچان سکتی ہے کہ وہ کلون ہے اور چلنے سے انکار کر سکتی ہے۔</string>
+    <string name="hint_editor_tamper_more">بینکنگ ایپس اور کچھ گیمز جانچتے ہیں کہ ان میں تبدیلی تو نہیں ہوئی۔ اگر وہ کلون کے طور پر نہ چلے تو اس کی جگہ اصل کو سینڈ باکس یا کسی اسپیس میں شامل کریں، یا اسے TwinnDroid Lab میں آزمائیں۔</string>
+    <string name="hint_editor_build_title">کلون بنائیں</string>
+    <string name="hint_editor_build_body">یہ آپ کا کلون بناتا ہے اور انسٹال کرتا ہے۔</string>
+    <string name="hint_editor_build_more">ایپ کو نیا پیکج نام اور دستخط ملتا ہے، اس لیے وہ اصل کو نہیں چھوتی۔ آپ کسی بھی وقت واپس آ کر چیزیں بدل سکتے ہیں، پھر دوبارہ بنا سکتے ہیں۔</string>
+    <string name="hint_sandbox_add_title">ایپ شامل کریں</string>
+    <string name="hint_sandbox_add_body">سینڈ باکس میں کوئی ایپ، APK یا کچھ فائلیں ڈالیں۔</string>
+    <string name="hint_sandbox_add_more">سینڈ باکس ایپس کو بغیر بدلے Android کے ورک پروفائل میں چلاتا ہے، فون کے باقی حصے سے الگ رکھ کر۔ کچھ بھی بدلا نہیں جاتا، اس لیے کلون سے انکار کرنے والی ایپس یہاں عموماً چل جاتی ہیں۔</string>
+    <string name="hint_sandbox_rules_title">سینڈ باکس کے اصول</string>
+    <string name="hint_sandbox_rules_body">چنیں کہ سینڈ باکس ایپس کو کیا کرنے دے۔</string>
+    <string name="hint_sandbox_rules_more">اصول طے کرتے ہیں کہ سینڈ باکس اور فون کے باقی حصے کے درمیان کیا آ جا سکتا ہے۔ جن ایپس کی آپ کو فکر ہے انہیں شامل کرنے سے پہلے انہیں دیکھ لیں۔</string>
+    <string name="hint_sandbox_spaces_title">اسپیسز</string>
+    <string name="hint_sandbox_spaces_body">اسپیسز اصل ایپ کی مزید کاپیاں چلاتے ہیں۔</string>
+    <string name="hint_sandbox_spaces_more">ہر اسپیس Android کے اپنے کلون پروفائلز میں سے ایک ہے، جس کی اپنی ایپس اور ڈیٹا ہوتا ہے۔ ایپس بغیر بدلے اندر جاتی ہیں، اس لیے آپ ایک ہی ایپ کو مختلف اکاؤنٹس کے ساتھ کئی بار چلا سکتے ہیں۔ اسپیس بنانے کے لیے Shizuku درکار ہے۔</string>
+    <string name="hint_extract_main_title">APK نکالیں</string>
+    <string name="hint_extract_main_body">کسی ایپ کی APK فائل محفوظ کرنے کے لیے اس پر ٹیپ کریں۔</string>
+    <string name="hint_extract_main_more">نکالیں انسٹال شدہ ایپ کو فائل کے طور پر کاپی کرتا ہے، جسے آپ رکھ سکتے ہیں، شیئر کر سکتے ہیں یا بعد میں کلون کر سکتے ہیں۔</string>
+    <string name="hint_settings_appearance_title">ظاہری انداز</string>
+    <string name="hint_settings_appearance_body">تھیم اور بیک ڈراپ یہاں بدلیں۔</string>
+    <string name="hint_settings_appearance_more">رنگ، بیک گراؤنڈ، ہیڈر، گلاس کارڈز اور بہت کچھ چنیں۔ آپ اپنی تھیمز بھی محفوظ کر سکتے ہیں۔</string>
+    <string name="hint_settings_help_title">مدد اور رائے</string>
+    <string name="hint_settings_help_body">کوئی بگ ملا؟ آپ یہیں سے اس کی اطلاع دے سکتے ہیں۔</string>
+    <string name="hint_settings_help_more">مسئلے کی رپورٹ کریں ایک مختصر فارم کھولتا ہے جو GitHub پر جاتا ہے۔ اگر آپ تجاویز چھوڑ دیں اور انہیں واپس چاہیں تو تجاویز دوبارہ دکھائیں بھی یہیں ہے۔</string>
+    <string name="hint_settings_whats_new_title">نیا کیا ہے</string>
+    <string name="hint_settings_whats_new_body">دیکھیں کہ اس ورژن میں کیا بدلا۔</string>
+    <string name="hint_settings_whats_new_more">یہ آپ کے ورژن میں نیا، بدلا ہوا، درست کیا گیا یا ہٹایا گیا سب کچھ بتاتا ہے۔ اپ ڈیٹس کے بعد بھی یہ یہیں رہتا ہے۔</string>
+    <string name="hint_appearance_intro_title">اوپننگ اینیمیشن</string>
+    <string name="hint_appearance_intro_body">چنیں کہ ایپ کیسے کھلے۔</string>
+    <string name="hint_appearance_intro_more">ایپ شروع ہونے پر آپ کی تھیم کے رنگوں میں ایک مختصر انٹرو چلتا ہے۔ بند، تیز یا ڈیفالٹ چنیں۔</string>
+    <string name="opening_animation">اوپننگ اینیمیشن</string>
+    <string name="opening_animation_desc">ایپ کھولنے پر آپ کی تھیم کے رنگوں میں ایک مختصر انٹرو۔ چھوڑنے کے لیے اس پر ٹیپ کریں۔</string>
+    <string name="opening_off">بند</string>
+    <string name="opening_fast">تیز</string>
+    <string name="opening_default">ڈیفالٹ</string>
+    <string name="whats_new_see">نیا کیا ہے دیکھیں</string>
+    <string name="whats_new_hide">نیا کیا ہے چھپائیں</string>
+    <string name="whats_new_title">%1$s میں نیا کیا ہے</string>
+    <string name="whats_new_new">نیا</string>
+    <string name="whats_new_changed_h">تبدیل شدہ</string>
+    <string name="whats_new_fixed_h">درست کیا گیا</string>
+    <string name="whats_new_removed_h">ہٹایا گیا</string>
+    <string name="whats_new_full">مکمل چینج لاگ</string>
+    <string-array name="whats_new_added">
+        <item>اسپیسز: جن فونز میں اجازت ہو وہاں سینڈ باکس ٹیب اضافی اسپیسز بنا سکتا ہے۔ ایپس بغیر بدلے اپنے ڈیٹا کے ساتھ اندر جاتی ہیں، اس لیے کلون سے انکار کرنے والی ایپس بھی ایک سے زیادہ بار چل سکتی ہیں۔</item>
+        <item>اسپیس کی ایپس کے شارٹ کٹ: ایپ کے مینو سے شامل کریں، یا اپنے لانچر میں سینڈ باکس ایپ کے نیچے سے۔</item>
+        <item>اسپیسز کے لیے مزید: ایڈیٹر سے اصل ایپ کو کسی اسپیس میں انسٹال کریں، اور کسی اسپیس کو ری اسٹارٹ تک روکیں۔</item>
+        <item>مسئلے کی رپورٹ کریں: ترتیبات → مدد اور رائے آپ کی ایپ، ورژن اور فون کی معلومات سے پہلے سے بھرا ہوا GitHub فارم کھولتا ہے۔ جب تک آپ GitHub پر جمع نہ کرائیں، کچھ نہیں بھیجا جاتا۔</item>
+        <item>ایپ کے اندر اپ ڈیٹس: بطورِ ڈیفالٹ بند۔ اسے ترتیبات → اپ ڈیٹس میں آن کریں تو TwinnDroid سرکاری اپ ڈیٹ ڈاؤن لوڈ کرتا ہے، جانچتا ہے کہ وہ میری کلید سے سائن شدہ ہے، پھر Android آپ سے پوچھتا ہے۔</item>
+        <item>ایپ میں Lab حاصل کریں: ایپ کے اندر اپ ڈیٹس والا ہی سوئچ استعمال کرتا ہے، اور Android کا انسٹالر کھلنے سے پہلے Lab کی اپنی کلید جانچتا ہے۔</item>
+        <item>یہ شروع کیوں نہیں ہو رہی؟ یہ کلون کے مینو میں ہے، اور بلڈ کے بعد ٹیسٹ لانچ پر۔ یہ کلون کو چند سیکنڈ چلاتا ہے اور آسان الفاظ میں بتاتا ہے کہ وہ کیوں بند ہوا۔</item>
+        <item>TwinnDroid Lab: ایک تجرباتی ساتھی ایپ اور الگ ڈاؤن لوڈ، جس میں Lab میں کھولیں کا لنک ہے۔</item>
+        <item>پہلی بار کی تجاویز: نئی انسٹالیشن پر ہر اسکرین پر ایک بار دکھائی دیتی ہیں۔ کسی بھی وقت چھوڑ دیں، اور ترتیبات → مدد اور رائے → تجاویز دوبارہ دکھائیں سے واپس لائیں۔</item>
+        <item>اوپننگ اینیمیشن: آپ کی تھیم کے رنگوں میں ایک مختصر انٹرو۔ ظاہری شکل میں یا مرکزی ترتیبات اسکرین پر بند، تیز یا ڈیفالٹ چنیں۔</item>
+        <item>نیا کیا ہے: یہ فہرست، یہیں ترتیبات میں۔</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>بیک اپس: اسپیسز اب آپ کے بیک اپس میں ہیں، اور بحال کرتے وقت انہیں دوبارہ بنانے کی پیشکش ہوتی ہے۔ ان کا ڈیٹا اور لاگ ان بیک اپ میں نہیں ہیں، اس لیے وہ نئے سرے سے شروع ہوتے ہیں۔</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Shizuku انسٹالیشنز اب ٹائم آؤٹ نہیں ہوتیں۔</item>
+        <item>خصوصی رسائی اب Android 8 اور 9 پر درست دکھائی دیتی ہے۔</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

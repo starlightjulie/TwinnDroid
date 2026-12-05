@@ -409,4 +409,202 @@
     <string name="sandbox_add_apk_desc">.apk、.apks、.xapk 或 .apkm 文件</string>
     <string name="sandbox_send_files_desc">把文件复制到沙盒中的 Download/TwinnDroid</string>
     <string name="sandbox_bring_files_desc">把文件从沙盒复制到你的 Download/TwinnDroid</string>
+    <string name="spaces_new">新空间</string>
+    <string name="spaces_default_name">空间 %1$d</string>
+    <string name="spaces_create">创建</string>
+    <string name="spaces_about">Android 与你其他应用隔开的独立空间。应用在这里保留真实名称，所以拒绝克隆的应用也能运行。每个空间都有自己的应用数据，但照片和媒体与个人空间共享。</string>
+    <string name="spaces_empty">这个空间还没有内容。添加一个应用开始吧。</string>
+    <string name="spaces_rename">重命名</string>
+    <string name="spaces_delete">删除空间</string>
+    <string name="spaces_delete_title">删除 %1$s？</string>
+    <string name="spaces_delete_desc">这会删除该空间及其中的一切，包括每个应用的数据和登录信息。无法撤销。</string>
+    <string name="spaces_remove_app">从空间中移除</string>
+    <string name="spaces_need_shizuku">创建空间和向空间添加应用需要 Shizuku。打开空间里已有的应用则不需要。</string>
+    <string name="spaces_unsupported">这部手机不支持额外的空间。</string>
+    <string name="spaces_full">这部手机无法再创建更多空间。</string>
+    <string name="spaces_failed">没有成功：%1$s</string>
+    <string name="spaces_add_hint">把应用未经修改的副本添加到这个空间。它会以全新的数据启动。</string>
+    <string name="lab_title">TwinnDroid Lab（实验性）</string>
+    <string name="lab_desc">一个单独的应用，在自身内部运行其他应用，数量不限。但它不会把应用隔开：Lab 里的应用能读取彼此的数据，所以别放任何敏感内容。需要真正隔离时，请用沙盒或空间。</string>
+    <string name="lab_open">打开 Lab</string>
+    <string name="lab_get">获取 Lab</string>
+    <string name="update_in_app">在 TwinnDroid 内下载并安装更新</string>
+    <string name="update_in_app_desc">不用经过浏览器。下载的文件会先用官方签名密钥校验。</string>
+    <string name="update_downloading">正在下载更新…</string>
+    <string name="update_checking">正在检查下载的文件…</string>
+    <string name="update_installing">正在交给 Android…</string>
+    <string name="update_open_page">打开发布页面</string>
+    <string name="update_err_download">下载没有完成。</string>
+    <string name="update_err_signer">下载的文件不是用 TwinnDroid 官方密钥签名的，所以没有安装。</string>
+    <string name="update_err_older">下载的版本不比你现有的版本新。</string>
+    <string name="update_err_unreadable">无法把下载的文件当作 TwinnDroid 更新来读取。</string>
+    <string name="update_err_install">Android 无法安装这次更新。</string>
+    <string name="spaces_pause">暂停到重启</string>
+    <string name="spaces_resume">恢复空间</string>
+    <string name="spaces_paused">已暂停</string>
+    <string name="spaces_install_original">把原应用安装到空间</string>
+    <string name="spaces_install_original_hint">把这个应用未经修改的副本放进一个空间，数据是全新的。</string>
+    <string name="spaces_pick">选择一个空间</string>
+    <string name="spaces_installed">已添加到 %1$s。</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="other">要重新创建 %1$d 个空间吗？</item>
+    </plurals>
+    <string name="spaces_restore_desc">这份备份里记录了空间。TwinnDroid 可以重新创建它们，并添加这台手机上已安装的应用。空间里的数据和登录信息不在备份中，所以会从头开始。需要 Shizuku。</string>
+    <string name="spaces_restore_skipped">因为这里没有安装而被略过：%1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="other">已重新创建 %1$d 个空间。</item>
+    </plurals>
+    <string name="spaces_recreate">重新创建</string>
+    <string name="lab_open_app">在 Lab 中打开</string>
+    <string name="help_feedback">帮助与反馈</string>
+    <string name="help_feedback_desc">发现了 bug、有想法，或者有应用不能用？到 GitHub 告诉我。</string>
+    <string name="report_title">报告问题</string>
+    <string name="report_bug">Bug 报告</string>
+    <string name="report_bug_desc">TwinnDroid 里有些地方不正常。</string>
+    <string name="report_suggestion">建议</string>
+    <string name="report_suggestion_desc">让 TwinnDroid 更好的一个想法。</string>
+    <string name="report_app">应用无法分身或无法运行</string>
+    <string name="report_app_desc">某个应用作为分身、在沙盒或空间里失败。</string>
+    <string name="report_send">发送</string>
+    <string name="report_continue">仍然打开 GitHub</string>
+    <string name="report_footer">这会在浏览器中打开 GitHub。你在那里提交之前，不会发送任何内容。</string>
+    <string name="report_trimmed">部分文字被缩短以便放下。其余的可以到 GitHub 上补充。</string>
+    <string name="report_no_browser">无法打开浏览器。请复制链接，自己打开。</string>
+    <string name="report_copy_link">复制链接</string>
+    <string name="report_link_copied">链接已复制</string>
+    <string name="report_device">手机信息</string>
+    <string name="report_this_app">报告这个应用</string>
+    <string name="report_field_title">标题</string>
+    <string name="report_field_what">发生了什么？</string>
+    <string name="report_field_expected">你期望发生什么？</string>
+    <string name="report_field_steps">复现步骤</string>
+    <string name="report_field_idea">你的想法</string>
+    <string name="report_field_app_name">应用名称</string>
+    <string name="report_field_package">包名</string>
+    <string name="report_field_app_version">应用版本</string>
+    <string name="report_field_tamper">篡改扫描结果</string>
+    <string name="report_field_problem">哪里出了问题？</string>
+    <string name="report_field_tried">你在哪里试的？</string>
+    <string name="report_field_version">TwinnDroid 版本</string>
+    <string name="report_field_official">这是官方版本吗？</string>
+    <string name="report_field_android">Android 版本</string>
+    <string name="report_field_phone">手机型号</string>
+    <string name="report_official_yes">是</string>
+    <string name="report_official_no">否</string>
+    <string name="report_official_unsure">不确定</string>
+    <string name="report_problem_install">无法安装</string>
+    <string name="report_problem_closes">马上关闭</string>
+    <string name="report_problem_crashes">过一会儿崩溃</string>
+    <string name="report_problem_signin">登录失败</string>
+    <string name="report_problem_other">其他</string>
+    <string name="report_tried_clone">作为分身</string>
+    <string name="report_tried_sandbox">在沙盒中</string>
+    <string name="report_tried_space">在空间中</string>
+    <string name="report_tried_lab">在 Lab 中</string>
+    <string name="start_check">为什么启动不了？</string>
+    <string name="start_check_running">正在启动 %1$s，并观察几秒钟…</string>
+    <string name="start_cause_signature">应用会检查自己的签名。分身用的是另一把密钥签名，所以它拒绝运行。</string>
+    <string name="start_cause_tamper">防篡改保护把它拦住了。这个应用就是要拒绝重新签名的副本，没有 root 的分身工具都绕不过去。</string>
+    <string name="start_cause_missing">应用需要的东西不见了，比如 Google Play 服务，或它期望的某个库。</string>
+    <string name="start_cause_permission">应用启动所需的权限被拒绝了。</string>
+    <string name="start_cause_fine">它启动了，并一直在运行。</string>
+    <string name="start_cause_unknown">它关闭了，但日志里没有明确说明原因。</string>
+    <string name="start_no_launcher">这个分身没有可打开的界面，所以没法试启动。</string>
+    <string name="start_check_failed">检查没能运行：%1$s</string>
+    <string name="start_evidence">日志行：%1$s</string>
+    <string name="start_show_log">显示日志</string>
+    <string name="start_hide_log">隐藏日志</string>
+    <string name="start_copy_log">复制日志</string>
+    <string name="start_needs_shizuku">这项检查会启动应用并读取它的日志，需要 Shizuku。这里改为显示对应用的扫描结果。</string>
+    <string name="start_no_scan_result">扫描没有在这个应用里发现已知的保护。</string>
+    <string name="start_try_space">在空间里试试</string>
+    <string name="start_try_sandbox">使用沙盒</string>
+    <string name="test_launch">测试启动</string>
+    <string name="lab_getting">正在获取 TwinnDroid Lab</string>
+    <string name="lab_downloading">正在下载 TwinnDroid Lab…</string>
+    <string name="lab_err_install">Android 无法安装 Lab。</string>
+    <string name="lab_looking">正在查找最新的 Lab…</string>
+    <string name="lab_not_attached">最新版本里还没有附上 Lab。</string>
+    <string name="lab_err_signer">下载的文件不是用 Lab 的密钥签名的，所以没有安装。</string>
+    <string name="lab_err_unreadable">下载的文件无法作为 TwinnDroid Lab 读取。</string>
+    <string name="lab_play_protect">Play 保护机制可能会把 Lab 标为不安全的应用，因为它是为旧版 Android 打造的。Lab 必须这样才能在自身内部运行其他应用。要安装它，请点按“更多详情”，然后点按“仍然安装”。</string>
+    <string name="hints_got_it">知道了</string>
+    <string name="hints_skip">跳过提示</string>
+    <string name="hints_more_title">了解更多</string>
+    <string name="hints_skipped">提示已关闭。可在 设置 → 帮助与反馈 中重新打开。</string>
+    <string name="hints_show_again">再次显示提示</string>
+    <string name="hints_back_on">提示已重新开启。打开每个界面时会显示。</string>
+    <string name="hint_home_list_title">你的分身</string>
+    <string name="hint_home_list_body">你创建的每个分身都会显示在这里。</string>
+    <string name="hint_home_list_more">分身是带有独立包名的应用副本，所以会和原应用并排安装。你想要多少个都行，每个都有自己的名称和图标。</string>
+    <string name="hint_home_menu_title">分身菜单</string>
+    <string name="hint_home_menu_body">在这个菜单里编辑、重新构建或移除分身。</string>
+    <string name="hint_home_menu_more">重新构建会生成一个全新的副本，原应用更新后就需要这样做。从列表移除只是在这里忘掉这个分身，卸载是另一个单独的选项。</string>
+    <string name="hint_new_pick_title">选择应用</string>
+    <string name="hint_new_pick_body">点按一个应用来为它创建分身。</string>
+    <string name="hint_new_pick_more">你可以为这部手机上已安装的应用创建分身，也可以用顶部的按钮从 APK 文件开始。构建之前还能修改名称和图标。</string>
+    <string name="hint_editor_tamper_title">分身检测</string>
+    <string name="hint_editor_tamper_body">这个应用可能会发现自己是分身，并拒绝运行。</string>
+    <string name="hint_editor_tamper_more">银行类应用和一些游戏会检查自己有没有被改动。如果它作为分身无法运行，可以改把原应用加入沙盒或某个空间，或者在 TwinnDroid Lab 里试试。</string>
+    <string name="hint_editor_build_title">构建分身</string>
+    <string name="hint_editor_build_body">这会构建你的分身并安装。</string>
+    <string name="hint_editor_build_more">应用会得到新的包名和签名，所以不会碰到原应用。你随时可以回来修改，然后再次构建。</string>
+    <string name="hint_sandbox_add_title">添加应用</string>
+    <string name="hint_sandbox_add_body">把应用、APK 或文件放进沙盒。</string>
+    <string name="hint_sandbox_add_more">沙盒在 Android 的工作资料里原样运行应用，与手机其余部分隔开。因为没有任何改动，拒绝分身的应用通常在这里能用。</string>
+    <string name="hint_sandbox_rules_title">沙盒规则</string>
+    <string name="hint_sandbox_rules_body">选择沙盒允许应用做什么。</string>
+    <string name="hint_sandbox_rules_more">规则决定沙盒与手机其余部分之间能互通什么。添加你在意的应用之前，先看一看。</string>
+    <string name="hint_sandbox_spaces_title">空间</string>
+    <string name="hint_sandbox_spaces_body">空间可以运行更多份原应用。</string>
+    <string name="hint_sandbox_spaces_more">每个空间都是 Android 自带的分身资料之一，有自己的应用和数据。应用原样放入，所以你可以用不同账号多次运行同一个应用。创建空间需要 Shizuku。</string>
+    <string name="hint_extract_main_title">提取 APK</string>
+    <string name="hint_extract_main_body">点按一个应用来保存它的 APK 文件。</string>
+    <string name="hint_extract_main_more">提取会把已安装的应用复制成文件，你可以保存、分享，或之后再创建分身。</string>
+    <string name="hint_settings_appearance_title">外观</string>
+    <string name="hint_settings_appearance_body">在这里更改主题和背景。</string>
+    <string name="hint_settings_appearance_more">可以选颜色、背景、顶部、玻璃卡片等等。你也可以保存自己的主题。</string>
+    <string name="hint_settings_help_title">帮助与反馈</string>
+    <string name="hint_settings_help_body">发现了漏洞？可以从这里报告。</string>
+    <string name="hint_settings_help_more">报告问题会打开一个发往 GitHub 的简短表单。如果你跳过了提示又想找回来，再次显示提示也在这里。</string>
+    <string name="hint_settings_whats_new_title">新变化</string>
+    <string name="hint_settings_whats_new_body">看看这个版本改了什么。</string>
+    <string name="hint_settings_whats_new_more">列出你当前版本中的新增、更改、修复或移除内容。更新之后也会留在这里。</string>
+    <string name="hint_appearance_intro_title">开场动画</string>
+    <string name="hint_appearance_intro_body">选择应用怎么打开。</string>
+    <string name="hint_appearance_intro_more">应用启动时会用你的主题颜色播放一小段开场。可选关闭、快速或默认。</string>
+    <string name="opening_animation">开场动画</string>
+    <string name="opening_animation_desc">打开应用时用你的主题颜色播放一小段开场。点按即可跳过。</string>
+    <string name="opening_off">关闭</string>
+    <string name="opening_fast">快速</string>
+    <string name="opening_default">默认</string>
+    <string name="whats_new_see">查看新变化</string>
+    <string name="whats_new_hide">隐藏新变化</string>
+    <string name="whats_new_title">%1$s 的新变化</string>
+    <string name="whats_new_new">新增</string>
+    <string name="whats_new_changed_h">更改</string>
+    <string name="whats_new_fixed_h">修复</string>
+    <string name="whats_new_removed_h">移除</string>
+    <string name="whats_new_full">完整更新日志</string>
+    <string-array name="whats_new_added">
+        <item>空间：在允许的手机上，沙盒标签页可以创建额外的空间。应用原样放入并带有自己的数据，所以拒绝分身的应用也能多次运行。</item>
+        <item>空间应用的快捷方式：可以从应用菜单添加，也可以在启动器的沙盒应用下找到。</item>
+        <item>空间的更多功能：可以在编辑器里把原应用安装到某个空间，也可以把空间暂停到重启。</item>
+        <item>报告问题：设置 → 帮助与反馈会打开一个已经填好你的应用、版本和手机信息的 GitHub 表单。在 GitHub 上提交之前不会发送任何内容。</item>
+        <item>应用内更新：默认关闭。在 设置 → 更新 里打开后，TwinnDroid 会下载官方更新，检查它是不是用我的密钥签名的，然后 Android 再询问你。</item>
+        <item>在应用内获取 Lab：和应用内更新用同一个开关，并在 Android 的安装程序打开之前检查 Lab 自己的密钥。</item>
+        <item>为什么启动不了？它在分身的菜单里，也在构建后的测试启动上。它会运行分身几秒钟，并用大白话告诉你它为什么关闭了。</item>
+        <item>TwinnDroid Lab：一个实验性的配套应用，单独下载，带有在 Lab 中打开的链接。</item>
+        <item>首次提示：全新安装时每个界面只显示一次。随时可以跳过，之后可以从 设置 → 帮助与反馈 → 再次显示提示 找回。</item>
+        <item>开场动画：用你的主题颜色播放的一小段开场。在外观里或设置主界面选择关闭、快速或默认。</item>
+        <item>新变化：这份列表，就在设置里。</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>备份：空间现在包含在备份里，恢复时会提示重新创建。它们的数据和登录信息不在备份里，所以是全新的。</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Shizuku 安装不再超时。</item>
+        <item>特殊访问权限现在在 Android 8 和 9 上能正确显示。</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

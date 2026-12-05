@@ -409,4 +409,202 @@
     <string name="sandbox_add_apk_desc">.apk、.apks、.xapk、.apkm ファイル</string>
     <string name="sandbox_send_files_desc">サンドボックス内の Download/TwinnDroid にファイルをコピーします</string>
     <string name="sandbox_bring_files_desc">サンドボックスからあなたの Download/TwinnDroid にファイルをコピーします</string>
+    <string name="spaces_new">新しいスペース</string>
+    <string name="spaces_default_name">スペース %1$d</string>
+    <string name="spaces_create">作成</string>
+    <string name="spaces_about">Android がほかのアプリと分けて管理する、別のスペースです。アプリは本来の名前のまま動くので、クローンを拒否するアプリもここなら動きます。スペースごとにアプリのデータは別ですが、写真やメディアは個人用と共有されます。</string>
+    <string name="spaces_empty">このスペースにはまだ何もありません。アプリを追加して始めましょう。</string>
+    <string name="spaces_rename">名前を変更</string>
+    <string name="spaces_delete">スペースを削除</string>
+    <string name="spaces_delete_title">%1$s を削除しますか？</string>
+    <string name="spaces_delete_desc">スペースとその中のすべて（各アプリのデータやログイン情報を含む）が削除されます。元に戻せません。</string>
+    <string name="spaces_remove_app">スペースから削除</string>
+    <string name="spaces_need_shizuku">スペースの作成やアプリの追加には Shizuku が必要です。スペース内のアプリを開くだけなら不要です。</string>
+    <string name="spaces_unsupported">このスマホでは追加のスペースを作れません。</string>
+    <string name="spaces_full">このスマホではこれ以上スペースを作れません。</string>
+    <string name="spaces_failed">うまくいきませんでした: %1$s</string>
+    <string name="spaces_add_hint">このスペースに、手を加えていないアプリのコピーを追加します。データは新しい状態から始まります。</string>
+    <string name="lab_title">TwinnDroid Lab（実験的）</string>
+    <string name="lab_desc">アプリを自分の中で動かす別のアプリで、数の制限はありません。ただしアプリ同士を分離しません。Lab 内のアプリは互いのデータを読めるので、大切なものは入れないでください。本当に分けたいときはサンドボックスかスペースを使ってください。</string>
+    <string name="lab_open">Lab を開く</string>
+    <string name="lab_get">Lab を入手</string>
+    <string name="update_in_app">TwinnDroid 内でアップデートをダウンロードしてインストール</string>
+    <string name="update_in_app_desc">ブラウザを経由しません。ダウンロードは先に公式の署名キーで確認されます。</string>
+    <string name="update_downloading">アップデートをダウンロード中…</string>
+    <string name="update_checking">ダウンロードを確認中…</string>
+    <string name="update_installing">Android に渡しています…</string>
+    <string name="update_open_page">リリースページを開く</string>
+    <string name="update_err_download">ダウンロードが完了しませんでした。</string>
+    <string name="update_err_signer">ダウンロードが TwinnDroid の公式キーで署名されていないため、インストールしませんでした。</string>
+    <string name="update_err_older">ダウンロードは今お使いのバージョンより新しくありません。</string>
+    <string name="update_err_unreadable">ダウンロードを TwinnDroid のアップデートとして読み取れませんでした。</string>
+    <string name="update_err_install">Android がアップデートをインストールできませんでした。</string>
+    <string name="spaces_pause">再起動まで一時停止</string>
+    <string name="spaces_resume">スペースを再開</string>
+    <string name="spaces_paused">一時停止中</string>
+    <string name="spaces_install_original">元のアプリをスペースにインストール</string>
+    <string name="spaces_install_original_hint">このアプリの手を加えていないコピーを、新しいデータでスペースに入れます。</string>
+    <string name="spaces_pick">スペースを選択</string>
+    <string name="spaces_installed">%1$s に追加しました。</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="other">%1$d 個のスペースを再作成しますか？</item>
+    </plurals>
+    <string name="spaces_restore_desc">このバックアップにはスペースが含まれていました。TwinnDroid はスペースを作り直し、このスマホにインストール済みのアプリを追加できます。スペースのデータとログインはバックアップに含まれないので、新しい状態から始まります。Shizuku が必要です。</string>
+    <string name="spaces_restore_skipped">このスマホにインストールされていないため除外しました: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="other">%1$d 個のスペースを再作成しました。</item>
+    </plurals>
+    <string name="spaces_recreate">再作成</string>
+    <string name="lab_open_app">Lab で開く</string>
+    <string name="help_feedback">ヘルプとフィードバック</string>
+    <string name="help_feedback_desc">不具合や要望、動かないアプリはありませんか？ GitHub で教えてください。</string>
+    <string name="report_title">問題を報告</string>
+    <string name="report_bug">バグ報告</string>
+    <string name="report_bug_desc">TwinnDroid の動作がおかしい。</string>
+    <string name="report_suggestion">提案</string>
+    <string name="report_suggestion_desc">TwinnDroid をよくするためのアイデア。</string>
+    <string name="report_app">アプリをクローンできない、または起動しない</string>
+    <string name="report_app_desc">特定のアプリが、クローン、サンドボックス、スペースで動きません。</string>
+    <string name="report_send">送信</string>
+    <string name="report_continue">それでも GitHub を開く</string>
+    <string name="report_footer">ブラウザで GitHub が開きます。そこで送信するまで、何も送られません。</string>
+    <string name="report_trimmed">収まるように一部の文章を短くしました。残りは GitHub で追記できます。</string>
+    <string name="report_no_browser">ブラウザを開けませんでした。リンクをコピーして自分で開いてください。</string>
+    <string name="report_copy_link">リンクをコピー</string>
+    <string name="report_link_copied">リンクをコピーしました</string>
+    <string name="report_device">スマホの情報</string>
+    <string name="report_this_app">このアプリを報告</string>
+    <string name="report_field_title">タイトル</string>
+    <string name="report_field_what">何が起きましたか？</string>
+    <string name="report_field_expected">本来はどうなるはずでしたか？</string>
+    <string name="report_field_steps">再現手順</string>
+    <string name="report_field_idea">アイデア</string>
+    <string name="report_field_app_name">アプリ名</string>
+    <string name="report_field_package">パッケージ名</string>
+    <string name="report_field_app_version">アプリのバージョン</string>
+    <string name="report_field_tamper">改ざんスキャンの結果</string>
+    <string name="report_field_problem">何がうまくいきませんか？</string>
+    <string name="report_field_tried">どこで試しましたか？</string>
+    <string name="report_field_version">TwinnDroid のバージョン</string>
+    <string name="report_field_official">公式ビルドですか？</string>
+    <string name="report_field_android">Android のバージョン</string>
+    <string name="report_field_phone">スマホの機種</string>
+    <string name="report_official_yes">はい</string>
+    <string name="report_official_no">いいえ</string>
+    <string name="report_official_unsure">わからない</string>
+    <string name="report_problem_install">インストールできない</string>
+    <string name="report_problem_closes">すぐ閉じる</string>
+    <string name="report_problem_crashes">あとでクラッシュする</string>
+    <string name="report_problem_signin">ログインに失敗する</string>
+    <string name="report_problem_other">その他</string>
+    <string name="report_tried_clone">クローンで</string>
+    <string name="report_tried_sandbox">サンドボックスで</string>
+    <string name="report_tried_space">スペースで</string>
+    <string name="report_tried_lab">Lab で</string>
+    <string name="start_check">なぜ起動しない？</string>
+    <string name="start_check_running">%1$s を起動して数秒間見ています…</string>
+    <string name="start_cause_signature">アプリが自分の署名を確認しています。クローンは別のキーで署名されているため、動作を拒否します。</string>
+    <string name="start_cause_tamper">改ざん対策に止められました。このアプリは再署名されたコピーを拒否する作りで、ルート不要のクローンアプリではどれも突破できません。</string>
+    <string name="start_cause_missing">Google Play 開発者サービスや、必要なライブラリなど、アプリに必要なものがありません。</string>
+    <string name="start_cause_permission">起動に必要な権限がアプリに許可されませんでした。</string>
+    <string name="start_cause_fine">起動して、そのまま動き続けました。</string>
+    <string name="start_cause_unknown">終了しましたが、ログからは理由がはっきりしません。</string>
+    <string name="start_no_launcher">このクローンには開ける画面がないため、テスト起動できません。</string>
+    <string name="start_check_failed">確認を実行できませんでした: %1$s</string>
+    <string name="start_evidence">ログの行: %1$s</string>
+    <string name="start_show_log">ログを表示</string>
+    <string name="start_hide_log">ログを隠す</string>
+    <string name="start_copy_log">ログをコピー</string>
+    <string name="start_needs_shizuku">この確認はアプリを起動してログを読むため、Shizuku が必要です。代わりに、アプリのスキャン結果を表示します。</string>
+    <string name="start_no_scan_result">スキャンでは、このアプリに既知の保護は見つかりませんでした。</string>
+    <string name="start_try_space">スペースで試す</string>
+    <string name="start_try_sandbox">サンドボックスを使う</string>
+    <string name="test_launch">テスト起動</string>
+    <string name="lab_getting">TwinnDroid Lab を取得中</string>
+    <string name="lab_downloading">TwinnDroid Lab をダウンロード中…</string>
+    <string name="lab_err_install">Android が Lab をインストールできませんでした。</string>
+    <string name="lab_looking">最新の Lab を探しています…</string>
+    <string name="lab_not_attached">Lab はまだ最新リリースに添付されていません。</string>
+    <string name="lab_err_signer">ダウンロードしたファイルは Lab の鍵で署名されていないため、インストールしませんでした。</string>
+    <string name="lab_err_unreadable">ダウンロードしたファイルを TwinnDroid Lab として読み取れませんでした。</string>
+    <string name="lab_play_protect">Lab は古いバージョンの Android 向けに作られているため、Play プロテクトで安全でないアプリと表示される可能性が高いです。Lab がほかのアプリを中で動かすには、そうする必要があります。インストールするには、[詳細] をタップしてから [インストールする] をタップしてください。</string>
+    <string name="hints_got_it">OK</string>
+    <string name="hints_skip">ヒントをスキップ</string>
+    <string name="hints_more_title">詳しく見る</string>
+    <string name="hints_skipped">ヒントはオフです。設定 → ヘルプとフィードバックで、またオンにできます。</string>
+    <string name="hints_show_again">ヒントをもう一度表示</string>
+    <string name="hints_back_on">ヒントをオンに戻しました。各画面を開くと表示されます。</string>
+    <string name="hint_home_list_title">あなたのクローン</string>
+    <string name="hint_home_list_body">作ったクローンはすべてここに表示されます。</string>
+    <string name="hint_home_list_more">クローンは、独自のパッケージ名を持つアプリのコピーで、元のアプリと並べてインストールされます。好きなだけ作れて、それぞれに名前とアイコンを付けられます。</string>
+    <string name="hint_home_menu_title">クローンメニュー</string>
+    <string name="hint_home_menu_body">このメニューからクローンの編集、再ビルド、削除ができます。</string>
+    <string name="hint_home_menu_more">再ビルドは新しいコピーを作ります。元のアプリが更新されたあとに必要になるのがこれです。リストから削除はここでクローンを忘れるだけで、アンインストールは別の項目です。</string>
+    <string name="hint_new_pick_title">アプリを選ぶ</string>
+    <string name="hint_new_pick_body">アプリをタップすると、そのクローンを作ります。</string>
+    <string name="hint_new_pick_more">このスマホにインストールされているアプリをクローンするか、上のボタンから APK ファイルで始められます。ビルドの前に、名前とアイコンを変えられます。</string>
+    <string name="hint_editor_tamper_title">クローン検出</string>
+    <string name="hint_editor_tamper_body">このアプリは、クローンだと気づいて起動を拒否することがあります。</string>
+    <string name="hint_editor_tamper_more">銀行アプリや一部のゲームは、改変されていないかを確認します。クローンで動かないときは、代わりに元のアプリをサンドボックスかスペースに入れるか、TwinnDroid Lab で試してください。</string>
+    <string name="hint_editor_build_title">クローンをビルド</string>
+    <string name="hint_editor_build_body">クローンをビルドしてインストールします。</string>
+    <string name="hint_editor_build_more">アプリには新しいパッケージ名と署名が付くので、元のアプリには触れません。いつでも戻って変更し、もう一度ビルドできます。</string>
+    <string name="hint_sandbox_add_title">アプリを追加</string>
+    <string name="hint_sandbox_add_body">アプリ、APK、ファイルをサンドボックスに入れます。</string>
+    <string name="hint_sandbox_add_more">サンドボックスは、Android の仕事用プロファイルでアプリを変更せずに実行し、スマホのほかの部分から分けておきます。何も改変しないので、クローンを拒否するアプリもたいていここなら動きます。</string>
+    <string name="hint_sandbox_rules_title">サンドボックスのルール</string>
+    <string name="hint_sandbox_rules_body">サンドボックスがアプリに許すことを選びます。</string>
+    <string name="hint_sandbox_rules_more">ルールは、サンドボックスとスマホのほかの部分との間で何を通すかを決めます。大切なアプリを追加する前に見ておいてください。</string>
+    <string name="hint_sandbox_spaces_title">スペース</string>
+    <string name="hint_sandbox_spaces_body">スペースは、元のアプリをもっと多く実行します。</string>
+    <string name="hint_sandbox_spaces_more">スペースは Android 自身のクローンプロファイルのひとつで、アプリもデータも別々です。アプリは変更されずに入るので、同じアプリを別のアカウントで何回も実行できます。スペースを作るには Shizuku が必要です。</string>
+    <string name="hint_extract_main_title">APK を抽出</string>
+    <string name="hint_extract_main_body">アプリをタップすると、その APK ファイルを保存します。</string>
+    <string name="hint_extract_main_more">抽出は、インストール済みのアプリをファイルとして取り出します。保存、共有、あとでクローンするのに使えます。</string>
+    <string name="hint_settings_appearance_title">外観</string>
+    <string name="hint_settings_appearance_body">ここでテーマと背景を変えられます。</string>
+    <string name="hint_settings_appearance_more">色、背景、ヘッダー、ガラス風カードなどを選べます。自分のテーマも保存できます。</string>
+    <string name="hint_settings_help_title">ヘルプとフィードバック</string>
+    <string name="hint_settings_help_body">バグを見つけましたか？ ここから報告できます。</string>
+    <string name="hint_settings_help_more">問題を報告を開くと、GitHub に送る短いフォームが出ます。ヒントをスキップして戻したくなったときの、ヒントをもう一度表示もここにあります。</string>
+    <string name="hint_settings_whats_new_title">新機能</string>
+    <string name="hint_settings_whats_new_body">このバージョンで何が変わったかを見られます。</string>
+    <string name="hint_settings_whats_new_more">お使いのバージョンの新機能、変更、修正、削除を一覧にします。アップデート後もここに残ります。</string>
+    <string name="hint_appearance_intro_title">起動アニメーション</string>
+    <string name="hint_appearance_intro_body">アプリの開き方を選びます。</string>
+    <string name="hint_appearance_intro_more">アプリの起動時に、テーマの色で短いイントロが流れます。オフ、高速、標準から選べます。</string>
+    <string name="opening_animation">起動アニメーション</string>
+    <string name="opening_animation_desc">アプリを開くときに、テーマの色で流れる短いイントロです。タップでスキップできます。</string>
+    <string name="opening_off">オフ</string>
+    <string name="opening_fast">高速</string>
+    <string name="opening_default">標準</string>
+    <string name="whats_new_see">新機能を見る</string>
+    <string name="whats_new_hide">新機能を隠す</string>
+    <string name="whats_new_title">%1$s の新機能</string>
+    <string name="whats_new_new">新規</string>
+    <string name="whats_new_changed_h">変更</string>
+    <string name="whats_new_fixed_h">修正</string>
+    <string name="whats_new_removed_h">削除</string>
+    <string name="whats_new_full">変更履歴の全文</string>
+    <string-array name="whats_new_added">
+        <item>スペース：対応するスマホでは、サンドボックスタブで追加のスペースを作れます。アプリは変更されず、専用のデータで入るので、クローンを拒否するアプリも複数回実行できます。</item>
+        <item>スペースのアプリへのショートカット：アプリのメニューから追加するか、ランチャーのサンドボックスのアプリから追加できます。</item>
+        <item>スペースのさらなる機能：エディターから元のアプリをスペースにインストールでき、再起動までスペースを一時停止できます。</item>
+        <item>問題を報告：設定 → ヘルプとフィードバックを開くと、アプリ、バージョン、スマホの情報が入力済みの GitHub フォームが開きます。GitHub で送信するまで何も送られません。</item>
+        <item>アプリ内アップデート：初期設定ではオフです。設定 → アップデートでオンにすると、TwinnDroid が公式アップデートをダウンロードし、私の鍵で署名されているか確認してから、Android が確認を出します。</item>
+        <item>アプリ内で Lab を入手：アプリ内アップデートと同じスイッチを使い、Android のインストーラーが開く前に Lab 自身の鍵を確認します。</item>
+        <item>なぜ起動しない？：クローンのメニューと、ビルド後のテスト起動にあります。クローンを数秒間実行し、なぜ閉じたのかを平易な言葉で教えてくれます。</item>
+        <item>TwinnDroid Lab：実験的な別アプリで、別ダウンロードです。Lab で開くリンクがあります。</item>
+        <item>初回ヒント：新規インストールでは、画面ごとに一度だけ表示されます。いつでもスキップでき、設定 → ヘルプとフィードバック → ヒントをもう一度表示で元に戻せます。</item>
+        <item>起動アニメーション：テーマの色の短いイントロです。外観か設定のメイン画面で、オフ、高速、標準から選べます。</item>
+        <item>新機能：このリストが、設定の中にあります。</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>バックアップ：スペースがバックアップに含まれるようになり、復元時に作り直すか尋ねます。データとログインはバックアップに入らないので、新しい状態から始まります。</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Shizuku でのインストールがタイムアウトしなくなりました。</item>
+        <item>特別なアクセスが Android 8 と 9 で正しく表示されるようになりました。</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

@@ -409,4 +409,202 @@
     <string name="sandbox_add_apk_desc">Tệp .apk, .apks, .xapk hoặc .apkm</string>
     <string name="sandbox_send_files_desc">Sao chép tệp vào Download/TwinnDroid trong sandbox</string>
     <string name="sandbox_bring_files_desc">Sao chép tệp từ sandbox vào Download/TwinnDroid của bạn</string>
+    <string name="spaces_new">Không gian mới</string>
+    <string name="spaces_default_name">Không gian %1$d</string>
+    <string name="spaces_create">Tạo</string>
+    <string name="spaces_about">Một không gian riêng mà Android tách khỏi các ứng dụng khác của bạn. Ứng dụng ở đây giữ tên thật, nên cả những ứng dụng từ chối bản sao cũng chạy được. Mỗi không gian có dữ liệu ứng dụng riêng, nhưng ảnh và nội dung đa phương tiện được dùng chung với phía cá nhân.</string>
+    <string name="spaces_empty">Không gian này chưa có gì. Thêm một ứng dụng để bắt đầu.</string>
+    <string name="spaces_rename">Đổi tên</string>
+    <string name="spaces_delete">Xóa không gian</string>
+    <string name="spaces_delete_title">Xóa %1$s?</string>
+    <string name="spaces_delete_desc">Thao tác này xóa không gian và mọi thứ trong đó, kể cả dữ liệu và thông tin đăng nhập của từng ứng dụng. Không thể hoàn tác.</string>
+    <string name="spaces_remove_app">Gỡ khỏi không gian</string>
+    <string name="spaces_need_shizuku">Cần Shizuku để tạo không gian và thêm ứng dụng vào đó. Mở ứng dụng đã có trong không gian thì không cần.</string>
+    <string name="spaces_unsupported">Điện thoại này không cho phép thêm không gian.</string>
+    <string name="spaces_full">Điện thoại này không cho phép thêm không gian nữa.</string>
+    <string name="spaces_failed">Không thành công: %1$s</string>
+    <string name="spaces_add_hint">Thêm bản sao nguyên vẹn của ứng dụng vào không gian này. Ứng dụng bắt đầu với dữ liệu mới.</string>
+    <string name="lab_title">TwinnDroid Lab (thử nghiệm)</string>
+    <string name="lab_desc">Một ứng dụng riêng chạy các ứng dụng khác bên trong nó, không giới hạn số lượng. Nhưng nó không tách chúng ra: ứng dụng trong Lab có thể đọc dữ liệu của nhau, nên đừng để thứ gì nhạy cảm vào đó. Muốn tách biệt thật sự, hãy dùng sandbox hoặc không gian.</string>
+    <string name="lab_open">Mở Lab</string>
+    <string name="lab_get">Tải Lab</string>
+    <string name="update_in_app">Tải và cài đặt bản cập nhật ngay trong TwinnDroid</string>
+    <string name="update_in_app_desc">Không cần qua trình duyệt. Bản tải về được kiểm tra với khóa ký chính thức trước.</string>
+    <string name="update_downloading">Đang tải bản cập nhật…</string>
+    <string name="update_checking">Đang kiểm tra bản tải về…</string>
+    <string name="update_installing">Đang chuyển cho Android…</string>
+    <string name="update_open_page">Mở trang phát hành</string>
+    <string name="update_err_download">Tải về chưa hoàn tất.</string>
+    <string name="update_err_signer">Bản tải về không được ký bằng khóa chính thức của TwinnDroid nên chưa được cài.</string>
+    <string name="update_err_older">Bản tải về không mới hơn phiên bản bạn đang dùng.</string>
+    <string name="update_err_unreadable">Không đọc được bản tải về như một bản cập nhật TwinnDroid.</string>
+    <string name="update_err_install">Android không cài được bản cập nhật.</string>
+    <string name="spaces_pause">Tạm dừng đến khi khởi động lại</string>
+    <string name="spaces_resume">Tiếp tục không gian</string>
+    <string name="spaces_paused">Đã tạm dừng</string>
+    <string name="spaces_install_original">Cài bản gốc vào một không gian</string>
+    <string name="spaces_install_original_hint">Đặt một bản sao nguyên vẹn của ứng dụng này vào không gian, với dữ liệu mới.</string>
+    <string name="spaces_pick">Chọn một không gian</string>
+    <string name="spaces_installed">Đã thêm vào %1$s.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="other">Tạo lại %1$d không gian?</item>
+    </plurals>
+    <string name="spaces_restore_desc">Bản sao lưu này có các không gian. TwinnDroid có thể tạo lại chúng và thêm các ứng dụng đang cài trên điện thoại này. Dữ liệu và đăng nhập của chúng không nằm trong bản sao lưu nên sẽ bắt đầu lại từ đầu. Cần Shizuku.</string>
+    <string name="spaces_restore_skipped">Bỏ qua vì chưa cài ở đây: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="other">Đã tạo lại %1$d không gian.</item>
+    </plurals>
+    <string name="spaces_recreate">Tạo lại</string>
+    <string name="lab_open_app">Mở trong Lab</string>
+    <string name="help_feedback">Trợ giúp và phản hồi</string>
+    <string name="help_feedback_desc">Bạn gặp lỗi, có ý tưởng hay có ứng dụng không chạy? Hãy nói với mình trên GitHub.</string>
+    <string name="report_title">Báo cáo sự cố</string>
+    <string name="report_bug">Báo cáo lỗi</string>
+    <string name="report_bug_desc">Có gì đó trong TwinnDroid chạy chưa đúng.</string>
+    <string name="report_suggestion">Đề xuất</string>
+    <string name="report_suggestion_desc">Một ý tưởng để TwinnDroid tốt hơn.</string>
+    <string name="report_app">Ứng dụng không nhân bản hoặc không chạy được</string>
+    <string name="report_app_desc">Một ứng dụng cụ thể bị lỗi khi chạy dưới dạng bản sao, trong sandbox hoặc trong không gian.</string>
+    <string name="report_send">Gửi</string>
+    <string name="report_continue">Vẫn mở GitHub</string>
+    <string name="report_footer">Thao tác này mở GitHub trong trình duyệt của bạn. Sẽ không có gì được gửi cho đến khi bạn gửi ở đó.</string>
+    <string name="report_trimmed">Một số nội dung đã được rút gọn cho vừa. Bạn có thể bổ sung phần còn lại trên GitHub.</string>
+    <string name="report_no_browser">Không mở được trình duyệt. Hãy sao chép liên kết và tự mở.</string>
+    <string name="report_copy_link">Sao chép liên kết</string>
+    <string name="report_link_copied">Đã sao chép liên kết</string>
+    <string name="report_device">Thông tin điện thoại</string>
+    <string name="report_this_app">Báo cáo ứng dụng này</string>
+    <string name="report_field_title">Tiêu đề</string>
+    <string name="report_field_what">Đã xảy ra chuyện gì?</string>
+    <string name="report_field_expected">Bạn mong đợi điều gì xảy ra?</string>
+    <string name="report_field_steps">Các bước để tái hiện</string>
+    <string name="report_field_idea">Ý tưởng của bạn</string>
+    <string name="report_field_app_name">Tên ứng dụng</string>
+    <string name="report_field_package">Tên gói</string>
+    <string name="report_field_app_version">Phiên bản ứng dụng</string>
+    <string name="report_field_tamper">Kết quả quét can thiệp</string>
+    <string name="report_field_problem">Có gì không ổn?</string>
+    <string name="report_field_tried">Bạn đã thử ở đâu?</string>
+    <string name="report_field_version">Phiên bản TwinnDroid</string>
+    <string name="report_field_official">Đây có phải bản chính thức không?</string>
+    <string name="report_field_android">Phiên bản Android</string>
+    <string name="report_field_phone">Mẫu điện thoại</string>
+    <string name="report_official_yes">Có</string>
+    <string name="report_official_no">Không</string>
+    <string name="report_official_unsure">Không chắc</string>
+    <string name="report_problem_install">Không cài được</string>
+    <string name="report_problem_closes">Đóng ngay lập tức</string>
+    <string name="report_problem_crashes">Sập sau đó</string>
+    <string name="report_problem_signin">Đăng nhập thất bại</string>
+    <string name="report_problem_other">Khác</string>
+    <string name="report_tried_clone">Dưới dạng bản sao</string>
+    <string name="report_tried_sandbox">Trong sandbox</string>
+    <string name="report_tried_space">Trong không gian</string>
+    <string name="report_tried_lab">Trong Lab</string>
+    <string name="start_check">Vì sao không chạy?</string>
+    <string name="start_check_running">Đang khởi động %1$s và theo dõi vài giây…</string>
+    <string name="start_cause_signature">Ứng dụng tự kiểm tra chữ ký của nó. Bản sao được ký bằng khóa khác nên ứng dụng từ chối chạy.</string>
+    <string name="start_cause_tamper">Tính năng chống can thiệp đã chặn nó. Ứng dụng được xây dựng để từ chối bản đã ký lại, và không công cụ nhân bản nào không cần root vượt qua được.</string>
+    <string name="start_cause_missing">Thiếu thứ ứng dụng cần, chẳng hạn dịch vụ Google Play hoặc một thư viện nó mong đợi.</string>
+    <string name="start_cause_permission">Ứng dụng bị từ chối một quyền cần để khởi động.</string>
+    <string name="start_cause_fine">Nó đã khởi động và tiếp tục chạy.</string>
+    <string name="start_cause_unknown">Nó đã đóng, nhưng nhật ký không nói rõ lý do.</string>
+    <string name="start_no_launcher">Bản sao này không có màn hình để mở nên không thể khởi động thử.</string>
+    <string name="start_check_failed">Không chạy được bước kiểm tra: %1$s</string>
+    <string name="start_evidence">Dòng nhật ký: %1$s</string>
+    <string name="start_show_log">Hiện nhật ký</string>
+    <string name="start_hide_log">Ẩn nhật ký</string>
+    <string name="start_copy_log">Sao chép nhật ký</string>
+    <string name="start_needs_shizuku">Bước kiểm tra này khởi động ứng dụng và đọc nhật ký của nó, cần có Shizuku. Thay vào đó, đây là kết quả quét ứng dụng.</string>
+    <string name="start_no_scan_result">Bản quét không tìm thấy lớp bảo vệ nào đã biết trong ứng dụng này.</string>
+    <string name="start_try_space">Thử trong không gian</string>
+    <string name="start_try_sandbox">Dùng sandbox</string>
+    <string name="test_launch">Khởi chạy thử</string>
+    <string name="lab_getting">Đang lấy TwinnDroid Lab</string>
+    <string name="lab_downloading">Đang tải TwinnDroid Lab…</string>
+    <string name="lab_err_install">Android không cài được Lab.</string>
+    <string name="lab_looking">Đang tìm bản Lab mới nhất…</string>
+    <string name="lab_not_attached">Lab chưa được đính kèm vào bản phát hành mới nhất.</string>
+    <string name="lab_err_signer">Bản tải về không được ký bằng khóa của Lab nên đã không được cài.</string>
+    <string name="lab_err_unreadable">Không đọc được bản tải về dưới dạng TwinnDroid Lab.</string>
+    <string name="lab_play_protect">Play Protect có thể sẽ gọi Lab là ứng dụng không an toàn, vì nó được tạo cho phiên bản Android cũ hơn. Lab cần như vậy để chạy các ứng dụng khác bên trong nó. Để cài đặt, hãy nhấn Thông tin chi tiết khác, rồi nhấn Vẫn cài đặt.</string>
+    <string name="hints_got_it">Đã hiểu</string>
+    <string name="hints_skip">Bỏ qua gợi ý</string>
+    <string name="hints_more_title">Tìm hiểu thêm</string>
+    <string name="hints_skipped">Gợi ý đã tắt. Bật lại trong Cài đặt → Trợ giúp và phản hồi.</string>
+    <string name="hints_show_again">Hiện lại gợi ý</string>
+    <string name="hints_back_on">Gợi ý đã bật lại. Chúng sẽ hiện khi bạn mở từng màn hình.</string>
+    <string name="hint_home_list_title">Các bản sao của bạn</string>
+    <string name="hint_home_list_body">Mỗi bản sao bạn tạo sẽ hiện ở đây.</string>
+    <string name="hint_home_list_more">Bản sao là một bản sao chép của ứng dụng với tên gói riêng, nên nó được cài cạnh bản gốc. Bạn có thể có bao nhiêu tùy thích, mỗi bản có tên và biểu tượng riêng.</string>
+    <string name="hint_home_menu_title">Menu bản sao</string>
+    <string name="hint_home_menu_body">Sửa, dựng lại hoặc xóa một bản sao từ menu này.</string>
+    <string name="hint_home_menu_more">Dựng lại tạo một bản sao mới, đúng thứ bạn cần sau khi ứng dụng gốc cập nhật. Xóa khỏi danh sách chỉ bỏ bản sao khỏi đây; gỡ cài đặt nó là một mục riêng.</string>
+    <string name="hint_new_pick_title">Chọn một ứng dụng</string>
+    <string name="hint_new_pick_body">Chạm vào một ứng dụng để tạo bản sao của nó.</string>
+    <string name="hint_new_pick_more">Bạn có thể nhân bản một ứng dụng đã cài trên điện thoại này, hoặc bắt đầu từ tệp APK bằng nút ở trên cùng. Sau đó bạn có thể đổi tên và biểu tượng trước khi dựng.</string>
+    <string name="hint_editor_tamper_title">Phát hiện bản sao</string>
+    <string name="hint_editor_tamper_body">Ứng dụng này có thể nhận ra nó là bản sao và từ chối chạy.</string>
+    <string name="hint_editor_tamper_more">Ứng dụng ngân hàng và một số game kiểm tra xem chúng có bị thay đổi không. Nếu không chạy được dưới dạng bản sao, hãy thêm bản gốc vào Sandbox hoặc một không gian, hoặc thử trong TwinnDroid Lab.</string>
+    <string name="hint_editor_build_title">Dựng bản sao</string>
+    <string name="hint_editor_build_body">Thao tác này dựng bản sao của bạn và cài nó.</string>
+    <string name="hint_editor_build_more">Ứng dụng nhận tên gói và chữ ký mới nên không đụng đến bản gốc. Bạn có thể quay lại đổi bất cứ lúc nào rồi dựng lại.</string>
+    <string name="hint_sandbox_add_title">Thêm ứng dụng</string>
+    <string name="hint_sandbox_add_body">Đưa một ứng dụng, một APK hoặc vài tệp vào Sandbox.</string>
+    <string name="hint_sandbox_add_more">Sandbox chạy ứng dụng nguyên bản trong hồ sơ công việc của Android, tách biệt với phần còn lại của điện thoại. Vì không có gì bị sửa, các ứng dụng từ chối bản sao thường chạy được ở đây.</string>
+    <string name="hint_sandbox_rules_title">Quy tắc Sandbox</string>
+    <string name="hint_sandbox_rules_body">Chọn những gì Sandbox cho phép ứng dụng làm.</string>
+    <string name="hint_sandbox_rules_more">Quy tắc quy định những gì đi qua được giữa Sandbox và phần còn lại của điện thoại. Hãy xem qua trước khi thêm ứng dụng quan trọng với bạn.</string>
+    <string name="hint_sandbox_spaces_title">Không gian</string>
+    <string name="hint_sandbox_spaces_body">Không gian chạy thêm các bản của ứng dụng gốc.</string>
+    <string name="hint_sandbox_spaces_more">Mỗi không gian là một hồ sơ nhân bản riêng của Android, có ứng dụng và dữ liệu riêng. Ứng dụng vào nguyên bản, nên bạn có thể chạy cùng một ứng dụng nhiều lần với các tài khoản khác nhau. Tạo không gian cần Shizuku.</string>
+    <string name="hint_extract_main_title">Trích xuất APK</string>
+    <string name="hint_extract_main_body">Chạm vào một ứng dụng để lưu tệp APK của nó.</string>
+    <string name="hint_extract_main_more">Trích xuất sao chép một ứng dụng đã cài ra thành tệp để bạn giữ, chia sẻ hoặc nhân bản sau.</string>
+    <string name="hint_settings_appearance_title">Giao diện</string>
+    <string name="hint_settings_appearance_body">Đổi chủ đề và hình nền ở đây.</string>
+    <string name="hint_settings_appearance_more">Chọn màu, hình nền, tiêu đề, thẻ kính và hơn thế nữa. Bạn cũng có thể lưu chủ đề riêng.</string>
+    <string name="hint_settings_help_title">Trợ giúp và phản hồi</string>
+    <string name="hint_settings_help_body">Gặp lỗi? Bạn có thể báo từ đây.</string>
+    <string name="hint_settings_help_more">Báo cáo sự cố mở một biểu mẫu ngắn gửi lên GitHub. Hiện lại gợi ý cũng nằm ở đây, nếu bạn bỏ qua rồi muốn lấy lại.</string>
+    <string name="hint_settings_whats_new_title">Có gì mới</string>
+    <string name="hint_settings_whats_new_body">Xem phiên bản này đã thay đổi gì.</string>
+    <string name="hint_settings_whats_new_more">Liệt kê những gì mới, đã đổi, đã sửa hoặc đã gỡ trong phiên bản bạn đang dùng. Mục này vẫn ở đây sau khi cập nhật.</string>
+    <string name="hint_appearance_intro_title">Hiệu ứng mở đầu</string>
+    <string name="hint_appearance_intro_body">Chọn cách ứng dụng mở ra.</string>
+    <string name="hint_appearance_intro_more">Một đoạn giới thiệu ngắn theo màu chủ đề của bạn sẽ chạy khi ứng dụng khởi động. Chọn Tắt, Nhanh hoặc Mặc định.</string>
+    <string name="opening_animation">Hiệu ứng mở đầu</string>
+    <string name="opening_animation_desc">Một đoạn giới thiệu ngắn theo màu chủ đề của bạn khi bạn mở ứng dụng. Chạm vào để bỏ qua.</string>
+    <string name="opening_off">Tắt</string>
+    <string name="opening_fast">Nhanh</string>
+    <string name="opening_default">Mặc định</string>
+    <string name="whats_new_see">Xem có gì mới</string>
+    <string name="whats_new_hide">Ẩn mục có gì mới</string>
+    <string name="whats_new_title">Có gì mới trong %1$s</string>
+    <string name="whats_new_new">Mới</string>
+    <string name="whats_new_changed_h">Đã đổi</string>
+    <string name="whats_new_fixed_h">Đã sửa</string>
+    <string name="whats_new_removed_h">Đã gỡ</string>
+    <string name="whats_new_full">Nhật ký thay đổi đầy đủ</string>
+    <string-array name="whats_new_added">
+        <item>Không gian: tab Sandbox có thể tạo thêm không gian trên điện thoại cho phép. Ứng dụng vào nguyên bản cùng dữ liệu riêng, nên các ứng dụng từ chối bản sao vẫn chạy được nhiều lần.</item>
+        <item>Lối tắt đến ứng dụng trong không gian: thêm từ menu của ứng dụng, hoặc từ launcher của bạn ở mục Ứng dụng trong sandbox.</item>
+        <item>Thêm cho không gian: cài ứng dụng gốc vào một không gian từ trình chỉnh sửa, và tạm dừng một không gian đến khi khởi động lại.</item>
+        <item>Báo cáo sự cố: Cài đặt → Trợ giúp và phản hồi mở một biểu mẫu GitHub đã điền sẵn ứng dụng, phiên bản và điện thoại của bạn. Không có gì được gửi đi cho đến khi bạn gửi trên GitHub.</item>
+        <item>Cập nhật ngay trong ứng dụng: mặc định tắt. Bật trong Cài đặt → Cập nhật và TwinnDroid tải bản cập nhật chính thức, kiểm tra nó được ký bằng khóa của mình, rồi Android mới hỏi bạn.</item>
+        <item>Tải Lab ngay trong ứng dụng: dùng cùng công tắc với cập nhật trong ứng dụng, và kiểm tra khóa riêng của Lab trước khi trình cài đặt của Android mở ra.</item>
+        <item>Vì sao không chạy? Nó nằm trong menu của bản sao, và ở Khởi chạy thử sau khi dựng. Nó chạy bản sao vài giây và nói bằng lời đơn giản vì sao nó đóng.</item>
+        <item>TwinnDroid Lab: một ứng dụng đi kèm thử nghiệm và là bản tải riêng, có liên kết Mở trong Lab.</item>
+        <item>Gợi ý lần đầu: hiện một lần cho mỗi màn hình khi cài mới. Bỏ qua bất cứ lúc nào, và lấy lại từ Cài đặt → Trợ giúp và phản hồi → Hiện lại gợi ý.</item>
+        <item>Hiệu ứng mở đầu: một đoạn giới thiệu ngắn theo màu chủ đề của bạn. Chọn Tắt, Nhanh hoặc Mặc định trong Giao diện hoặc ở màn hình Cài đặt chính.</item>
+        <item>Có gì mới: danh sách này, ngay trong Cài đặt.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>Sao lưu: các không gian giờ nằm trong bản sao lưu của bạn, và khi khôi phục sẽ có đề nghị tạo lại. Dữ liệu và đăng nhập của chúng không có trong bản sao lưu, nên bắt đầu lại từ đầu.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Cài đặt qua Shizuku không còn bị quá thời gian.</item>
+        <item>Quyền truy cập đặc biệt giờ hiện đúng trên Android 8 và 9.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>

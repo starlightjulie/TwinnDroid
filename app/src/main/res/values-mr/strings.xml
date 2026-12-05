@@ -411,4 +411,204 @@
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk किंवा .apkm फाइल</string>
     <string name="sandbox_send_files_desc">सँडबॉक्समधील Download/TwinnDroid मध्ये फाइल्स कॉपी करते</string>
     <string name="sandbox_bring_files_desc">सँडबॉक्समधून तुमच्या Download/TwinnDroid मध्ये फाइल्स कॉपी करते</string>
+    <string name="spaces_new">नवीन स्पेस</string>
+    <string name="spaces_default_name">स्पेस %1$d</string>
+    <string name="spaces_create">तयार करा</string>
+    <string name="spaces_about">Android तुमच्या इतर ॲप्सपासून वेगळी ठेवणारी स्वतंत्र जागा. इथे ॲप्स त्यांचे खरे नाव ठेवतात, त्यामुळे क्लोन होऊ न देणारे ॲप्सही इथे चालतात. प्रत्येक स्पेसचा स्वतःचा ॲप डेटा असतो, पण फोटो आणि मीडिया तुमच्या वैयक्तिक बाजूशी शेअर होतात.</string>
+    <string name="spaces_empty">या स्पेसमध्ये अजून काही नाही. सुरू करण्यासाठी एखादे ॲप जोडा.</string>
+    <string name="spaces_rename">नाव बदला</string>
+    <string name="spaces_delete">स्पेस हटवा</string>
+    <string name="spaces_delete_title">%1$s हटवायचे?</string>
+    <string name="spaces_delete_desc">यामुळे स्पेस आणि त्यातील सर्व काही हटेल, प्रत्येक ॲपचा डेटा आणि लॉगिनसुद्धा. हे परत आणता येणार नाही.</string>
+    <string name="spaces_remove_app">स्पेसमधून काढा</string>
+    <string name="spaces_need_shizuku">स्पेस तयार करण्यासाठी आणि त्यात ॲप्स जोडण्यासाठी Shizuku लागते. स्पेसमध्ये आधीपासून असलेली ॲप्स उघडणे त्याशिवायही चालते.</string>
+    <string name="spaces_unsupported">हा फोन अतिरिक्त स्पेसला परवानगी देत नाही.</string>
+    <string name="spaces_full">हा फोन आणखी स्पेसला परवानगी देत नाही.</string>
+    <string name="spaces_failed">हे काम केले नाही: %1$s</string>
+    <string name="spaces_add_hint">ॲपची न बदललेली प्रत या स्पेसमध्ये जोडते. ती नवीन डेटाने सुरू होते.</string>
+    <string name="lab_title">TwinnDroid Lab (प्रायोगिक)</string>
+    <string name="lab_desc">एक वेगळे ॲप जे स्वतःच्या आत ॲप्स चालवते, संख्येला मर्यादा नाही. पण ते त्यांना वेगळे ठेवत नाही: Lab मधील ॲप्स एकमेकांचा डेटा वाचू शकतात, म्हणून त्यात काहीही संवेदनशील ठेवू नका. खऱ्या वेगळेपणासाठी सँडबॉक्स किंवा स्पेस वापरा.</string>
+    <string name="lab_open">Lab उघडा</string>
+    <string name="lab_get">Lab मिळवा</string>
+    <string name="update_in_app">TwinnDroid मध्येच अपडेट डाउनलोड आणि इंस्टॉल करा</string>
+    <string name="update_in_app_desc">ब्राउझरची गरज नाही. डाउनलोड आधी अधिकृत साइनिंग कीने तपासले जाते.</string>
+    <string name="update_downloading">अपडेट डाउनलोड होत आहे…</string>
+    <string name="update_checking">डाउनलोड तपासले जात आहे…</string>
+    <string name="update_installing">Android कडे सोपवले जात आहे…</string>
+    <string name="update_open_page">रिलीज पेज उघडा</string>
+    <string name="update_err_download">डाउनलोड पूर्ण झाले नाही.</string>
+    <string name="update_err_signer">डाउनलोड TwinnDroid च्या अधिकृत कीने साइन केलेले नाही, म्हणून इंस्टॉल केले नाही.</string>
+    <string name="update_err_older">डाउनलोड तुमच्याकडील आवृत्तीपेक्षा नवीन नाही.</string>
+    <string name="update_err_unreadable">डाउनलोड TwinnDroid अपडेट म्हणून वाचता आले नाही.</string>
+    <string name="update_err_install">Android ला अपडेट इंस्टॉल करता आले नाही.</string>
+    <string name="spaces_pause">रीस्टार्ट होईपर्यंत थांबवा</string>
+    <string name="spaces_resume">स्पेस पुन्हा सुरू करा</string>
+    <string name="spaces_paused">थांबवले आहे</string>
+    <string name="spaces_install_original">मूळ ॲप स्पेसमध्ये इंस्टॉल करा</string>
+    <string name="spaces_install_original_hint">या ॲपची न बदललेली प्रत नवीन डेटासह स्पेसमध्ये ठेवते.</string>
+    <string name="spaces_pick">स्पेस निवडा</string>
+    <string name="spaces_installed">%1$s मध्ये जोडले.</string>
+    <plurals name="spaces_restore_title">
+        <item quantity="one">%1$d स्पेस पुन्हा तयार करायची?</item>
+        <item quantity="other">%1$d स्पेस पुन्हा तयार करायच्या?</item>
+    </plurals>
+    <string name="spaces_restore_desc">या बॅकअपमध्ये स्पेस होत्या. TwinnDroid त्या पुन्हा तयार करू शकते आणि या फोनवर इंस्टॉल असलेली ॲप्स जोडू शकते. त्यांचा डेटा आणि लॉगिन बॅकअपमध्ये नाहीत, म्हणून त्या नव्याने सुरू होतील. Shizuku लागते.</string>
+    <string name="spaces_restore_skipped">येथे इंस्टॉल नसल्यामुळे वगळले: %1$s</string>
+    <plurals name="spaces_restored">
+        <item quantity="one">%1$d स्पेस पुन्हा तयार केली.</item>
+        <item quantity="other">%1$d स्पेस पुन्हा तयार केल्या.</item>
+    </plurals>
+    <string name="spaces_recreate">पुन्हा तयार करा</string>
+    <string name="lab_open_app">Lab मध्ये उघडा</string>
+    <string name="help_feedback">मदत आणि अभिप्राय</string>
+    <string name="help_feedback_desc">बग सापडला, कल्पना आहे किंवा एखादे ॲप चालत नाही? GitHub वर मला कळवा.</string>
+    <string name="report_title">समस्या कळवा</string>
+    <string name="report_bug">बग रिपोर्ट</string>
+    <string name="report_bug_desc">TwinnDroid मध्ये काहीतरी नीट चालत नाही.</string>
+    <string name="report_suggestion">सूचना</string>
+    <string name="report_suggestion_desc">TwinnDroid आणखी चांगले करण्यासाठी एक कल्पना.</string>
+    <string name="report_app">ॲप क्लोन होत नाही किंवा चालत नाही</string>
+    <string name="report_app_desc">एखादे विशिष्ट ॲप क्लोन म्हणून, सँडबॉक्समध्ये किंवा स्पेसमध्ये अयशस्वी होते.</string>
+    <string name="report_send">पाठवा</string>
+    <string name="report_continue">तरीही GitHub उघडा</string>
+    <string name="report_footer">हे तुमच्या ब्राउझरमध्ये GitHub उघडते. तुम्ही तिथे सबमिट करेपर्यंत काहीही पाठवले जात नाही.</string>
+    <string name="report_trimmed">बसवण्यासाठी काही मजकूर लहान केला आहे. उरलेला GitHub वर जोडता येईल.</string>
+    <string name="report_no_browser">ब्राउझर उघडता आला नाही. लिंक कॉपी करून स्वतः उघडा.</string>
+    <string name="report_copy_link">लिंक कॉपी करा</string>
+    <string name="report_link_copied">लिंक कॉपी झाली</string>
+    <string name="report_device">फोनची माहिती</string>
+    <string name="report_this_app">या ॲपबद्दल कळवा</string>
+    <string name="report_field_title">शीर्षक</string>
+    <string name="report_field_what">काय झाले?</string>
+    <string name="report_field_expected">काय व्हायला हवे होते असे तुम्हाला वाटले?</string>
+    <string name="report_field_steps">पुन्हा घडवण्याच्या पायऱ्या</string>
+    <string name="report_field_idea">तुमची कल्पना</string>
+    <string name="report_field_app_name">ॲपचे नाव</string>
+    <string name="report_field_package">पॅकेजचे नाव</string>
+    <string name="report_field_app_version">ॲपची आवृत्ती</string>
+    <string name="report_field_tamper">टॅम्पर स्कॅनचा निकाल</string>
+    <string name="report_field_problem">काय बिघडते आहे?</string>
+    <string name="report_field_tried">तुम्ही कुठे करून पाहिले?</string>
+    <string name="report_field_version">TwinnDroid आवृत्ती</string>
+    <string name="report_field_official">हा अधिकृत बिल्ड आहे का?</string>
+    <string name="report_field_android">Android आवृत्ती</string>
+    <string name="report_field_phone">फोनचे मॉडेल</string>
+    <string name="report_official_yes">हो</string>
+    <string name="report_official_no">नाही</string>
+    <string name="report_official_unsure">खात्री नाही</string>
+    <string name="report_problem_install">इंस्टॉल होत नाही</string>
+    <string name="report_problem_closes">लगेच बंद होते</string>
+    <string name="report_problem_crashes">नंतर क्रॅश होते</string>
+    <string name="report_problem_signin">साइन-इन अयशस्वी होते</string>
+    <string name="report_problem_other">इतर</string>
+    <string name="report_tried_clone">क्लोन म्हणून</string>
+    <string name="report_tried_sandbox">सँडबॉक्समध्ये</string>
+    <string name="report_tried_space">स्पेसमध्ये</string>
+    <string name="report_tried_lab">Lab मध्ये</string>
+    <string name="start_check">सुरू का होत नाही?</string>
+    <string name="start_check_running">%1$s सुरू करून काही सेकंद पाहिले जात आहे…</string>
+    <string name="start_cause_signature">ॲप स्वतःची सही तपासते. क्लोन दुसऱ्या कीने साइन केलेला असतो, म्हणून ते चालण्यास नकार देते.</string>
+    <string name="start_cause_tamper">अँटी-टॅम्पर संरक्षणाने ते थांबवले. ॲप पुन्हा साइन केलेल्या प्रती नाकारण्यासाठी बनवलेले आहे, आणि कोणताही नो-रूट क्लोनर हे पार करू शकत नाही.</string>
+    <string name="start_cause_missing">ॲपला लागणारे काहीतरी नाही, जसे की Google Play services किंवा त्याला अपेक्षित असलेली लायब्ररी.</string>
+    <string name="start_cause_permission">सुरू होण्यासाठी ॲपला लागणारी परवानगी नाकारली गेली.</string>
+    <string name="start_cause_fine">ते सुरू झाले आणि चालत राहिले.</string>
+    <string name="start_cause_unknown">ते बंद झाले, पण लॉगमध्ये कारण स्पष्ट लिहिलेले नाही.</string>
+    <string name="start_no_launcher">या क्लोनला उघडण्यासाठी स्क्रीन नाही, म्हणून त्याची चाचणी-सुरुवात करता येत नाही.</string>
+    <string name="start_check_failed">तपासणी चालवता आली नाही: %1$s</string>
+    <string name="start_evidence">लॉगची ओळ: %1$s</string>
+    <string name="start_show_log">लॉग दाखवा</string>
+    <string name="start_hide_log">लॉग लपवा</string>
+    <string name="start_copy_log">लॉग कॉपी करा</string>
+    <string name="start_needs_shizuku">ही तपासणी ॲप सुरू करून त्याचा लॉग वाचते, यासाठी Shizuku लागते. त्याऐवजी ॲपच्या स्कॅनचा निकाल हा आहे.</string>
+    <string name="start_no_scan_result">स्कॅनला या ॲपमध्ये कोणतेही ज्ञात संरक्षण आढळले नाही.</string>
+    <string name="start_try_space">स्पेसमध्ये करून पाहा</string>
+    <string name="start_try_sandbox">सँडबॉक्स वापरा</string>
+    <string name="test_launch">चाचणी सुरू करा</string>
+    <string name="lab_getting">TwinnDroid Lab मिळवत आहे</string>
+    <string name="lab_downloading">TwinnDroid Lab डाउनलोड होत आहे…</string>
+    <string name="lab_err_install">Android ला Lab इंस्टॉल करता आले नाही.</string>
+    <string name="lab_looking">नवीनतम Lab शोधत आहे…</string>
+    <string name="lab_not_attached">Lab अजून नवीनतम रिलीझसोबत जोडलेले नाही.</string>
+    <string name="lab_err_signer">डाउनलोड Lab च्या कीने साइन केलेले नाही, म्हणून ते इंस्टॉल केले नाही.</string>
+    <string name="lab_err_unreadable">डाउनलोड TwinnDroid Lab म्हणून वाचता आले नाही.</string>
+    <string name="lab_play_protect">Play Protect बहुधा Lab ला असुरक्षित ॲप म्हणेल, कारण ते Android च्या जुन्या आवृत्तीसाठी बनवले आहे. स्वतःमध्ये इतर ॲप्स चालवण्यासाठी Lab ला असेच असावे लागते. इंस्टॉल करण्यासाठी आधी अधिक तपशील आणि मग तरीही इंस्टॉल करा वर टॅप करा.</string>
+    <string name="hints_got_it">समजले</string>
+    <string name="hints_skip">सूचना वगळा</string>
+    <string name="hints_more_title">याबद्दल अधिक</string>
+    <string name="hints_skipped">सूचना बंद आहेत. त्या पुन्हा सेटिंग्ज → मदत आणि अभिप्राय मध्ये चालू करा.</string>
+    <string name="hints_show_again">सूचना पुन्हा दाखवा</string>
+    <string name="hints_back_on">सूचना पुन्हा चालू झाल्या आहेत. प्रत्येक स्क्रीन उघडताना त्या दिसतील.</string>
+    <string name="hint_home_list_title">तुमचे क्लोन</string>
+    <string name="hint_home_list_body">तुम्ही बनवलेला प्रत्येक क्लोन इथे दिसतो.</string>
+    <string name="hint_home_list_more">क्लोन म्हणजे स्वतःचे पॅकेज नाव असलेली ॲपची प्रत, त्यामुळे ती मूळ ॲपच्या शेजारी इंस्टॉल होते. तुम्हाला हवे तितके बनवता येतात, प्रत्येकाला स्वतःचे नाव आणि आयकॉन असते.</string>
+    <string name="hint_home_menu_title">क्लोन मेनू</string>
+    <string name="hint_home_menu_body">या मेनूमधून क्लोन एडिट करा, पुन्हा बनवा किंवा काढा.</string>
+    <string name="hint_home_menu_more">पुन्हा बनवा नवीन प्रत तयार करते, मूळ ॲप अपडेट झाल्यावर तुम्हाला हेच हवे असते. यादीतून काढा फक्त इथे क्लोन विसरते; ते अनइंस्टॉल करणे वेगळा पर्याय आहे.</string>
+    <string name="hint_new_pick_title">ॲप निवडा</string>
+    <string name="hint_new_pick_body">क्लोन बनवण्यासाठी ॲपवर टॅप करा.</string>
+    <string name="hint_new_pick_more">तुम्ही या फोनवर इंस्टॉल केलेल्या ॲपचा क्लोन बनवू शकता, किंवा वरच्या बटणाने APK फाइलपासून सुरुवात करू शकता. बनण्यापूर्वी नाव आणि आयकॉन बदलता येतात.</string>
+    <string name="hint_editor_tamper_title">क्लोन ओळख</string>
+    <string name="hint_editor_tamper_body">हे ॲप क्लोन असल्याचे ओळखून चालण्यास नकार देऊ शकते.</string>
+    <string name="hint_editor_tamper_more">बँकिंग ॲप्स आणि काही गेम्स त्यात बदल झाला आहे का ते तपासतात. क्लोन म्हणून चालले नाही, तर त्याऐवजी मूळ ॲप सँडबॉक्समध्ये किंवा स्पेसमध्ये जोडा, किंवा TwinnDroid Lab मध्ये वापरून पहा.</string>
+    <string name="hint_editor_build_title">क्लोन बनवा</string>
+    <string name="hint_editor_build_body">हे तुमचा क्लोन बनवते आणि इंस्टॉल करते.</string>
+    <string name="hint_editor_build_more">ॲपला नवीन पॅकेज नाव आणि सिग्नेचर मिळते, त्यामुळे ते मूळ ॲपला हात लावत नाही. तुम्ही कधीही परत येऊन गोष्टी बदलू शकता, मग पुन्हा बनवू शकता.</string>
+    <string name="hint_sandbox_add_title">ॲप जोडा</string>
+    <string name="hint_sandbox_add_body">सँडबॉक्समध्ये एखादे ॲप, APK किंवा काही फाइल्स ठेवा.</string>
+    <string name="hint_sandbox_add_more">सँडबॉक्स ॲप्स न बदलता Android च्या वर्क प्रोफाइलमध्ये चालवते, फोनच्या बाकी भागापासून वेगळे ठेवून. काहीही बदलले जात नसल्याने क्लोनला नकार देणारे ॲप्स इथे सहसा चालतात.</string>
+    <string name="hint_sandbox_rules_title">सँडबॉक्स नियम</string>
+    <string name="hint_sandbox_rules_body">सँडबॉक्स ॲप्सना काय करू देईल ते निवडा.</string>
+    <string name="hint_sandbox_rules_more">नियम ठरवतात की सँडबॉक्स आणि फोनच्या बाकी भागामध्ये काय जाऊ-येऊ शकते. तुम्हाला महत्त्वाचे वाटणारे ॲप्स जोडण्यापूर्वी ते पाहून घ्या.</string>
+    <string name="hint_sandbox_spaces_title">स्पेस</string>
+    <string name="hint_sandbox_spaces_body">स्पेस मूळ ॲपच्या आणखी प्रती चालवतात.</string>
+    <string name="hint_sandbox_spaces_more">प्रत्येक स्पेस हा Android च्या स्वतःच्या क्लोन प्रोफाइलपैकी एक आहे, ज्यात स्वतःचे ॲप्स आणि डेटा असतो. ॲप्स न बदलता जातात, त्यामुळे तुम्ही तेच ॲप वेगवेगळ्या खात्यांनी अनेकदा चालवू शकता. स्पेस बनवण्यासाठी Shizuku लागते.</string>
+    <string name="hint_extract_main_title">APK काढा</string>
+    <string name="hint_extract_main_body">ॲपची APK फाइल सेव्ह करण्यासाठी त्यावर टॅप करा.</string>
+    <string name="hint_extract_main_more">काढा इंस्टॉल केलेले ॲप फाइल म्हणून कॉपी करते, जी तुम्ही ठेवू शकता, शेअर करू शकता किंवा नंतर क्लोन करू शकता.</string>
+    <string name="hint_settings_appearance_title">रूप आणि अनुभव</string>
+    <string name="hint_settings_appearance_body">थीम आणि बॅकड्रॉप इथे बदला.</string>
+    <string name="hint_settings_appearance_more">रंग, बॅकग्राउंड, हेडर, ग्लास कार्ड्स आणि आणखी बरेच काही निवडा. तुम्ही स्वतःच्या थीम्सही सेव्ह करू शकता.</string>
+    <string name="hint_settings_help_title">मदत आणि अभिप्राय</string>
+    <string name="hint_settings_help_body">बग सापडला? इथून कळवता येतो.</string>
+    <string name="hint_settings_help_more">समस्या कळवा हे GitHub वर जाणारा एक छोटा फॉर्म उघडते. तुम्ही सूचना वगळल्या आणि परत हव्या असतील, तर सूचना पुन्हा दाखवा हेही इथेच आहे.</string>
+    <string name="hint_settings_whats_new_title">नवीन काय आहे</string>
+    <string name="hint_settings_whats_new_body">या आवृत्तीत काय बदलले ते पहा.</string>
+    <string name="hint_settings_whats_new_more">तुमच्या आवृत्तीत काय नवीन, बदललेले, दुरुस्त केलेले किंवा काढलेले आहे त्याची यादी हे देते. अपडेट्सनंतरही ते इथेच राहते.</string>
+    <string name="hint_appearance_intro_title">सुरुवातीचे ॲनिमेशन</string>
+    <string name="hint_appearance_intro_body">ॲप कसे उघडावे ते निवडा.</string>
+    <string name="hint_appearance_intro_more">ॲप सुरू होताना तुमच्या थीमच्या रंगांत एक छोटा इंट्रो चालतो. बंद, जलद किंवा डीफॉल्ट निवडा.</string>
+    <string name="opening_animation">सुरुवातीचे ॲनिमेशन</string>
+    <string name="opening_animation_desc">ॲप उघडताना तुमच्या थीमच्या रंगांत एक छोटा इंट्रो. वगळण्यासाठी त्यावर टॅप करा.</string>
+    <string name="opening_off">बंद</string>
+    <string name="opening_fast">जलद</string>
+    <string name="opening_default">डीफॉल्ट</string>
+    <string name="whats_new_see">नवीन काय आहे ते पहा</string>
+    <string name="whats_new_hide">नवीन काय आहे ते लपवा</string>
+    <string name="whats_new_title">%1$s मध्ये नवीन काय आहे</string>
+    <string name="whats_new_new">नवीन</string>
+    <string name="whats_new_changed_h">बदललेले</string>
+    <string name="whats_new_fixed_h">दुरुस्त केलेले</string>
+    <string name="whats_new_removed_h">काढलेले</string>
+    <string name="whats_new_full">संपूर्ण चेंजलॉग</string>
+    <string-array name="whats_new_added">
+        <item>स्पेस: परवानगी देणाऱ्या फोनवर सँडबॉक्स टॅब अतिरिक्त स्पेस बनवू शकतो. ॲप्स न बदलता स्वतःच्या डेटासह जातात, त्यामुळे क्लोनला नकार देणारे ॲप्सही एकापेक्षा जास्त वेळा चालू शकतात.</item>
+        <item>स्पेसमधील ॲप्ससाठी शॉर्टकट: ॲपच्या मेनूमधून जोडा, किंवा तुमच्या लाँचरमध्ये सँडबॉक्स ॲप खाली.</item>
+        <item>स्पेससाठी आणखी: एडिटरमधून मूळ ॲप एखाद्या स्पेसमध्ये इंस्टॉल करा, आणि एखादी स्पेस रीस्टार्ट होईपर्यंत थांबवा.</item>
+        <item>समस्या कळवा: सेटिंग्ज → मदत आणि अभिप्राय तुमचे ॲप, आवृत्ती आणि फोन आधीच भरलेला GitHub फॉर्म उघडते. तुम्ही GitHub वर सबमिट करेपर्यंत काहीही पाठवले जात नाही.</item>
+        <item>ॲपमधील अपडेट्स: डीफॉल्टने बंद. सेटिंग्ज → अपडेट मध्ये चालू करा, मग TwinnDroid अधिकृत अपडेट डाउनलोड करते, ते माझ्या कीने साइन केलेले आहे का ते तपासते, आणि मग Android तुम्हाला विचारते.</item>
+        <item>ॲपमध्ये Lab मिळवा: ॲपमधील अपडेट्सचाच स्विच वापरते, आणि Android चा इंस्टॉलर उघडण्यापूर्वी Lab ची स्वतःची की तपासते.</item>
+        <item>सुरू का होत नाही? हे क्लोनच्या मेनूमध्ये आहे, आणि बिल्डनंतर चाचणी सुरू करा वर. ते क्लोन काही सेकंद चालवते आणि तो का बंद झाला ते सोप्या शब्दांत सांगते.</item>
+        <item>TwinnDroid Lab: एक प्रायोगिक सोबती ॲप आणि वेगळे डाउनलोड, ज्यात Lab मध्ये उघडा लिंक आहे.</item>
+        <item>पहिल्यांदाच्या सूचना: नवीन इंस्टॉलवर प्रत्येक स्क्रीनवर एकदा दिसतात. कधीही वगळा, आणि सेटिंग्ज → मदत आणि अभिप्राय → सूचना पुन्हा दाखवा मधून परत आणा.</item>
+        <item>सुरुवातीचे ॲनिमेशन: तुमच्या थीमच्या रंगांत एक छोटा इंट्रो. स्वरूप मध्ये किंवा मुख्य सेटिंग्ज स्क्रीनवर बंद, जलद किंवा डीफॉल्ट निवडा.</item>
+        <item>नवीन काय आहे: ही यादी, इथेच सेटिंग्जमध्ये.</item>
+    </string-array>
+    <string-array name="whats_new_changed">
+        <item>बॅकअप: स्पेस आता तुमच्या बॅकअपमध्ये आहेत, आणि रिस्टोअर करताना ते पुन्हा बनवण्याचा पर्याय मिळतो. त्यांचा डेटा आणि लॉगिन बॅकअपमध्ये नाहीत, त्यामुळे ते नव्याने सुरू होतात.</item>
+    </string-array>
+    <string-array name="whats_new_fixed">
+        <item>Shizuku इंस्टॉल आता टाइमआउट होत नाहीत.</item>
+        <item>विशेष प्रवेश आता Android 8 आणि 9 वर बरोबर दिसतो.</item>
+    </string-array>
+    <string-array name="whats_new_removed"/>
 </resources>
