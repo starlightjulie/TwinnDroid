@@ -13,7 +13,8 @@ import java.io.InputStream
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicInteger
 
-data class InstallResult(val success: Boolean, val message: String)
+/** [cancelled] is true when the user backed out of Android's prompt (a quiet outcome, not an error). */
+data class InstallResult(val success: Boolean, val message: String, val cancelled: Boolean = false)
 
 /** One APK of an install, read from wherever it lives. A negative [size] means unknown. */
 class InstallPart(val name: String, val size: Long, val open: () -> InputStream)

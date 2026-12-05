@@ -22,7 +22,10 @@ class InstallReceiver : BroadcastReceiver() {
                 }
             }
             PackageInstaller.STATUS_SUCCESS -> complete(sessionId, InstallResult(true, "Installed"))
-            else -> complete(sessionId, InstallResult(false, explain(status, message)))
+            else -> complete(
+                sessionId,
+                InstallResult(false, explain(status, message), cancelled = status == PackageInstaller.STATUS_FAILURE_ABORTED),
+            )
         }
     }
 
