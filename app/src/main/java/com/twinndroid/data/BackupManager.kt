@@ -3,6 +3,10 @@ package com.twinndroid.data
 import android.content.Context
 import androidx.core.content.edit
 import com.twinndroid.engine.SigningKeys
+import com.twinndroid.spaces.SpacePlan
+import com.twinndroid.spaces.Spaces
+import com.twinndroid.spaces.SpacesBackup
+import com.twinndroid.ui.hints.HintPrefs
 import com.twinndroid.ui.theme.ThemeRepository
 import java.io.File
 import java.io.InputStream
@@ -22,6 +26,7 @@ object BackupManager {
     private val FILES = listOf("clones.json", "signing.p12")
     private val DIRS = listOf("sources", "icons", "keys")
     private val PREFS = listOf("settings", "theme")
+    private const val SPACES = "spaces.json"
 
     fun export(context: Context, out: OutputStream) {
         SigningKeys.get(context) // make sure a key exists before backing it up
@@ -35,6 +40,12 @@ object BackupManager {
             for (dir in DIRS) {
                 val base = File(root, dir)
                 base.walkTopDown().filter { it.isFile }.forEach { add(zip, it, "$dir/" + it.relativeTo(base).invariantSeparatorsPath) }
+            }
+            // Names and app lists only. Spaces are Android users, so they can't be restored as files.
+            runCatching { SpacesBackup.encode(Spaces.all(context)) }.getOrNull()?.let {
+                zip.putNextEntry(ZipEntry(SPACES))
+                zip.write(it.toByteArray())
+                zip.closeEntry()
             }
             for (pref in PREFS) {
                 val map = context.getSharedPreferences(pref, Context.MODE_PRIVATE).all
@@ -104,11 +115,29 @@ object BackupManager {
                 }
             }
         }
+        // Kept aside until the user decides whether to recreate them. Dropped if this backup has none.
+        val pending = pendingSpaces(context).apply { delete() }
+        File(staging, SPACES).takeIf { it.isFile }?.copyTo(pending, overwrite = true)
         staging.deleteRecursively()
 
         CloneRepository.get(context).reload()
         SigningKeys.invalidate()
         ThemeRepository.get(context).reload()
+        // Someone restoring a backup already knows the app: no first-time hints.
+        HintPrefs(context).apply {
+            skipAll()
+            decided = true
+        }
         // A restored app-icon choice is applied by MainActivity.onStop (AppIcons.applyPending).
+    }
+
+    private fun pendingSpaces(context: Context) = File(context.cacheDir, "restored-spaces.json")
+
+    /** The spaces the last restored backup listed, for the "Recreate" prompt. Empty if there were none. */
+    fun restoredSpaces(context: Context): List<SpacePlan> =
+        pendingSpaces(context).takeIf { it.isFile }?.let { SpacesBackup.decode(it.readText()) }.orEmpty()
+
+    fun clearRestoredSpaces(context: Context) {
+        pendingSpaces(context).delete()
     }
 }

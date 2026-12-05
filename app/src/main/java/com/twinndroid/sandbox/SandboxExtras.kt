@@ -27,6 +27,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.content.pm.ShortcutInfoCompat
 import androidx.core.content.pm.ShortcutManagerCompat
 import androidx.core.graphics.drawable.IconCompat
+import androidx.core.graphics.drawable.toBitmap
 import androidx.lifecycle.lifecycleScope
 import com.twinndroid.R
 import kotlinx.coroutines.launch
@@ -95,6 +96,8 @@ class SandboxFreezeService : Service() {
 /** Home-screen shortcuts that work on frozen apps, because they go through the bridge. */
 object SandboxShortcuts {
     const val EXTRA_KEY = "com.twinndroid.extra.SHORTCUT_KEY"
+    const val EXTRA_SPACE = "com.twinndroid.extra.SPACE"
+    const val EXTRA_ACTIVITY = "com.twinndroid.extra.ACTIVITY"
 
     /** A random key made once per install. Shortcuts carry it so only they can open sandbox apps through [SandboxAppPicker]. */
     fun key(context: Context): String {
@@ -120,6 +123,35 @@ object SandboxShortcuts {
 
     fun pinLaunch(context: Context, app: SandboxApp): Boolean =
         ShortcutManagerCompat.requestPinShortcut(context, info(context, app), null)
+
+    private fun spaceIntent(context: Context, space: com.twinndroid.spaces.Space, app: com.twinndroid.spaces.SpaceApp) =
+        Intent(context, SandboxAppPicker::class.java)
+            .setAction(Intent.ACTION_VIEW)
+            .putExtra(EXTRA_SPACE, space.userId)
+            .putExtra(Sandbox.ARG_PACKAGE, app.activity.packageName)
+            .putExtra(EXTRA_ACTIVITY, app.activity.className)
+            .putExtra(EXTRA_KEY, key(context))
+
+    private fun spaceInfo(context: Context, space: com.twinndroid.spaces.Space, app: com.twinndroid.spaces.SpaceApp): ShortcutInfoCompat {
+        val icon = runCatching { app.info.getBadgedIcon(0).toBitmap(192, 192) }.getOrNull()
+        return ShortcutInfoCompat.Builder(context, "space-${space.userId}-${app.packageName}")
+            .setShortLabel(app.label)
+            .setLongLabel("${app.label} (${space.name})")
+            .setIcon(icon?.let(IconCompat::createWithBitmap) ?: IconCompat.createWithResource(context, R.mipmap.ic_launcher))
+            .setIntent(spaceIntent(context, space, app))
+            .build()
+    }
+
+    fun pinSpaceLaunch(context: Context, space: com.twinndroid.spaces.Space, app: com.twinndroid.spaces.SpaceApp): Boolean =
+        ShortcutManagerCompat.requestPinShortcut(context, spaceInfo(context, space, app), null)
+
+    @Suppress("DEPRECATION")
+    fun spaceResultIntent(context: Context, space: com.twinndroid.spaces.Space, app: com.twinndroid.spaces.SpaceApp): Intent {
+        val result = ShortcutManagerCompat.createShortcutResultIntent(context, spaceInfo(context, space, app))
+        result.putExtra(Intent.EXTRA_SHORTCUT_INTENT, spaceIntent(context, space, app))
+        result.putExtra(Intent.EXTRA_SHORTCUT_NAME, app.label)
+        return result
+    }
 
     /** The answer to a launcher's or shortcut app's "create shortcut" request. */
     @Suppress("DEPRECATION")

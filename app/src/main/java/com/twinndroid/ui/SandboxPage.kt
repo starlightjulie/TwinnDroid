@@ -75,6 +75,10 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.twinndroid.R
 import com.twinndroid.sandbox.Sandbox
 import com.twinndroid.sandbox.SandboxStatus
+import com.twinndroid.ui.hints.HintCatalog
+import com.twinndroid.ui.hints.HintIds
+import com.twinndroid.ui.hints.ScreenHints
+import com.twinndroid.ui.hints.hintTarget
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.ui.draw.clip
@@ -83,9 +87,12 @@ import androidx.compose.ui.draw.clip
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SandboxPage(main: MainViewModel, vm: SandboxViewModel, active: Boolean) {
+    val spaces: SpacesViewModel = androidx.lifecycle.viewmodel.compose.viewModel()
+    ScreenHints(HintCatalog.sandbox, active = active && !main.peek)
     LifecycleResumeEffect(Unit) {
         vm.onScreenChanged(true)
         vm.refreshStatus()
+        spaces.refresh()
         onPauseOrDispose { vm.onScreenChanged(false) }
     }
     // The pager keeps this page alive next door, and each bridge call briefly takes focus.
@@ -105,6 +112,10 @@ fun SandboxPage(main: MainViewModel, vm: SandboxViewModel, active: Boolean) {
     var adding by remember { mutableStateOf(false) }
     var showRules by remember { mutableStateOf(false) }
     var confirmDelete by remember { mutableStateOf(false) }
+    var newSpace by remember { mutableStateOf(false) }
+    var renameSpace by remember { mutableStateOf(false) }
+    var deleteSpace by remember { mutableStateOf(false) }
+    var addToSpace by remember { mutableStateOf(false) }
 
     // Padding the list instead of its first item keeps rows from scrolling up under the status bar.
     LazyColumn(
@@ -122,64 +133,103 @@ fun SandboxPage(main: MainViewModel, vm: SandboxViewModel, active: Boolean) {
                 )
             }
         }
-        when {
-            vm.finishing -> item(key = "finishing") { Centered { CircularProgressIndicator() } }
-            vm.status == SandboxStatus.READY -> {
-                item(key = "devnote") { DeveloperOptionsNote(active) }
-                // Adding and moving files live in one sheet and the rules in another, so the app list comes first.
-                item(key = "actions") {
-                    ButtonRow(Modifier.padding(horizontal = 16.dp)) {
-                        val grow = Modifier.weight(1f)
-                        FilledTonalButton(onClick = { adding = true }, modifier = grow, contentPadding = TightButtonPadding) {
-                            Icon(Icons.Rounded.Add, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.sandbox_add))
+        item(key = "space-chips") {
+            Box(Modifier.hintTarget(HintIds.SANDBOX_SPACES)) { SpaceChips(spaces, onNew = { newSpace = true }) }
+        }
+        if (spaces.selected != null) {
+            spaceItems(spaces, onAdd = { addToSpace = true }, onRename = { renameSpace = true }, onDelete = { deleteSpace = true })
+        } else {
+            when {
+                vm.finishing -> item(key = "finishing") { Centered { CircularProgressIndicator() } }
+                vm.status == SandboxStatus.READY -> {
+                    item(key = "devnote") { DeveloperOptionsNote(active) }
+                    // Adding and moving files live in one sheet and the rules in another, so the app list comes first.
+                    item(key = "actions") {
+                        ButtonRow(Modifier.padding(horizontal = 16.dp)) {
+                            val grow = Modifier.weight(1f)
+                            FilledTonalButton(onClick = { adding = true }, modifier = grow.hintTarget(HintIds.SANDBOX_ADD), contentPadding = TightButtonPadding) {
+                                Icon(Icons.Rounded.Add, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.sandbox_add))
+                            }
+                            OutlinedButton(onClick = { showRules = true }, modifier = grow.hintTarget(HintIds.SANDBOX_RULES), contentPadding = TightButtonPadding) {
+                                Icon(Icons.Rounded.Tune, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.sandbox_rules))
+                            }
                         }
-                        OutlinedButton(onClick = { showRules = true }, modifier = grow, contentPadding = TightButtonPadding) {
-                            Icon(Icons.Rounded.Tune, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.sandbox_rules))
+                    }
+                    item(key = "filters") {
+                        Row(
+                            Modifier.fillMaxWidth().padding(horizontal = 16.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            FilterChip(selected = vm.showSystem, onClick = vm::toggleSystem, label = { Text(stringResource(R.string.show_system_apps)) })
+                            Spacer(Modifier.weight(1f))
+                            IconButton(onClick = { vm.addFreezeAllShortcut() }) { Icon(Icons.Rounded.AddHome, stringResource(R.string.sandbox_freeze_shortcut)) }
+                            IconButton(onClick = { vm.freezeAll() }) { Icon(Icons.Rounded.AcUnit, stringResource(R.string.sandbox_freeze_all)) }
+                            IconButton(onClick = { vm.reload() }) { Icon(Icons.Rounded.Refresh, stringResource(R.string.sandbox_refresh)) }
+                        }
+                    }
+                    val apps = vm.apps
+                    when {
+                        apps == null -> item(key = "loading") { Centered { CircularProgressIndicator() } }
+                        apps.isEmpty() -> item(key = "empty") { Hinted(stringResource(R.string.sandbox_empty)) }
+                        else -> items(apps, key = { it.app.packageName }) { SandboxAppCard(vm, it) }
+                    }
+                }
+                vm.status == SandboxStatus.AVAILABLE -> item(key = "setup") {
+                    InfoCard(stringResource(R.string.sandbox_setup_title), stringResource(R.string.sandbox_setup_desc)) {
+                        Button(onClick = { setup.launch(Sandbox.setupIntent(main.getApplication())) }) {
+                            Text(stringResource(R.string.sandbox_setup_button))
                         }
                     }
                 }
-                item(key = "filters") {
-                    Row(
-                        Modifier.fillMaxWidth().padding(horizontal = 16.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    ) {
-                        FilterChip(selected = vm.showSystem, onClick = vm::toggleSystem, label = { Text(stringResource(R.string.show_system_apps)) })
-                        Spacer(Modifier.weight(1f))
-                        IconButton(onClick = { vm.addFreezeAllShortcut() }) { Icon(Icons.Rounded.AddHome, stringResource(R.string.sandbox_freeze_shortcut)) }
-                        IconButton(onClick = { vm.freezeAll() }) { Icon(Icons.Rounded.AcUnit, stringResource(R.string.sandbox_freeze_all)) }
-                        IconButton(onClick = { vm.reload() }) { Icon(Icons.Rounded.Refresh, stringResource(R.string.sandbox_refresh)) }
+                vm.status == SandboxStatus.OTHER_OWNER -> item(key = "taken") {
+                    InfoCard(stringResource(R.string.sandbox_taken_title), stringResource(R.string.sandbox_taken_desc)) {}
+                }
+                vm.status == SandboxStatus.PAUSED -> item(key = "paused") {
+                    InfoCard(stringResource(R.string.sandbox_paused_title), stringResource(R.string.sandbox_paused_desc)) {
+                        OutlinedButton(onClick = vm::refreshStatus) { Text(stringResource(R.string.sandbox_refresh)) }
                     }
                 }
-                val apps = vm.apps
-                when {
-                    apps == null -> item(key = "loading") { Centered { CircularProgressIndicator() } }
-                    apps.isEmpty() -> item(key = "empty") { Hinted(stringResource(R.string.sandbox_empty)) }
-                    else -> items(apps, key = { it.app.packageName }) { SandboxAppCard(vm, it) }
+                else -> item(key = "unsupported") {
+                    InfoCard(stringResource(R.string.sandbox_unsupported_title), stringResource(R.string.sandbox_unsupported_desc)) {}
                 }
-            }
-            vm.status == SandboxStatus.AVAILABLE -> item(key = "setup") {
-                InfoCard(stringResource(R.string.sandbox_setup_title), stringResource(R.string.sandbox_setup_desc)) {
-                    Button(onClick = { setup.launch(Sandbox.setupIntent(main.getApplication())) }) {
-                        Text(stringResource(R.string.sandbox_setup_button))
-                    }
-                }
-            }
-            vm.status == SandboxStatus.OTHER_OWNER -> item(key = "taken") {
-                InfoCard(stringResource(R.string.sandbox_taken_title), stringResource(R.string.sandbox_taken_desc)) {}
-            }
-            vm.status == SandboxStatus.PAUSED -> item(key = "paused") {
-                InfoCard(stringResource(R.string.sandbox_paused_title), stringResource(R.string.sandbox_paused_desc)) {
-                    OutlinedButton(onClick = vm::refreshStatus) { Text(stringResource(R.string.sandbox_refresh)) }
-                }
-            }
-            else -> item(key = "unsupported") {
-                InfoCard(stringResource(R.string.sandbox_unsupported_title), stringResource(R.string.sandbox_unsupported_desc)) {}
             }
         }
     }
 
-    if (vm.busy) {
+    if (newSpace) {
+        SpaceNameDialog(
+            stringResource(R.string.spaces_new),
+            stringResource(R.string.spaces_default_name, spaces.nextNumber()),
+            stringResource(R.string.spaces_create),
+            onDismiss = { newSpace = false },
+        ) { newSpace = false; spaces.create(it) }
+    }
+    if (renameSpace) {
+        spaces.current?.let { space ->
+            SpaceNameDialog(stringResource(R.string.spaces_rename), space.name, stringResource(R.string.save), onDismiss = { renameSpace = false }) {
+                renameSpace = false; spaces.rename(it)
+            }
+        }
+    }
+    if (deleteSpace) {
+        spaces.current?.let { space ->
+            SpaceDeleteDialog(space.name, onDismiss = { deleteSpace = false }) { deleteSpace = false; spaces.delete() }
+        }
+    }
+    if (addToSpace) {
+        AddAppSheet(main, hint = stringResource(R.string.spaces_add_hint), onDismiss = { addToSpace = false }) {
+            addToSpace = false; spaces.add(it.packageName)
+        }
+    }
+    spaces.message?.let { text ->
+        AlertDialog(
+            onDismissRequest = { spaces.message = null },
+            confirmButton = { TextButton(onClick = { spaces.message = null }) { Text(stringResource(R.string.ok)) } },
+            text = { Text(text) },
+        )
+    }
+    if (vm.busy || spaces.busy) {
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
     }
     if (picking) {
@@ -483,7 +533,7 @@ private fun permissionGroupLabel(group: String): Int = when (group) {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun AddAppSheet(main: MainViewModel, onDismiss: () -> Unit, onPick: (AppEntry) -> Unit) {
+private fun AddAppSheet(main: MainViewModel, hint: String = stringResource(R.string.sandbox_add_hint), onDismiss: () -> Unit, onPick: (AppEntry) -> Unit) {
     LaunchedEffect(Unit) { main.loadApps() }
     var showSystem by remember { mutableStateOf(false) }
     val apps = main.apps
@@ -491,7 +541,7 @@ private fun AddAppSheet(main: MainViewModel, onDismiss: () -> Unit, onPick: (App
         Column(Modifier.padding(horizontal = 16.dp)) {
             Text(stringResource(R.string.sandbox_add_app), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(horizontal = 8.dp))
             Text(
-                stringResource(R.string.sandbox_add_hint),
+                hint,
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
@@ -507,7 +557,7 @@ private fun AddAppSheet(main: MainViewModel, onDismiss: () -> Unit, onPick: (App
             Centered { CircularProgressIndicator() }
         } else {
             LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-                items(apps.filter { showSystem || !it.isSystem }, key = { it.packageName }) { app ->
+                items(apps.filter { (showSystem || !it.isSystem) && it.packageName != main.getApplication<android.app.Application>().packageName }, key = { it.packageName }) { app ->
                     Row(
                         Modifier.fillMaxWidth().clickable { onPick(app) }.padding(horizontal = 24.dp, vertical = 10.dp),
                         verticalAlignment = Alignment.CenterVertically,
