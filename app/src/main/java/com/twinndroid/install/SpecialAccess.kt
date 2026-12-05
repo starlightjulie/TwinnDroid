@@ -66,7 +66,11 @@ enum class SpecialAccess(
             return entries
                 .filter { Build.VERSION.SDK_INT >= it.minSdk && it.permission in requested }
                 .map { access ->
-                    val mode = runCatching { appOps.unsafeCheckOpNoThrow(access.opStr, uid, packageName) }
+                    val mode = runCatching {
+                        // unsafeCheckOpNoThrow only exists from Android 10
+                        if (Build.VERSION.SDK_INT >= 29) appOps.unsafeCheckOpNoThrow(access.opStr, uid, packageName)
+                        else @Suppress("DEPRECATION") appOps.checkOpNoThrow(access.opStr, uid, packageName)
+                    }
                         .getOrDefault(AppOpsManager.MODE_DEFAULT)
                     access to (mode == AppOpsManager.MODE_ALLOWED)
                 }
