@@ -2,6 +2,14 @@
 
 Everything that's changed in TwinnDroid, newest first. You can grab any version's APK from the [Releases](../../releases) page.
 
+## 3.0.1
+
+- **Leaner spaces.** Some phones put a copy of every built-in app into each new space, like YouTube, Camera, Gallery, Contacts and Files. New spaces now get those taken out straight away, and **Remove extra apps** in a space's menu cleans up the ones you already have. Settings, the Play Store, Chrome, the file picker, your keyboard and anything you added yourself stay, and **Add app** brings anything back.
+- **A ping when there's a new version.** If TwinnDroid isn't set to download updates itself, it now sends one notification when a new version is out. Turn off the update check in **Settings → Updates** if you don't want it.
+- Fixed the **Add app** list in the sandbox only scrolling from one part of it.
+- Clone update notifications are translated now.
+- **TwinnDroid Lab 0.1.1:** its always-on notification is called **Lab engine** now instead of BlackBox Core, with Lab's own icon.
+
 ## 3.0.0
 
 - **Spaces.** The Sandbox tab can now make extra spaces on phones that allow it, up to whatever your phone's limit is. A space is one of Android's own clone profiles: apps go in unchanged, keep their real name and signature, and get their own data, so apps that refuse clones can still run more than once. Making spaces and adding apps needs Shizuku. Opening apps and shortcuts doesn't. Photos and media are shared with your personal side.
