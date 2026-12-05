@@ -9,6 +9,7 @@ Everything that's changed in TwinnDroid, newest first. You can grab any version'
 - Fixed the **Add app** list in the sandbox only scrolling from one part of it.
 - Clone update notifications are translated now.
 - **TwinnDroid Lab 0.1.1:** its always-on notification is called **Lab engine** now instead of BlackBox Core, with Lab's own icon.
+- **TwinnDroid Lab 0.1.1 is a lot steadier.** Apps like CoinGecko and Joplin were crashing as soon as they opened on Android 16, and that's fixed. Apps that come from the Play Store in several pieces, like Brave and Chrome, now open instead of showing "Couldn't open". Apps keep working in Lab after they update, and a few newer Android checks no longer crash apps that use them. Chromium browsers (Brave, Chrome, Edge) now start, but they can't show web pages inside Lab yet.
 
 ## 3.0.0
 
