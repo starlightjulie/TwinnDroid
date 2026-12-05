@@ -396,7 +396,7 @@ internal class Scene(
 
     // ---- Lava lamp: wax blobs that rise, sink, stretch and merge (metaballs on Android 13+) ----
     fun lava() {
-        val n = LavaShader.BLOBS
+        val n = LAVA_BLOBS
         val bx = b.buf
         for (i in 0 until n) {
             val ph = i * 1.91f

@@ -5,6 +5,17 @@
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
 
+    <!-- MainActivity's system splash. Light: the default theme's real page colour, colorScheme.background
+         for the "twinn" preset (its #FCF8FF dimmed by Palette.toColorScheme), so the intro takes over seamlessly.
+         IntroRuleTest checks the two match. The droid sits on a violet disc here, because its white half would
+         vanish on the light page; only the IconBackground parent applies that disc (and its pre-31 compat drawable). -->
+    <style name="Theme.TwinnDroid.Starting" parent="Theme.SplashScreen.IconBackground">
+        <item name="windowSplashScreenBackground">#FFEBE9F2</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/twinn_violet</item>
+        <item name="postSplashScreenTheme">@style/Theme.TwinnDroid</item>
+    </style>
+
     <!-- For the sandbox's background helpers, which must never draw anything -->
     <style name="Theme.TwinnDroid.Invisible" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowBackground">@android:color/transparent</item>

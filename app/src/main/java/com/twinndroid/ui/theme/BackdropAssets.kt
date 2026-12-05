@@ -113,18 +113,21 @@ internal object Snowflakes {
     }
 }
 
+/** How many wax blobs the lava lamp has. Outside [LavaShader] so reading it needs no API level. */
+internal const val LAVA_BLOBS = 7
+
 /** Metaball shader for the lava lamp: blobs sum into a field; above 1 is wax, so close blobs merge. */
 @RequiresApi(33)
 internal class LavaShader {
     private val shader = RuntimeShader(
         """
-        uniform float4 blobs[$BLOBS];
-        uniform float4 tints[$BLOBS];
+        uniform float4 blobs[$LAVA_BLOBS];
+        uniform float4 tints[$LAVA_BLOBS];
         uniform float strength;
         half4 main(float2 pos) {
             float field = 0.0;
             float3 acc = float3(0.0);
-            for (int i = 0; i < $BLOBS; i++) {
+            for (int i = 0; i < $LAVA_BLOBS; i++) {
                 float2 d = pos - blobs[i].xy;
                 d.y = d.y / blobs[i].w;
                 float v = (blobs[i].z * blobs[i].z) / max(dot(d, d), 1.0);
@@ -142,20 +145,16 @@ internal class LavaShader {
         """.trimIndent(),
     )
     private val brush = ShaderBrush(shader)
-    private val tints = FloatArray(BLOBS * 4)
+    private val tints = FloatArray(LAVA_BLOBS * 4)
 
     fun brush(blobs: FloatArray, colors: BackdropColors, strength: Float): Brush {
-        shader.setFloatUniform("blobs", blobs.copyOf(BLOBS * 4))
-        for (i in 0 until BLOBS) {
+        shader.setFloatUniform("blobs", blobs.copyOf(LAVA_BLOBS * 4))
+        for (i in 0 until LAVA_BLOBS) {
             val c = when (i % 3) { 0 -> colors.c1; 1 -> colors.c2; else -> colors.c3 }
             tints[i * 4] = c.red; tints[i * 4 + 1] = c.green; tints[i * 4 + 2] = c.blue; tints[i * 4 + 3] = 1f
         }
         shader.setFloatUniform("tints", tints)
         shader.setFloatUniform("strength", strength)
         return brush
-    }
-
-    companion object {
-        const val BLOBS = 7
     }
 }

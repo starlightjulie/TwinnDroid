@@ -101,6 +101,8 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-tooling")
 
     implementation("androidx.core:core-ktx:1.17.0")
+    // System splash on every Android version, handed over to the themed opening animation
+    implementation("androidx.core:core-splashscreen:1.0.1")
     // Per-app language picker (works back to Android 8 via AppCompat)
     implementation("androidx.appcompat:appcompat:1.7.1")
     implementation("androidx.activity:activity-compose:1.11.0")

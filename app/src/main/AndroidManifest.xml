@@ -129,6 +129,7 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
+            android:theme="@style/Theme.TwinnDroid.Starting"
             android:windowSoftInputMode="adjustResize" />
 
         <!-- Launcher entries: exactly one is enabled at a time (Appearance → App icon). -->

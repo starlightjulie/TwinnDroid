@@ -22,6 +22,10 @@ enum class HeaderStyle(@StringRes val label: Int) {
     NONE(R.string.none),
 }
 
+/** The short intro drawn in the theme's colours when the app is opened from the launcher. */
+@Serializable
+enum class OpeningAnimation { OFF, FAST, DEFAULT }
+
 @Serializable
 enum class BgAnimation(@StringRes val label: Int) {
     SPACE(R.string.bg_space),
@@ -192,6 +196,8 @@ data class ThemeConfig(
     val matchIcon: Boolean = false,
     val header: HeaderSettings = HeaderSettings(),
     val savedThemes: List<SavedTheme> = emptyList(),
+    /** The intro played on a launcher start. Not part of a saved look. */
+    val openingAnimation: OpeningAnimation = OpeningAnimation.DEFAULT,
 ) {
     fun palette(systemDark: Boolean): Palette {
         custom?.let { return it }
@@ -205,7 +211,10 @@ data class ThemeConfig(
     }
 
     /** What a saved theme carries, which is also what decides if one is in use. */
-    fun lookOnly() = copy(presetId = ThemeConfig().presetId, mode = ThemeMode.SYSTEM, matchIcon = false, savedThemes = emptyList())
+    fun lookOnly() = copy(
+        presetId = ThemeConfig().presetId, mode = ThemeMode.SYSTEM, matchIcon = false, savedThemes = emptyList(),
+        openingAnimation = OpeningAnimation.DEFAULT,
+    )
 
     /** Saves this look. [colours] become its own colours, so it stays the same whichever preset is picked later. */
     fun savingTheme(name: String, colours: Palette): ThemeConfig {
@@ -213,7 +222,8 @@ data class ThemeConfig(
         return kept.copy(savedThemes = savedThemes.filterNot { it.name.equals(name, ignoreCase = true) } + SavedTheme(name, kept.lookOnly()))
     }
 
-    fun usingTheme(theme: SavedTheme) = theme.look.copy(presetId = presetId, mode = mode, matchIcon = matchIcon, savedThemes = savedThemes)
+    fun usingTheme(theme: SavedTheme) =
+        theme.look.copy(presetId = presetId, mode = mode, matchIcon = matchIcon, savedThemes = savedThemes, openingAnimation = openingAnimation)
 }
 
 /** The big title card on the Clones tab and the pills around its buttons, title and icon. */
@@ -237,7 +247,6 @@ data class HeaderSettings(
 
 class ThemeRepository private constructor(context: Context) {
     private val prefs = context.getSharedPreferences("theme", Context.MODE_PRIVATE)
-    private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
     private val _config = MutableStateFlow(load())
     val config: StateFlow<ThemeConfig> = _config.asStateFlow()
 
@@ -256,6 +265,9 @@ class ThemeRepository private constructor(context: Context) {
     }
 
     companion object {
+        /** Reads saved configs from any version: unknown keys are skipped and unknown enum values fall back to defaults. */
+        internal val json = Json { ignoreUnknownKeys = true; encodeDefaults = true; coerceInputValues = true }
+
         @Volatile private var instance: ThemeRepository? = null
         fun get(context: Context): ThemeRepository =
             instance ?: synchronized(this) {

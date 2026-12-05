@@ -1,0 +1,9 @@
+<resources>
+    <!-- MainActivity's system splash. Dark: the default theme's colorScheme.background, which for the "twinn"
+         preset is its dark background unchanged. IntroRuleTest checks the two match. No icon disc needed here. -->
+    <style name="Theme.TwinnDroid.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FF0F0D1A</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.TwinnDroid</item>
+    </style>
+</resources>

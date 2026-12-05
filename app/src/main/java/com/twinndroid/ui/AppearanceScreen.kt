@@ -101,11 +101,17 @@ import com.twinndroid.ui.theme.ThemeConfig
 import com.twinndroid.ui.theme.ThemeMode
 import com.twinndroid.ui.theme.ThemePresets
 import com.twinndroid.ui.theme.ThemeRepository
+import com.twinndroid.ui.hints.HintCatalog
+import com.twinndroid.ui.hints.HintIds
+import com.twinndroid.ui.hints.ScreenHints
+import com.twinndroid.ui.hints.hintTarget
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun AppearanceScreen(vm: MainViewModel) {
     val context = LocalContext.current
+    // Its target is the opening animation control, which comes with the intro.
+    ScreenHints(listOf(HintCatalog.appearanceIntro), active = !vm.peek)
     val repo = remember { ThemeRepository.get(context) }
     val cfg by repo.config.collectAsState()
     val systemDark = isSystemInDarkTheme()
@@ -185,6 +191,15 @@ fun AppearanceScreen(vm: MainViewModel) {
             }
 
             Panel(stringResource(R.string.bg_effects)) {
+                Text(stringResource(R.string.opening_animation))
+                Hint(stringResource(R.string.opening_animation_desc))
+                Spacer(Modifier.height(8.dp))
+                OpeningAnimationPicker(
+                    cfg.openingAnimation,
+                    onChange = { v -> repo.update { it.copy(openingAnimation = v) } },
+                    modifier = Modifier.hintTarget(HintIds.APPEARANCE_INTRO),
+                )
+                Spacer(Modifier.height(6.dp))
                 NavRow(
                     bgIcon(cfg.background),
                     stringResource(R.string.bg_animation),
