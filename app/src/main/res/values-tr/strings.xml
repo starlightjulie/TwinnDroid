@@ -444,6 +444,9 @@
     <string name="spaces_pause">Yeniden başlatmaya kadar duraklat</string>
     <string name="spaces_resume">Alanı sürdür</string>
     <string name="spaces_paused">Duraklatıldı</string>
+    <string name="spaces_trim">Fazla uygulamaları kaldır</string>
+    <string name="spaces_trimmed">Bu alandan kaldırılan yerleşik uygulamalar: %1$d. Herhangi birini Uygulama ekle ile geri ekleyebilirsin.</string>
+    <string name="spaces_trim_none">Bu alanda fazla yerleşik uygulama yok.</string>
     <string name="spaces_install_original">Orijinali bir alana kur</string>
     <string name="spaces_install_original_hint">Bu uygulamanın değiştirilmemiş bir kopyasını temiz verilerle bir alana koyar.</string>
     <string name="spaces_pick">Bir alan seç</string>

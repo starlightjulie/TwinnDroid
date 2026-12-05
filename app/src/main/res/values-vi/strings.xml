@@ -442,6 +442,9 @@
     <string name="spaces_pause">Tạm dừng đến khi khởi động lại</string>
     <string name="spaces_resume">Tiếp tục không gian</string>
     <string name="spaces_paused">Đã tạm dừng</string>
+    <string name="spaces_trim">Gỡ ứng dụng thừa</string>
+    <string name="spaces_trimmed">Ứng dụng có sẵn đã gỡ khỏi không gian này: %1$d. Bạn có thể thêm lại bất kỳ ứng dụng nào bằng Thêm ứng dụng.</string>
+    <string name="spaces_trim_none">Không gian này không có ứng dụng có sẵn nào thừa.</string>
     <string name="spaces_install_original">Cài bản gốc vào một không gian</string>
     <string name="spaces_install_original_hint">Đặt một bản sao nguyên vẹn của ứng dụng này vào không gian, với dữ liệu mới.</string>
     <string name="spaces_pick">Chọn một không gian</string>

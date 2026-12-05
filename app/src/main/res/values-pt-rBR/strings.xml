@@ -444,6 +444,9 @@
     <string name="spaces_pause">Pausar até reiniciar</string>
     <string name="spaces_resume">Retomar espaço</string>
     <string name="spaces_paused">Pausado</string>
+    <string name="spaces_trim">Remover apps extras</string>
+    <string name="spaces_trimmed">Apps pré-instalados removidos deste espaço: %1$d. Você pode adicionar qualquer um de volta com Adicionar app.</string>
+    <string name="spaces_trim_none">Este espaço não tem apps pré-instalados extras.</string>
     <string name="spaces_install_original">Instalar o original em um espaço</string>
     <string name="spaces_install_original_hint">Coloca em um espaço uma cópia sem alterações deste app, com dados novos.</string>
     <string name="spaces_pick">Escolha um espaço</string>

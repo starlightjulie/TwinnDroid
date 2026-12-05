@@ -442,6 +442,9 @@
     <string name="spaces_pause">再起動まで一時停止</string>
     <string name="spaces_resume">スペースを再開</string>
     <string name="spaces_paused">一時停止中</string>
+    <string name="spaces_trim">余分なアプリを削除</string>
+    <string name="spaces_trimmed">このスペースから削除したプリインストールアプリ: %1$d 件。アプリを追加でいつでも戻せます。</string>
+    <string name="spaces_trim_none">このスペースに余分なプリインストールアプリはありません。</string>
     <string name="spaces_install_original">元のアプリをスペースにインストール</string>
     <string name="spaces_install_original_hint">このアプリの手を加えていないコピーを、新しいデータでスペースに入れます。</string>
     <string name="spaces_pick">スペースを選択</string>

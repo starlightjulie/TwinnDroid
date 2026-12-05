@@ -442,6 +442,9 @@
     <string name="spaces_pause">Jeda sampai restart</string>
     <string name="spaces_resume">Lanjutkan ruang</string>
     <string name="spaces_paused">Dijeda</string>
+    <string name="spaces_trim">Hapus aplikasi tambahan</string>
+    <string name="spaces_trimmed">Aplikasi bawaan yang dikeluarkan dari ruang ini: %1$d. Tambahkan lagi yang mana pun lewat Tambah aplikasi.</string>
+    <string name="spaces_trim_none">Ruang ini tidak punya aplikasi bawaan tambahan.</string>
     <string name="spaces_install_original">Pasang aplikasi asli ke ruang</string>
     <string name="spaces_install_original_hint">Menaruh salinan aplikasi ini tanpa perubahan di sebuah ruang, dengan data baru.</string>
     <string name="spaces_pick">Pilih ruang</string>

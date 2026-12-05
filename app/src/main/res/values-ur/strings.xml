@@ -444,6 +444,9 @@
     <string name="spaces_pause">ری اسٹارٹ تک روکیں</string>
     <string name="spaces_resume">اسپیس دوبارہ شروع کریں</string>
     <string name="spaces_paused">رکی ہوئی</string>
+    <string name="spaces_trim">اضافی ایپس ہٹائیں</string>
+    <string name="spaces_trimmed">اس اسپیس سے ہٹائی گئی پہلے سے موجود ایپس: %1$d۔ ایپ شامل کریں سے ان میں سے کوئی بھی واپس لا سکتے ہیں۔</string>
+    <string name="spaces_trim_none">اس اسپیس میں کوئی اضافی پہلے سے موجود ایپ نہیں۔</string>
     <string name="spaces_install_original">اصل ایپ کو اسپیس میں انسٹال کریں</string>
     <string name="spaces_install_original_hint">اس ایپ کی بغیر تبدیلی والی کاپی نئے ڈیٹا کے ساتھ ایک اسپیس میں رکھتا ہے۔</string>
     <string name="spaces_pick">ایک اسپیس چنیں</string>

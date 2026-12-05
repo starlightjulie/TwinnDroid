@@ -444,6 +444,9 @@
     <string name="spaces_pause">रीस्टार्ट तक रोकें</string>
     <string name="spaces_resume">स्पेस फिर चालू करें</string>
     <string name="spaces_paused">रुका हुआ</string>
+    <string name="spaces_trim">अतिरिक्त ऐप हटाएँ</string>
+    <string name="spaces_trimmed">इस स्पेस से हटाए गए पहले से मौजूद ऐप: %1$d। ऐप जोड़ें से इनमें से कोई भी वापस जोड़ सकते हैं।</string>
+    <string name="spaces_trim_none">इस स्पेस में कोई अतिरिक्त पहले से मौजूद ऐप नहीं है।</string>
     <string name="spaces_install_original">मूल ऐप को स्पेस में इंस्टॉल करें</string>
     <string name="spaces_install_original_hint">इस ऐप की बिना बदली कॉपी नए डेटा के साथ एक स्पेस में रखता है।</string>
     <string name="spaces_pick">एक स्पेस चुनें</string>

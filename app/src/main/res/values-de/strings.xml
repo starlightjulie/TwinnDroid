@@ -444,6 +444,9 @@
     <string name="spaces_pause">Bis zum Neustart pausieren</string>
     <string name="spaces_resume">Bereich fortsetzen</string>
     <string name="spaces_paused">Pausiert</string>
+    <string name="spaces_trim">Zusätzliche Apps entfernen</string>
+    <string name="spaces_trimmed">Aus diesem Bereich entfernte vorinstallierte Apps: %1$d. Mit App hinzufügen kannst du jede davon zurückholen.</string>
+    <string name="spaces_trim_none">Dieser Bereich hat keine zusätzlichen vorinstallierten Apps.</string>
     <string name="spaces_install_original">Original in einem Bereich installieren</string>
     <string name="spaces_install_original_hint">Legt eine unveränderte Kopie dieser App in einem Bereich ab, mit frischen Daten.</string>
     <string name="spaces_pick">Bereich auswählen</string>

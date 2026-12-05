@@ -452,6 +452,9 @@
     <string name="spaces_pause">وقّف مؤقتًا لحد إعادة التشغيل</string>
     <string name="spaces_resume">كمّل المساحة</string>
     <string name="spaces_paused">واقفة مؤقتًا</string>
+    <string name="spaces_trim">شيل التطبيقات الزيادة</string>
+    <string name="spaces_trimmed">التطبيقات المتسطبة اللي اتشالت من المساحة دي: %1$d. تقدر ترجّع أي واحد منها من ضيف تطبيق.</string>
+    <string name="spaces_trim_none">المساحة دي مفيهاش تطبيقات متسطبة زيادة.</string>
     <string name="spaces_install_original">ثبّت الأصلي في مساحة</string>
     <string name="spaces_install_original_hint">بيحط نسخة من التطبيق ده من غير تعديل في مساحة، ببيانات جديدة.</string>
     <string name="spaces_pick">اختار مساحة</string>

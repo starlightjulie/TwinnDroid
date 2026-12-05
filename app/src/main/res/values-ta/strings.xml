@@ -444,6 +444,9 @@
     <string name="spaces_pause">மறுதொடக்கம் வரை இடைநிறுத்து</string>
     <string name="spaces_resume">ஸ்பேஸைத் தொடரவும்</string>
     <string name="spaces_paused">இடைநிறுத்தப்பட்டது</string>
+    <string name="spaces_trim">கூடுதல் ஆப்ஸை அகற்று</string>
+    <string name="spaces_trimmed">இந்த ஸ்பேஸிலிருந்து அகற்றப்பட்ட உள்ளமைந்த ஆப்ஸ்: %1$d. ஆப்ஸைச் சேர் மூலம் எதையும் திரும்பச் சேர்க்கலாம்.</string>
+    <string name="spaces_trim_none">இந்த ஸ்பேஸில் கூடுதல் உள்ளமைந்த ஆப்ஸ் இல்லை.</string>
     <string name="spaces_install_original">அசலை ஸ்பேஸில் நிறுவு</string>
     <string name="spaces_install_original_hint">இந்த ஆப்பின் மாற்றப்படாத நகலைப் புதிய தரவுடன் ஒரு ஸ்பேஸில் வைக்கும்.</string>
     <string name="spaces_pick">ஒரு ஸ்பேஸைத் தேர்ந்தெடு</string>

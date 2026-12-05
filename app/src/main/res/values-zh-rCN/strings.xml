@@ -442,6 +442,9 @@
     <string name="spaces_pause">暂停到重启</string>
     <string name="spaces_resume">恢复空间</string>
     <string name="spaces_paused">已暂停</string>
+    <string name="spaces_trim">移除多余应用</string>
+    <string name="spaces_trimmed">已从此空间移除的预装应用：%1$d 个。可以通过添加应用把任何一个加回来。</string>
+    <string name="spaces_trim_none">此空间没有多余的预装应用。</string>
     <string name="spaces_install_original">把原应用安装到空间</string>
     <string name="spaces_install_original_hint">把这个应用未经修改的副本放进一个空间，数据是全新的。</string>
     <string name="spaces_pick">选择一个空间</string>

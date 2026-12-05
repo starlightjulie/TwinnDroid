@@ -444,6 +444,9 @@
     <string name="spaces_pause">रीस्टार्ट होईपर्यंत थांबवा</string>
     <string name="spaces_resume">स्पेस पुन्हा सुरू करा</string>
     <string name="spaces_paused">थांबवले आहे</string>
+    <string name="spaces_trim">जास्तीचे अ‍ॅप काढा</string>
+    <string name="spaces_trimmed">या स्पेसमधून काढलेले आधीपासूनचे अ‍ॅप: %1$d. अ‍ॅप जोडा वापरून यापैकी कोणतेही परत जोडता येईल.</string>
+    <string name="spaces_trim_none">या स्पेसमध्ये जास्तीचे आधीपासूनचे अ‍ॅप नाहीत.</string>
     <string name="spaces_install_original">मूळ ॲप स्पेसमध्ये इंस्टॉल करा</string>
     <string name="spaces_install_original_hint">या ॲपची न बदललेली प्रत नवीन डेटासह स्पेसमध्ये ठेवते.</string>
     <string name="spaces_pick">स्पेस निवडा</string>

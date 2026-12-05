@@ -442,6 +442,9 @@
     <string name="spaces_pause">暫停直至重新啟動</string>
     <string name="spaces_resume">繼續空間</string>
     <string name="spaces_paused">已暫停</string>
+    <string name="spaces_trim">移除多餘 App</string>
+    <string name="spaces_trimmed">已由呢個空間移除嘅內置 App：%1$d 個。可以用加 App 加返任何一個。</string>
+    <string name="spaces_trim_none">呢個空間冇多餘嘅內置 App。</string>
     <string name="spaces_install_original">將原裝 App 安裝到空間</string>
     <string name="spaces_install_original_hint">將呢個應用程式未改過嘅副本放入一個空間，資料係全新嘅。</string>
     <string name="spaces_pick">揀一個空間</string>

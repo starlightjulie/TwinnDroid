@@ -448,6 +448,9 @@
     <string name="spaces_pause">Приостановить до перезапуска</string>
     <string name="spaces_resume">Возобновить пространство</string>
     <string name="spaces_paused">Приостановлено</string>
+    <string name="spaces_trim">Убрать лишние приложения</string>
+    <string name="spaces_trimmed">Встроенных приложений убрано из этого пространства: %1$d. Любое из них можно вернуть через «Добавить приложение».</string>
+    <string name="spaces_trim_none">В этом пространстве нет лишних встроенных приложений.</string>
     <string name="spaces_install_original">Установить оригинал в пространство</string>
     <string name="spaces_install_original_hint">Помещает в пространство неизменённую копию этого приложения с чистыми данными.</string>
     <string name="spaces_pick">Выберите пространство</string>

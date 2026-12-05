@@ -446,6 +446,9 @@
     <string name="spaces_pause">Metti in pausa fino al riavvio</string>
     <string name="spaces_resume">Riprendi spazio</string>
     <string name="spaces_paused">In pausa</string>
+    <string name="spaces_trim">Rimuovi app in più</string>
+    <string name="spaces_trimmed">App preinstallate rimosse da questo spazio: %1$d. Puoi riaggiungerle con Aggiungi app.</string>
+    <string name="spaces_trim_none">Questo spazio non ha app preinstallate in più.</string>
     <string name="spaces_install_original">Installa l\'originale in uno spazio</string>
     <string name="spaces_install_original_hint">Mette in uno spazio una copia non modificata di questa app, con dati nuovi.</string>
     <string name="spaces_pick">Scegli uno spazio</string>

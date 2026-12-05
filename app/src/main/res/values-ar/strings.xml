@@ -452,6 +452,9 @@
     <string name="spaces_pause">إيقاف مؤقت حتى إعادة التشغيل</string>
     <string name="spaces_resume">استئناف المساحة</string>
     <string name="spaces_paused">متوقفة مؤقتًا</string>
+    <string name="spaces_trim">إزالة التطبيقات الإضافية</string>
+    <string name="spaces_trimmed">التطبيقات المدمجة التي أُزيلت من هذه المساحة: %1$d. يمكنك إعادة أي منها عبر إضافة تطبيق.</string>
+    <string name="spaces_trim_none">لا توجد تطبيقات مدمجة إضافية في هذه المساحة.</string>
     <string name="spaces_install_original">تثبيت الأصلي في مساحة</string>
     <string name="spaces_install_original_hint">يضع نسخة غير معدّلة من هذا التطبيق في مساحة، ببيانات جديدة.</string>
     <string name="spaces_pick">اختر مساحة</string>

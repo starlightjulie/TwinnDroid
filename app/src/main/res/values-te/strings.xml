@@ -444,6 +444,9 @@
     <string name="spaces_pause">రీస్టార్ట్ వరకు ఆపు</string>
     <string name="spaces_resume">స్పేస్‌ను కొనసాగించు</string>
     <string name="spaces_paused">ఆపి ఉంది</string>
+    <string name="spaces_trim">అదనపు యాప్‌లను తీసివేయి</string>
+    <string name="spaces_trimmed">ఈ స్పేస్ నుండి తీసివేసిన అంతర్నిర్మిత యాప్‌లు: %1$d. యాప్ జోడించు ద్వారా వాటిలో ఏదైనా తిరిగి జోడించవచ్చు.</string>
+    <string name="spaces_trim_none">ఈ స్పేస్‌లో అదనపు అంతర్నిర్మిత యాప్‌లు లేవు.</string>
     <string name="spaces_install_original">అసలు యాప్‌ను స్పేస్‌లో ఇన్‌స్టాల్ చేయి</string>
     <string name="spaces_install_original_hint">ఈ యాప్‌కు మార్పులు లేని కాపీని కొత్త డేటాతో ఒక స్పేస్‌లో ఉంచుతుంది.</string>
     <string name="spaces_pick">ఒక స్పేస్‌ను ఎంచుకో</string>

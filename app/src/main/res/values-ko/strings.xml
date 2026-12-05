@@ -442,6 +442,9 @@
     <string name="spaces_pause">다시 시작할 때까지 일시중지</string>
     <string name="spaces_resume">공간 재개</string>
     <string name="spaces_paused">일시중지됨</string>
+    <string name="spaces_trim">추가 앱 제거</string>
+    <string name="spaces_trimmed">이 공간에서 제거한 기본 앱: %1$d개. 앱 추가로 언제든 다시 넣을 수 있어요.</string>
+    <string name="spaces_trim_none">이 공간에는 추가 기본 앱이 없어요.</string>
     <string name="spaces_install_original">원본을 공간에 설치</string>
     <string name="spaces_install_original_hint">이 앱의 수정되지 않은 복사본을 새 데이터로 공간에 넣습니다.</string>
     <string name="spaces_pick">공간 선택</string>

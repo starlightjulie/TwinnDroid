@@ -444,6 +444,9 @@
     <string name="spaces_pause">রিস্টার্ট পর্যন্ত বিরতি</string>
     <string name="spaces_resume">স্পেস আবার চালু করুন</string>
     <string name="spaces_paused">বিরতিতে আছে</string>
+    <string name="spaces_trim">অতিরিক্ত অ্যাপ সরান</string>
+    <string name="spaces_trimmed">এই স্পেস থেকে সরানো বিল্ট-ইন অ্যাপ: %1$d। অ্যাপ যোগ করুন দিয়ে যেকোনোটা আবার যোগ করতে পারেন।</string>
+    <string name="spaces_trim_none">এই স্পেসে কোনো অতিরিক্ত বিল্ট-ইন অ্যাপ নেই।</string>
     <string name="spaces_install_original">আসল অ্যাপ স্পেসে ইনস্টল করুন</string>
     <string name="spaces_install_original_hint">এই অ্যাপের একটি অপরিবর্তিত কপি নতুন ডেটাসহ একটি স্পেসে রাখে।</string>
     <string name="spaces_pick">একটি স্পেস বেছে নিন</string>

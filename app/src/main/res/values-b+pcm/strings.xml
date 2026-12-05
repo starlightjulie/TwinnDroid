@@ -444,6 +444,9 @@
     <string name="spaces_pause">Pause till restart</string>
     <string name="spaces_resume">Resume space</string>
     <string name="spaces_paused">E don pause</string>
+    <string name="spaces_trim">Comot extra apps</string>
+    <string name="spaces_trimmed">Built-in apps wey we comot from dis space: %1$d. You fit add any of dem back with Add app.</string>
+    <string name="spaces_trim_none">Dis space no get extra built-in apps.</string>
     <string name="spaces_install_original">Install original inside space</string>
     <string name="spaces_install_original_hint">E go put copy of this app wey nobody touch inside space, with fresh data.</string>
     <string name="spaces_pick">Pick space</string>
