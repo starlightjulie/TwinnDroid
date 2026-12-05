@@ -44,6 +44,7 @@ import top.niunaijun.blackbox.utils.AbiUtils;
 import top.niunaijun.blackbox.utils.FileUtils;
 import top.niunaijun.blackbox.utils.Slog;
 import top.niunaijun.blackbox.utils.compat.PackageParserCompat;
+import top.niunaijun.blackbox.utils.compat.SplitApks;
 
 
 import static android.content.pm.PackageManager.MATCH_DIRECT_BOOT_UNAWARE;
@@ -727,9 +728,20 @@ public class BPackageManagerService extends IBPackageManagerService.Stub impleme
     }
 
     private PackageParser.Package parserApk(String file) {
+        File apk = new File(file);
+        File target = SplitApks.parseTarget(apk);
+        PackageParser.Package aPackage = parserApk(target);
+        if (aPackage == null && !target.equals(apk)) {
+            // Splits that don't parse together: fall back to the base APK alone, as before
+            aPackage = parserApk(apk);
+        }
+        return aPackage;
+    }
+
+    private PackageParser.Package parserApk(File file) {
         try {
-            PackageParser parser = PackageParserCompat.createParser(new File(file));
-            PackageParser.Package aPackage = PackageParserCompat.parsePackage(parser, new File(file), 0);
+            PackageParser parser = PackageParserCompat.createParser(file);
+            PackageParser.Package aPackage = PackageParserCompat.parsePackage(parser, file, 0);
             PackageParserCompat.collectCertificates(parser, aPackage, 0);
             return aPackage;
         } catch (Throwable t) {

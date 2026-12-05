@@ -23,6 +23,7 @@ import top.niunaijun.blackbox.entity.pm.InstallOption;
 import top.niunaijun.blackbox.utils.FileUtils;
 import top.niunaijun.blackbox.utils.Slog;
 import top.niunaijun.blackbox.utils.compat.PackageParserCompat;
+import top.niunaijun.blackbox.utils.compat.SplitApks;
 
 
  class Settings {
@@ -208,8 +209,9 @@ import top.niunaijun.blackbox.utils.compat.PackageParserCompat;
             if (bPackageSettings.installOption.isFlag(InstallOption.FLAG_SYSTEM)) {
                 PackageInfo packageInfo = BlackBoxCore.getPackageManager().getPackageInfo(packageName, PackageManager.GET_META_DATA);
                 String currPackageSourcePath = packageInfo.applicationInfo.sourceDir;
-                if (!currPackageSourcePath.equals(bPackageSettings.pkg.baseCodePath)) {
-                    
+                if (!currPackageSourcePath.equals(bPackageSettings.pkg.baseCodePath)
+                        || SplitApks.needsReparse(new File(currPackageSourcePath), app)) {
+
                     BProcessManagerService.get().killAllByPackageName(bPackageSettings.pkg.packageName);
                     // Register the existing settings first, so the fresh parse keeps this app's id and per-space
                     // state instead of getting a new id and an empty state (which made the app "not installed"
@@ -219,6 +221,7 @@ import top.niunaijun.blackbox.utils.compat.PackageParserCompat;
                     bPackageSettings.pkg = newPkg.pkg;
                     bPackageSettings.pkg.mExtras = bPackageSettings;
                 }
+                SplitApks.markParsed(app);
             } else {
                 bPackageSettings.pkg.applicationInfo = PackageManagerCompat.generateApplicationInfo(bPackageSettings.pkg, 0, BPackageUserState.create(), 0);
             }
@@ -253,9 +256,20 @@ import top.niunaijun.blackbox.utils.compat.PackageParserCompat;
     }
 
     private PackageParser.Package parserApk(String file) {
+        File apk = new File(file);
+        File target = SplitApks.parseTarget(apk);
+        PackageParser.Package aPackage = parserApk(target);
+        if (aPackage == null && !target.equals(apk)) {
+            // Splits that don't parse together: fall back to the base APK alone, as before
+            aPackage = parserApk(apk);
+        }
+        return aPackage;
+    }
+
+    private PackageParser.Package parserApk(File file) {
         try {
-            PackageParser parser = PackageParserCompat.createParser(new File(file));
-            PackageParser.Package aPackage = PackageParserCompat.parsePackage(parser, new File(file), 0);
+            PackageParser parser = PackageParserCompat.createParser(file);
+            PackageParser.Package aPackage = PackageParserCompat.parsePackage(parser, file, 0);
             PackageParserCompat.collectCertificates(parser, aPackage, 0);
             return aPackage;
         } catch (Throwable t) {
