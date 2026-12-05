@@ -297,7 +297,7 @@ Other cloning apps run into the same limits.
 
 ---
 
-## 👩‍💻 For developers
+## 💻 For developers
 
 <details>
 <summary><b>How cloning works</b></summary>
