@@ -53,15 +53,21 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
+import com.twinndroid.ui.hints.Hint
+import com.twinndroid.ui.hints.HintCatalog
+import com.twinndroid.ui.hints.ScreenHints
+import com.twinndroid.ui.hints.hintTarget
 
 /** Second tab: pick an installed app or an APK file to clone. */
 @Composable
-fun NewClonePage(vm: MainViewModel) {
+fun NewClonePage(vm: MainViewModel, active: Boolean = true) {
     val pickFile = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) vm.newFromFile(uri)
     }
     AppListPage(
         vm = vm,
+        hint = HintCatalog.newPick,
+        active = active,
         title = stringResource(R.string.new_clone_title),
         subtitle = stringResource(R.string.new_clone_desc),
         trailing = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
@@ -91,9 +97,11 @@ fun NewClonePage(vm: MainViewModel) {
 
 /** Third tab: save any installed app as an installable file. */
 @Composable
-fun ExtractPage(vm: MainViewModel) {
+fun ExtractPage(vm: MainViewModel, active: Boolean = true) {
     AppListPage(
         vm = vm,
+        hint = HintCatalog.extractMain,
+        active = active,
         title = stringResource(R.string.extract_title),
         subtitle = stringResource(R.string.extract_desc),
         trailing = Icons.Rounded.FileDownload,
@@ -118,8 +126,11 @@ private fun AppListPage(
     subtitle: String,
     trailing: ImageVector,
     header: @Composable () -> Unit,
+    hint: Hint,
+    active: Boolean,
     onPick: (AppEntry) -> Unit,
 ) {
+    ScreenHints(listOf(hint), active = active && !vm.peek)
     LaunchedEffect(Unit) { vm.loadApps() }
     var query by rememberSaveable { mutableStateOf("") }
     var showSystem by rememberSaveable { mutableStateOf(false) }
@@ -174,6 +185,7 @@ private fun AppListPage(
                 Modifier
                     .fillMaxWidth()
                     .padding(horizontal = 16.dp)
+                    .then(if (app === filtered.first()) Modifier.hintTarget(hint.id) else Modifier)
                     .animateItem(placementSpec = spring(stiffness = Spring.StiffnessMediumLow, visibilityThreshold = IntOffset.VisibilityThreshold)),
                 shape = RoundedCornerShape(20.dp),
             ) {
