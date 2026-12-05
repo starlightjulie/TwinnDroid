@@ -143,6 +143,7 @@ Things to know:
 - **Photos and media are shared with your personal side.** That's how Android built clone profiles. App data, logins and settings are separate.
 - **Spaces don't show in your app drawer.** Open apps from the Sandbox tab, or add a home-screen shortcut. Launchers and shortcut apps also list them under **Sandbox app**.
 - **Delete spaces from TwinnDroid before uninstalling it.** Android hides clone profiles from Settings, so TwinnDroid is the easiest way to remove them. If you reinstall TwinnDroid, it finds its old spaces again once Shizuku is running.
+- **No extra built-in apps.** Some phones put a copy of every built-in app into a new space. TwinnDroid takes those out when it makes one, and **Remove extra apps** in a space's menu does it for older spaces. Settings, the Play Store, Chrome, the file picker, your keyboard and the apps you added stay.
 - **It's not the sandbox.** A space has no rules like blocking copy and paste, and no freezing. Use the sandbox when you want those.
 - **Install the original from the editor.** In the clone editor, **Install original into a space** puts an unchanged copy of the app in a space you pick, with fresh data. Handy for apps that refuse to be cloned.
 - **Pause a space.** **Pause until restart** stops everything running in a space. You can resume it any time. Both need Shizuku.
@@ -181,7 +182,7 @@ Put the two together and you get a hardened clone inside the sandbox, which is a
 
 ## 📲 Updating TwinnDroid
 
-When a new version is out, TwinnDroid shows a pop-up when you open it with what's new. **Update now** takes you to the latest release here, and the new APK installs straight over your current one. You can turn the check off in **Settings → Updates**.
+When a new version is out, TwinnDroid shows a pop-up when you open it with what's new. If it isn't set to download updates itself, it also sends one notification about it. **Update now** takes you to the latest release here, and the new APK installs straight over your current one. You can turn the check off in **Settings → Updates**.
 
 You can also let TwinnDroid download the update itself. **Download and install updates in TwinnDroid** is off by default. When it's on, TwinnDroid only downloads the official `TwinnDroid.apk` from this repo's releases, checks it's signed with my key and is newer than your version, and then Android's installer asks you to confirm. If the check fails, nothing installs. On an unofficial build the switch stays off.
 
