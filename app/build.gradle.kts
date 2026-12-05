@@ -16,8 +16,8 @@ android {
         applicationId = "com.twinndroid"
         minSdk = 26
         targetSdk = 36
-        versionCode = 12
-        versionName = "2.3.0"
+        versionCode = 14
+        versionName = "3.0.0"
     }
 
     // Release key: keystore.properties next to the project, in ~/.twinndroid-signing/, or TWINN_KEYSTORE_* env vars.

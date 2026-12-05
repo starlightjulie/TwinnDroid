@@ -2,6 +2,23 @@
 
 Everything that's changed in TwinnDroid, newest first. You can grab any version's APK from the [Releases](../../releases) page.
 
+## 3.0.0
+
+- **Spaces.** The Sandbox tab can now make extra spaces on phones that allow it, up to whatever your phone's limit is. A space is one of Android's own clone profiles: apps go in unchanged, keep their real name and signature, and get their own data, so apps that refuse clones can still run more than once. Making spaces and adding apps needs Shizuku. Opening apps and shortcuts doesn't. Photos and media are shared with your personal side.
+- **Shortcuts to apps in spaces**, from each app's menu or from your launcher's shortcut list under **Sandbox app**.
+- If you reinstall TwinnDroid, it finds the spaces it made before.
+- **Report an issue.** **Settings → Help and feedback** and the warning card on a clone both open a GitHub issue form that's already filled in with your app, version and phone details. It opens in your browser and nothing is sent by TwinnDroid itself. You read it, change it and press submit on GitHub.
+- **Optional in-app updates.** Off by default. Turn it on in **Settings → Updates** and TwinnDroid downloads the update itself, only the official `TwinnDroid.apk` from this repo's releases. It checks the file is signed with my key and is newer than what you have, then Android's own installer asks you before anything changes. On an unofficial build the switch stays off.
+- **Why won't it start?** In a clone's menu, and as a **Test launch** button after a build. TwinnDroid starts the clone for a few seconds with Shizuku, reads its log and tells you in plain words why it closed, with suggestions like trying it in a space or the sandbox.
+- **Open in Lab.** There's a link to TwinnDroid Lab now. It's an experimental companion app and a separate download. Apps inside it share one identity, so it's a convenience and not isolation. TwinnDroid only tells it which app you picked and never trusts anything back from it.
+- **More for spaces.** Install the original app into a space from the editor, pause a space until restart and resume it, and spaces are now in your backups. When you restore, TwinnDroid offers to recreate them. Their data and logins aren't in the backup, so they start fresh.
+- **Get Lab in the app.** The Get Lab button now downloads TwinnDroid Lab for you instead of sending you to the releases page. It uses the same switch as in-app updates (**Settings → Updates**), only takes the official `TwinnDroid_Lab.apk`, and checks it's signed with Lab's own key before Android's installer asks you. If the switch is off, the button still opens the releases page. Play Protect will probably call Lab unsafe because it's built for an older version of Android, which its engine needs. Tap **More details**, then **Install anyway**.
+- **What's new.** Tap **See what's new** next to **Official build** in Settings. It lists what's new, changed, fixed or removed in the version you have, and it stays there after updates.
+- **First-time hints.** On a fresh install each screen shows a few short hints, each with a **Got it** button and a bit more detail if you want it. **Skip hints** turns them all off, and **Settings → Help and feedback → Show hints again** brings them back.
+- **Opening animation.** A short intro in your theme colours when you open the app. Pick **Off**, **Fast** or **Default** in Appearance or on the main Settings screen. Tap it to skip.
+- Shizuku installs no longer time out, and special access shows correctly on Android 8 and 9.
+- Everything new is translated into all 23 languages.
+
 ## 2.3.0
 
 - **Tidier Sandbox tab.** Adding apps and moving files now sit behind one **Add** button, and the rules open in their own sheet, so your apps come first.
