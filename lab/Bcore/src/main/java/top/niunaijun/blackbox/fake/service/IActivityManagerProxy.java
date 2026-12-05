@@ -589,6 +589,7 @@ public class IActivityManagerProxy extends ClassInvocationStub {
                     args[i] = null;
                 }
             }
+            MethodParameterUtils.replaceLastUserId(args, BlackBoxCore.getHostUserId());
             return method.invoke(who, args);
         }
 

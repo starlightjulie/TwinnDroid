@@ -74,6 +74,20 @@ public class MethodParameterUtils {
         }
     }
 
+    /**
+     * For calls that end in a userId, like broadcastIntent: apps in Lab may ask for "all users" (-1) or
+     * another user, but Lab itself can only act as its own Android user.
+     */
+    public static void replaceLastUserId(Object[] args, int hostUserId) {
+        if (args == null) return;
+        for (int i = args.length - 1; i >= 0; i--) {
+            if (args[i] instanceof Integer) {
+                args[i] = hostUserId;
+                return;
+            }
+        }
+    }
+
     public static String replaceLastAppPkg(Object[] args) {
         int index = ArrayUtils.indexOfLast(args, String.class);
         if (index != -1) {
