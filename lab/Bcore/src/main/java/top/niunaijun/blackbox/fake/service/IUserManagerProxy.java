@@ -13,6 +13,7 @@ import top.niunaijun.blackbox.app.BActivityThread;
 import top.niunaijun.blackbox.fake.hook.BinderInvocationStub;
 import top.niunaijun.blackbox.fake.hook.MethodHook;
 import top.niunaijun.blackbox.fake.hook.ProxyMethod;
+import top.niunaijun.blackbox.utils.MethodParameterUtils;
 
 
 public class IUserManagerProxy extends BinderInvocationStub {
@@ -40,6 +41,17 @@ public class IUserManagerProxy extends BinderInvocationStub {
         @Override
         protected Object hook(Object who, Method method, Object[] args) throws Throwable {
             args[0] = BlackBoxCore.getHostPkg();
+            return method.invoke(who, args);
+        }
+    }
+
+    // Android 14+ asks with the user too; Brave and other Chromium browsers call this on start
+    @ProxyMethod("getApplicationRestrictionsForUser")
+    public static class GetApplicationRestrictionsForUser extends MethodHook {
+        @Override
+        protected Object hook(Object who, Method method, Object[] args) throws Throwable {
+            args[0] = BlackBoxCore.getHostPkg();
+            MethodParameterUtils.replaceLastUserId(args, BlackBoxCore.getHostUserId());
             return method.invoke(who, args);
         }
     }

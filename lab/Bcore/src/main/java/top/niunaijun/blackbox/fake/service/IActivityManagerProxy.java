@@ -387,6 +387,12 @@ public class IActivityManagerProxy extends ClassInvocationStub {
 
                 if (proxyIntent != null) {
                     args[2] = proxyIntent;
+                    // bindServiceInstance(..., instanceName, callingPackage, userId): Android only allows an
+                    // instance name for isolated services, and Lab's stand-in service isn't one. Chromium browsers
+                    // bind their page renderer this way, and Android's refusal killed the browser.
+                    if ("bindServiceInstance".equals(method.getName()) && args[callingPackageIndex - 1] instanceof String) {
+                        args[callingPackageIndex - 1] = null;
+                    }
                     return method.invoke(who, args);
                 }
             }
