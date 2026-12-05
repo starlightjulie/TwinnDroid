@@ -211,8 +211,13 @@ import top.niunaijun.blackbox.utils.compat.PackageParserCompat;
                 if (!currPackageSourcePath.equals(bPackageSettings.pkg.baseCodePath)) {
                     
                     BProcessManagerService.get().killAllByPackageName(bPackageSettings.pkg.packageName);
+                    // Register the existing settings first, so the fresh parse keeps this app's id and per-space
+                    // state instead of getting a new id and an empty state (which made the app "not installed"
+                    // in every space after it updated, so it couldn't be opened).
+                    mPackages.put(packageName, bPackageSettings);
                     BPackageSettings newPkg = reInstallBySystem(packageInfo, bPackageSettings.installOption);
                     bPackageSettings.pkg = newPkg.pkg;
+                    bPackageSettings.pkg.mExtras = bPackageSettings;
                 }
             } else {
                 bPackageSettings.pkg.applicationInfo = PackageManagerCompat.generateApplicationInfo(bPackageSettings.pkg, 0, BPackageUserState.create(), 0);
