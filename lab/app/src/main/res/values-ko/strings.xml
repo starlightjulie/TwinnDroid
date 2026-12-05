@@ -96,4 +96,6 @@
     <string name="lab_set_repo">GitHub의 TwinnDroid</string>
     <string name="lab_set_releases">릴리스</string>
     <string name="lab_set_close">닫기</string>
+    <string name="lab_engine_channel">Lab 엔진</string>
+    <string name="lab_engine_running">Lab에서 연 앱이 계속 실행되게 해요</string>
 </resources>

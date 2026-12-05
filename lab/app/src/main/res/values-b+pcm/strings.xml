@@ -96,4 +96,6 @@
     <string name="lab_set_repo">TwinnDroid for GitHub</string>
     <string name="lab_set_releases">Releases</string>
     <string name="lab_set_close">Close am</string>
+    <string name="lab_engine_channel">Lab engine</string>
+    <string name="lab_engine_running">E dey keep di apps wey you open for Lab dey run</string>
 </resources>

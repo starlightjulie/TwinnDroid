@@ -20,8 +20,17 @@ public class DaemonService extends Service {
     public static final String TAG = "DaemonService";
     private static final int NOTIFY_ID = BlackBoxCore.getHostPkg().hashCode();
     private static final String CHANNEL_ID = "blackbox_daemon_channel";
-    private static final String CHANNEL_NAME = "BlackBox Daemon Service";
-    private static final String CHANNEL_DESCRIPTION = "Keeps BlackBox core services running";
+
+    /** A string from the host app (Lab), which carries the translations, or [fallback] if it has none. */
+    static String hostString(Context context, String name, String fallback) {
+        int id = context.getResources().getIdentifier(name, "string", context.getPackageName());
+        return id != 0 ? context.getString(id) : fallback;
+    }
+
+    /** What the engine's notification channel is called in the system settings. */
+    public static String channelName(Context context) {
+        return hostString(context, "lab_engine_channel", "Lab engine");
+    }
 
     @Override
     public IBinder onBind(Intent intent) {
@@ -78,10 +87,10 @@ public class DaemonService extends Service {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 NotificationChannel channel = new NotificationChannel(
                     CHANNEL_ID,
-                    CHANNEL_NAME,
+                    channelName(this),
                     NotificationManager.IMPORTANCE_LOW
                 );
-                channel.setDescription(CHANNEL_DESCRIPTION);
+                channel.setDescription(hostString(this, "lab_engine_running", "Keeps the apps you open in Lab running"));
                 channel.setShowBadge(false);
                 channel.setSound(null, null);
                 channel.enableVibration(false);
@@ -116,12 +125,17 @@ public class DaemonService extends Service {
     }
 
     
+    private int smallIcon() {
+        int id = getResources().getIdentifier("ic_stat_lab", "drawable", getPackageName());
+        return id != 0 ? id : android.R.drawable.ic_dialog_info;
+    }
+
     private Notification createNotification() {
         try {
             NotificationCompat.Builder builder = new NotificationCompat.Builder(this, CHANNEL_ID)
-                .setContentTitle("BlackBox Core")
-                .setContentText("Core services are running")
-                .setSmallIcon(android.R.drawable.ic_dialog_info)
+                .setContentTitle(getApplicationInfo().loadLabel(getPackageManager()))
+                .setContentText(hostString(this, "lab_engine_running", "Keeps the apps you open in Lab running"))
+                .setSmallIcon(smallIcon())
                 .setPriority(NotificationCompat.PRIORITY_LOW)
                 .setOngoing(true)
                 .setAutoCancel(false);

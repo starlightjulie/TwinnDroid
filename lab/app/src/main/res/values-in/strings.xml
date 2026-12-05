@@ -96,4 +96,6 @@
     <string name="lab_set_repo">TwinnDroid di GitHub</string>
     <string name="lab_set_releases">Rilis</string>
     <string name="lab_set_close">Tutup</string>
+    <string name="lab_engine_channel">Mesin Lab</string>
+    <string name="lab_engine_running">Menjaga aplikasi yang kamu buka di Lab tetap berjalan</string>
 </resources>

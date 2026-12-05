@@ -96,4 +96,6 @@
     <string name="lab_set_repo">TwinnDroid no GitHub</string>
     <string name="lab_set_releases">Versões</string>
     <string name="lab_set_close">Fechar</string>
+    <string name="lab_engine_channel">Motor do Lab</string>
+    <string name="lab_engine_running">Mantém rodando os apps que você abre no Lab</string>
 </resources>

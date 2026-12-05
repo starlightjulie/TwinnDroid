@@ -96,4 +96,6 @@
     <string name="lab_set_repo">GitHub\'da TwinnDroid</string>
     <string name="lab_set_releases">Sürümler</string>
     <string name="lab_set_close">Kapat</string>
+    <string name="lab_engine_channel">Lab motoru</string>
+    <string name="lab_engine_running">Lab\'de açtığın uygulamaları çalışır tutar</string>
 </resources>

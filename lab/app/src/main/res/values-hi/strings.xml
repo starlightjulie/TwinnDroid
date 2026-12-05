@@ -96,4 +96,6 @@
     <string name="lab_set_repo">GitHub पर TwinnDroid</string>
     <string name="lab_set_releases">रिलीज़</string>
     <string name="lab_set_close">बंद करें</string>
+    <string name="lab_engine_channel">Lab इंजन</string>
+    <string name="lab_engine_running">Lab में खोले गए ऐप चालू रखता है</string>
 </resources>
