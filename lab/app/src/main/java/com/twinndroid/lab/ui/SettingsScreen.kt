@@ -6,7 +6,9 @@ import android.net.Uri
 import android.os.Build
 import androidx.activity.compose.BackHandler
 import androidx.appcompat.app.AppCompatDelegate
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -42,6 +44,7 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -51,16 +54,22 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.os.LocaleListCompat
+import com.twinndroid.lab.LabIcons
 import com.twinndroid.lab.LabLocales
 import com.twinndroid.lab.engine.AppManager
+import com.twinndroid.lab.ui.theme.LabBackdrop
 import com.twinndroid.lab.ui.theme.LabPresets
 import com.twinndroid.lab.ui.theme.ThemeMode
 import top.niunaijun.blackboxa.R
@@ -84,6 +93,10 @@ fun SettingsScreen(
     onPreset: (String) -> Unit,
     onMode: (ThemeMode) -> Unit,
     onDynamic: (Boolean) -> Unit,
+    backdrop: LabBackdrop,
+    onBackdrop: (LabBackdrop) -> Unit,
+    icon: String,
+    onIcon: (String) -> Unit,
     checkUpdates: Boolean,
     onCheckUpdates: (Boolean) -> Unit,
     onBack: () -> Unit,
@@ -91,8 +104,11 @@ fun SettingsScreen(
     BackHandler(onBack = onBack)
     LaunchedEffect(spaceId) { vm.load(spaceId) }
     Scaffold(
+        containerColor = pageColor(),
+        contentColor = MaterialTheme.colorScheme.onBackground,
         topBar = {
             TopAppBar(
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = pageColor()),
                 title = { Text(stringResource(R.string.lab_settings)) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
@@ -107,6 +123,8 @@ fun SettingsScreen(
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             LookCard(presetId, mode, dynamic, onPreset, onMode, onDynamic)
+            BackdropCard(backdrop, onBackdrop)
+            IconCard(icon, onIcon)
             GoogleCard(vm, spaceId, spaceName)
             DaemonCard()
             LanguageCard()
@@ -193,6 +211,51 @@ private fun LookCard(
                     ThemeMode.DARK to R.string.lab_set_mode_dark,
                 ).forEach { (m, label) ->
                     FilterChip(selected = mode == m, onClick = { onMode(m) }, label = { OneLine(stringResource(label)) })
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun BackdropCard(backdrop: LabBackdrop, onBackdrop: (LabBackdrop) -> Unit) {
+    TwinnCard(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            CardTitle(stringResource(R.string.lab_set_backdrop))
+            ButtonRow {
+                listOf(
+                    LabBackdrop.NONE to R.string.lab_backdrop_none,
+                    LabBackdrop.CANDY to R.string.lab_backdrop_candy,
+                    LabBackdrop.LIGHTS to R.string.lab_backdrop_lights,
+                ).forEach { (b, label) ->
+                    FilterChip(selected = backdrop == b, onClick = { onBackdrop(b) }, label = { OneLine(stringResource(label)) })
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun IconCard(icon: String, onIcon: (String) -> Unit) {
+    TwinnCard(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            CardTitle(stringResource(R.string.lab_set_icon))
+            Text(
+                stringResource(R.string.lab_set_icon_body),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Row(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                LabIcons.all.forEach { i ->
+                    val ring = if (i.alias == icon) MaterialTheme.colorScheme.primary else Color.Transparent
+                    Box(
+                        Modifier.size(64.dp).border(3.dp, ring, CircleShape).padding(6.dp).clip(CircleShape)
+                            .background(Brush.linearGradient(listOf(i.bgStart, i.bgEnd)))
+                            .selectable(selected = i.alias == icon, role = Role.RadioButton) { onIcon(i.alias) },
+                    ) {
+                        // Launchers show the middle two thirds of an adaptive icon.
+                        Image(painterResource(i.foreground), i.name, Modifier.fillMaxSize().scale(1.5f))
+                    }
                 }
             }
         }

@@ -12,8 +12,8 @@ data class Palette(
     val headerEnd: Long,
 )
 
-/** A named pair of palettes, one for dark mode and one for light mode. */
-class LabPreset(val id: String, val name: String, val dark: Palette, val light: Palette)
+/** A named pair of palettes, one for dark mode and one for light mode. [backdrop], if set, comes along with them. */
+class LabPreset(val id: String, val name: String, val dark: Palette, val light: Palette, val backdrop: LabBackdrop? = null)
 
 object LabPresets {
     val all = listOf(
@@ -21,6 +21,18 @@ object LabPresets {
             "default", "TwinnDroid",
             dark = Palette(0xFFB9A3FF, 0xFF2EE6B6, 0xFFFFB0CB, 0xFF0F0D1A, 0xFF1C1830, 0xFF1E1450, 0xFF7C4DFF),
             light = Palette(0xFF5B30E0, 0xFF006B54, 0xFFB4245E, 0xFFFCF8FF, 0xFFF0EBF8, 0xFF1E1450, 0xFF7C4DFF),
+        ),
+        LabPreset(
+            "candycane", "Candy cane",
+            dark = Palette(0xFFFF8E98, 0xFF8FE3B4, 0xFFFFDDE0, 0xFF17090C, 0xFF281317, 0xFF7D0C1E, 0xFFD91F37),
+            light = Palette(0xFFC2182F, 0xFF1C7A49, 0xFF9C3A57, 0xFFFFF7F7, 0xFFFBE6E7, 0xFF7D0C1E, 0xFFD91F37),
+            backdrop = LabBackdrop.CANDY,
+        ),
+        LabPreset(
+            "xmaslights", "Xmas lights",
+            dark = Palette(0xFF7FD69A, 0xFFFF948F, 0xFFFFD166, 0xFF070D1C, 0xFF121B33, 0xFF0B3D27, 0xFF1F8F4A),
+            light = Palette(0xFF1B7A43, 0xFFB3202E, 0xFF8A6400, 0xFFF7FBF8, 0xFFE5F0E8, 0xFF0B3D27, 0xFF1F8F4A),
+            backdrop = LabBackdrop.LIGHTS,
         ),
         LabPreset(
             "midnight", "Midnight AMOLED",

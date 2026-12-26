@@ -6,10 +6,10 @@ import org.junit.Test
 
 class LabPresetsTest {
     @Test
-    fun idsAreTheExpectedTwelve() {
+    fun idsAreTheExpectedOnes() {
         val expected = listOf(
-            "default", "cyberpunk", "dracula", "lavender", "matcha", "midnight",
-            "mint", "mono", "nord", "ocean", "rose", "sunset",
+            "default", "candycane", "cyberpunk", "dracula", "lavender", "matcha", "midnight",
+            "mint", "mono", "nord", "ocean", "rose", "sunset", "xmaslights",
         ).sorted()
         assertEquals(expected,LabPresets.all.map { it.id }.sorted())
     }

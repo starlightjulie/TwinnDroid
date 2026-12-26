@@ -69,6 +69,12 @@
     <string name="lab_set_mode_system">System</string>
     <string name="lab_set_mode_light">Light</string>
     <string name="lab_set_mode_dark">Dark</string>
+    <string name="lab_set_backdrop">Background animation</string>
+    <string name="lab_backdrop_none">None</string>
+    <string name="lab_backdrop_candy">Candy canes</string>
+    <string name="lab_backdrop_lights">Xmas lights</string>
+    <string name="lab_set_icon">App icon</string>
+    <string name="lab_set_icon_body">The new icon is applied when you leave Lab. A Lab shortcut on your home screen may disappear; add it again from the app drawer.</string>
     <string name="lab_set_wallpaper">Wallpaper colours</string>
     <string name="lab_set_wallpaper_hint">Use your wallpaper\'s colours instead of a preset.</string>
     <string name="lab_set_gms">Google services</string>

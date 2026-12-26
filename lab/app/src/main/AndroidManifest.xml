@@ -38,22 +38,58 @@
             android:exported="false"
             android:process="@string/black_box_service_name" />
         <activity
-            android:name="com.twinndroid.lab.ui.LabActivity"
+            android:name="com.twinndroid.lab.ui.LabMainActivity"
             android:exported="true"
             android:launchMode="singleTop"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
             android:theme="@style/Theme.Lab">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
             <intent-filter>
                 <action android:name="com.twinndroid.lab.action.ADD_APP" />
 
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
+        <!-- Lab's home-screen icons (see LabIcons). The first keeps the launcher screen's old name,
+             so icons people already have on their home screen carry on working. -->
+        <activity-alias
+            android:name="com.twinndroid.lab.ui.LabActivity"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:targetActivity="com.twinndroid.lab.ui.LabMainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name="com.twinndroid.lab.LauncherCandyCane"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_candycane"
+            android:roundIcon="@mipmap/ic_launcher_candycane"
+            android:targetActivity="com.twinndroid.lab.ui.LabMainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name="com.twinndroid.lab.LauncherXmasLights"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_xmaslights"
+            android:roundIcon="@mipmap/ic_launcher_xmaslights"
+            android:targetActivity="com.twinndroid.lab.ui.LabMainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
         <activity
             android:name="com.twinndroid.lab.ShortcutActivity"
             android:excludeFromRecents="true"

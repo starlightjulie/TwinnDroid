@@ -24,9 +24,13 @@ import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.twinndroid.lab.LabIcons
 import com.twinndroid.lab.LabPrefs
 import com.twinndroid.lab.LabUpdates
 import com.twinndroid.lab.OpenInLab
+import com.twinndroid.lab.ui.theme.LabBackdrop
+import com.twinndroid.lab.ui.theme.LabBackground
+import com.twinndroid.lab.ui.theme.LabPresets
 import com.twinndroid.lab.ui.theme.LabTheme
 import com.twinndroid.lab.ui.theme.ThemeMode
 import top.niunaijun.blackboxa.R
@@ -34,9 +38,9 @@ import top.niunaijun.blackboxa.R
 /**
  * Lab's launcher screen. Order on a fresh install: warning, then storage permission, then home.
  * The engine itself is set up in App, as before. Orientation and screen size changes are handled
- * in the manifest, so this state survives rotation.
+ * in the manifest, so this state survives rotation. The home-screen icons are aliases of it (see [LabIcons]).
  */
-class LabActivity : AppCompatActivity() {
+class LabMainActivity : AppCompatActivity() {
     private enum class Stage { WARNING, STORAGE, HOME }
 
     private var stage by mutableStateOf(Stage.WARNING)
@@ -47,6 +51,8 @@ class LabActivity : AppCompatActivity() {
     private var presetId by mutableStateOf("default")
     private var themeMode by mutableStateOf(ThemeMode.SYSTEM)
     private var dynamicColor by mutableStateOf(false)
+    private var backdrop by mutableStateOf(LabBackdrop.NONE)
+    private var icon by mutableStateOf(LabIcons.all.first().alias)
     private var checkUpdates by mutableStateOf(true)
 
     /** Settings is a simple in-activity screen switch, not a second destination. Saved across recreation. */
@@ -66,6 +72,8 @@ class LabActivity : AppCompatActivity() {
         presetId = labPrefs.presetId
         themeMode = labPrefs.themeMode
         dynamicColor = labPrefs.dynamicColor
+        backdrop = labPrefs.backdrop
+        icon = labPrefs.icon
         checkUpdates = labPrefs.checkUpdates
         if (savedInstanceState != null) {
             // Recreated (dark mode, language switch): go back to where we were, don't restart the flow.
@@ -128,29 +136,45 @@ class LabActivity : AppCompatActivity() {
                                 onDismiss = { updateVersion = null },
                             )
                         }
-                        if (showSettings) {
-                            val settingsVm: SettingsViewModel = viewModel()
-                            SettingsScreen(
-                                vm = settingsVm,
-                                spaceId = vm.spaces.firstOrNull { it.id == vm.selected }?.id,
-                                spaceName = vm.spaces.firstOrNull { it.id == vm.selected }?.name ?: "",
-                                presetId = presetId,
-                                mode = themeMode,
-                                dynamic = dynamicColor,
-                                onPreset = { presetId = it; labPrefs.presetId = it },
-                                onMode = { themeMode = it; labPrefs.themeMode = it },
-                                onDynamic = { dynamicColor = it; labPrefs.dynamicColor = it },
-                                checkUpdates = checkUpdates,
-                                onCheckUpdates = { checkUpdates = it; labPrefs.checkUpdates = it },
-                                onBack = { showSettings = false },
-                            )
-                        } else {
-                            HomeScreen(vm, onSettings = { showSettings = true })
+                        LabBackground(backdrop) {
+                            if (showSettings) {
+                                val settingsVm: SettingsViewModel = viewModel()
+                                SettingsScreen(
+                                    vm = settingsVm,
+                                    spaceId = vm.spaces.firstOrNull { it.id == vm.selected }?.id,
+                                    spaceName = vm.spaces.firstOrNull { it.id == vm.selected }?.name ?: "",
+                                    presetId = presetId,
+                                    mode = themeMode,
+                                    dynamic = dynamicColor,
+                                    onPreset = {
+                                        val next = LabBackdrop.afterPreset(backdrop, LabPresets.byId(presetId), LabPresets.byId(it))
+                                        presetId = it; labPrefs.presetId = it
+                                        backdrop = next; labPrefs.backdrop = next
+                                    },
+                                    backdrop = backdrop,
+                                    onBackdrop = { backdrop = it; labPrefs.backdrop = it },
+                                    icon = icon,
+                                    onIcon = { icon = it; labPrefs.icon = it },
+                                    onMode = { themeMode = it; labPrefs.themeMode = it },
+                                    onDynamic = { dynamicColor = it; labPrefs.dynamicColor = it },
+                                    checkUpdates = checkUpdates,
+                                    onCheckUpdates = { checkUpdates = it; labPrefs.checkUpdates = it },
+                                    onBack = { showSettings = false },
+                                )
+                            } else {
+                                HomeScreen(vm, onSettings = { showSettings = true })
+                            }
                         }
                     }
                 }
             }
         }
+    }
+
+    override fun onStop() {
+        super.onStop()
+        // Not on a rotation or language switch: Lab is still in front then.
+        if (!isChangingConfigurations) LabIcons.apply(this, labPrefs.icon)
     }
 
     override fun onNewIntent(intent: Intent) {

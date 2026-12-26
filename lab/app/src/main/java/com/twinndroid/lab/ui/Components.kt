@@ -19,9 +19,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.text.style.TextOverflow
+import com.twinndroid.lab.ui.theme.LocalBackdropOn
 import androidx.compose.ui.unit.dp
 
-/** Card with a thin outline. Lab has no animated background, so it stays solid rather than glass. */
+/** Card with a thin outline. Solid, unless a moving background is on: then a little of it shows through. */
 @Composable
 fun TwinnCard(
     modifier: Modifier = Modifier,
@@ -32,11 +33,15 @@ fun TwinnCard(
     Card(
         modifier = modifier,
         shape = shape,
-        colors = CardDefaults.cardColors(containerColor = container),
+        colors = CardDefaults.cardColors(containerColor = if (LocalBackdropOn.current) container.copy(alpha = 0.86f) else container, contentColor = MaterialTheme.colorScheme.onSurface),
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.7f)),
         content = content,
     )
 }
+
+/** Page colour for a Scaffold or its top bar: see-through when a moving background is on. */
+@Composable
+fun pageColor(): Color = if (LocalBackdropOn.current) Color.Transparent else MaterialTheme.colorScheme.background
 
 /** Horizontal padding for buttons that share a row, so more of them fit before it wraps. */
 val TightButtonPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp)
