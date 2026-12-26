@@ -27,7 +27,7 @@ class CloneEngine(
 
     suspend fun build(
         config: CloneConfig,
-        sources: List<File>,
+        files: List<File>,
         iconPng: ByteArray?,
         log: (String) -> Unit,
     ): List<File> = withContext(Dispatchers.IO) {
@@ -35,6 +35,8 @@ class CloneEngine(
         val key = keyProvider()
         var minSdk = 21
         val unsigned = mutableListOf<File>()
+        val sources = files.filterNot { CloneSplits.leaveOut(ApkSources.splitName(it), config.sourcePackage, config.clonePackage) }
+        if (sources.size < files.size) log("Leaving out ${files.size - sources.size} piece(s) that can't run in a clone")
         val takenDrawables = if (iconPng != null) sources.maxOf(::highestDrawableEntry) else -1
 
         sources.forEachIndexed { index, src ->
