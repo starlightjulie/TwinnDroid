@@ -114,6 +114,7 @@
     <string name="open_settings">ترتیبات کھولیں</string>
     <string name="access_sheet_tip">مشورہ: ترتیبات میں Shizuku کو اجازت ہو تو TwinnDroid یہ ایک تھپتھپاہٹ میں دے سکتا ہے۔</string>
     <string name="err_package_invalid">پیکیج نام درست نہیں</string>
+    <string name="err_package_installed">اصل ایپ اس فون پر پہلے سے موجود ہے، اس لیے اس کا نام استعمال میں ہے۔ پہلے اسے ہر جگہ سے اَن انسٹال کریں، یا کوئی دوسرا پیکیج استعمال کریں۔</string>
     <string name="err_package_same">اصل پیکیج سے مختلف ہونا چاہیے</string>
     <string name="err_package_used">دوسرا کلون پہلے سے یہ پیکیج استعمال کر رہا ہے</string>
     <string name="err_name_empty">نام خالی نہیں ہو سکتا</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">یہ ایپ Google Play Integrity یا SafetyNet استعمال کرتی ہے۔ کلون مختلف کلید سے سائن ہوتا ہے، اس لیے ایپ کھلنے پر بھی سائن اِن یا اینٹی چیٹ انکار کر سکتا ہے۔</string>
     <string name="identity">شناخت</string>
     <string name="app_name_label">ایپ کا نام</string>
+    <string name="package_keep_original">اصل پیکیج کا نام رکھیں</string>
+    <string name="package_original_hint">TwinnDroid کے دستخط کے ساتھ اصل ایپ ہی کی طرح انسٹال ہوتی ہے۔ Play Store اسے اپ ڈیٹ نہیں کر سکتا، اور اصل ایپ اس کے ساتھ انسٹال نہیں ہو سکتی۔</string>
     <string name="package_name">پیکیج نام</string>
     <string name="package_change_warning">اسے بدلنے سے موجودہ کلون اپ ڈیٹ ہونے کے بجائے نئی ایپ (نیا ڈیٹا) بنے گی۔</string>
     <string name="package_hint">ہر کلون کا منفرد پیکیج ہونا چاہیے۔ یہی اس کا لاگ اِن الگ رکھتا ہے۔</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">جگنو</string>
     <string name="bg_bokeh">بوکے</string>
     <string name="bg_meteors">شہاب ثاقب</string>
+    <string name="bg_candy">کینڈی کین</string>
+    <string name="bg_lights">کرسمس کی روشنیاں</string>
     <string name="bg_random">بے ترتیب</string>
     <string name="aspect_primary">نمایاں رنگ</string>
     <string name="aspect_primary_desc">بٹن، سوئچ اور ہائی لائٹس</string>
@@ -598,31 +603,17 @@
     <string name="whats_new_fixed_h">درست کیا گیا</string>
     <string name="whats_new_removed_h">ہٹایا گیا</string>
     <string name="whats_new_full">مکمل چینج لاگ</string>
-    <string-array name="whats_new_latest">
-        <item>ہلکی اسپیسز: نئی اسپیسز میں اب YouTube، کیمرا اور گیلری جیسی ہر پہلے سے موجود ایپ کی کاپی نہیں آتی۔ پرانی اسپیسز کے لیے، اسپیس کے مینو میں اضافی ایپس ہٹائیں استعمال کریں۔</item>
-        <item>اپ ڈیٹ اطلاع: اگر TwinnDroid خود اپ ڈیٹس ڈاؤن لوڈ کرنے کے لیے سیٹ نہیں ہے، تو نیا ورژن آنے پر وہ ایک اطلاع بھیجتا ہے۔</item>
-        <item>ایپ شامل کریں فہرست: سینڈ باکس میں اب یہ صرف ایک حصے سے نہیں بلکہ کہیں سے بھی اسکرول ہوتی ہے۔</item>
-        <item>کلون اپ ڈیٹ کی اطلاعات اب آپ کی زبان میں ہیں۔</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>اسپیسز: جن فونز میں اجازت ہو وہاں سینڈ باکس ٹیب اضافی اسپیسز بنا سکتا ہے۔ ایپس بغیر بدلے اپنے ڈیٹا کے ساتھ اندر جاتی ہیں، اس لیے کلون سے انکار کرنے والی ایپس بھی ایک سے زیادہ بار چل سکتی ہیں۔</item>
-        <item>اسپیس کی ایپس کے شارٹ کٹ: ایپ کے مینو سے شامل کریں، یا اپنے لانچر میں سینڈ باکس ایپ کے نیچے سے۔</item>
-        <item>اسپیسز کے لیے مزید: ایڈیٹر سے اصل ایپ کو کسی اسپیس میں انسٹال کریں، اور کسی اسپیس کو ری اسٹارٹ تک روکیں۔</item>
-        <item>مسئلے کی رپورٹ کریں: ترتیبات → مدد اور رائے آپ کی ایپ، ورژن اور فون کی معلومات سے پہلے سے بھرا ہوا GitHub فارم کھولتا ہے۔ جب تک آپ GitHub پر جمع نہ کرائیں، کچھ نہیں بھیجا جاتا۔</item>
-        <item>ایپ کے اندر اپ ڈیٹس: بطورِ ڈیفالٹ بند۔ اسے ترتیبات → اپ ڈیٹس میں آن کریں تو TwinnDroid سرکاری اپ ڈیٹ ڈاؤن لوڈ کرتا ہے، جانچتا ہے کہ وہ میری کلید سے سائن شدہ ہے، پھر Android آپ سے پوچھتا ہے۔</item>
-        <item>ایپ میں Lab حاصل کریں: ایپ کے اندر اپ ڈیٹس والا ہی سوئچ استعمال کرتا ہے، اور Android کا انسٹالر کھلنے سے پہلے Lab کی اپنی کلید جانچتا ہے۔</item>
-        <item>یہ شروع کیوں نہیں ہو رہی؟ یہ کلون کے مینو میں ہے، اور بلڈ کے بعد ٹیسٹ لانچ پر۔ یہ کلون کو چند سیکنڈ چلاتا ہے اور آسان الفاظ میں بتاتا ہے کہ وہ کیوں بند ہوا۔</item>
-        <item>TwinnDroid Lab: ایک تجرباتی ساتھی ایپ اور الگ ڈاؤن لوڈ، جس میں Lab میں کھولیں کا لنک ہے۔</item>
-        <item>پہلی بار کی تجاویز: نئی انسٹالیشن پر ہر اسکرین پر ایک بار دکھائی دیتی ہیں۔ کسی بھی وقت چھوڑ دیں، اور ترتیبات → مدد اور رائے → تجاویز دوبارہ دکھائیں سے واپس لائیں۔</item>
-        <item>اوپننگ اینیمیشن: آپ کی تھیم کے رنگوں میں ایک مختصر انٹرو۔ ظاہری شکل میں یا مرکزی ترتیبات اسکرین پر بند، تیز یا ڈیفالٹ چنیں۔</item>
-        <item>نیا کیا ہے: یہ فہرست، یہیں ترتیبات میں۔</item>
+        <item>میری کرسمس: سب کو تہوار مبارک، اور TwinnDroid استعمال کرنے کا شکریہ!</item>
+        <item>کینڈی کین اور کرسمس کی روشنیاں: دو نئے پری سیٹ، ہر ایک کا اپنا متحرک پس منظر اور ایپ آئیکن ہے۔</item>
+        <item>اصل پیکیج کا نام: فائل سے درآمد کی گئی ایپ اپنا پیکیج نام رکھ سکتی ہے، بشرطیکہ اصل ایپ آپ کے فون پر نہ ہو۔</item>
+        <item>Lab میں فائلیں: TwinnDroid Lab اب .apk، .apks، .xapk اور .apkm فائلوں سے ایپس شامل کر سکتی ہے۔</item>
+        <item>Lab میں کرسمس: تہوار کے دونوں انداز TwinnDroid Lab میں بھی ہیں۔</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>بیک اپس: اسپیسز اب آپ کے بیک اپس میں ہیں، اور بحال کرتے وقت انہیں دوبارہ بنانے کی پیشکش ہوتی ہے۔ ان کا ڈیٹا اور لاگ ان بیک اپ میں نہیں ہیں، اس لیے وہ نئے سرے سے شروع ہوتے ہیں۔</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku انسٹالیشنز اب ٹائم آؤٹ نہیں ہوتیں۔</item>
-        <item>خصوصی رسائی اب Android 8 اور 9 پر درست دکھائی دیتی ہے۔</item>
+        <item>Facebook اور Instagram کلونز: ان کا اندرونی براؤزر اب شامل نہیں کیا جاتا، کیونکہ اس سے پورا کلون کریش ہو سکتا تھا۔</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

@@ -43,6 +43,8 @@
     <string name="lab_err_generic">出咗啲問題：%1$s</string>
     <string name="lab_err_not_installed">呢個應用程式冇安裝喺呢部手機。</string>
     <string name="lab_err_add">加唔到個應用程式：%1$s</string>
+    <string name="lab_err_file">無法加入該檔案。Lab 需要完整的應用程式：.apk、.apks、.xapk 或未加密的 .apkm。</string>
+    <string name="lab_err_file_cpu">該應用程式不適用於此手機的處理器。</string>
     <string name="lab_err_open">開唔到 %1$s。</string>
     <string name="lab_err_delete">刪除唔到個空間：%1$s</string>
     <string name="lab_err_remove">移除唔到 %1$s。</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">加一個 App</string>
+    <string name="lab_pick_file">從檔案加入</string>
     <string name="lab_pick_search">搵 App</string>
     <string name="lab_pick_system">顯示系統 App</string>
     <string name="lab_pick_error">讀取唔到你部手機上面嘅應用程式。</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">跟系統</string>
     <string name="lab_set_mode_light">淺色</string>
     <string name="lab_set_mode_dark">深色</string>
+    <string name="lab_set_backdrop">背景動畫</string>
+    <string name="lab_backdrop_none">冇</string>
+    <string name="lab_backdrop_candy">拐杖糖</string>
+    <string name="lab_backdrop_lights">聖誕燈飾</string>
+    <string name="lab_set_icon">App 圖示</string>
+    <string name="lab_set_icon_body">離開 Lab 之後新圖示先會生效。主畫面嘅 Lab 捷徑可能會唔見咗；喺 App 抽屜再加過就得。</string>
     <string name="lab_set_wallpaper">桌布顏色</string>
     <string name="lab_set_wallpaper_hint">用你桌布嘅顏色，而唔係預設配色。</string>
     <string name="lab_set_gms">Google 服務</string>

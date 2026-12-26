@@ -43,6 +43,8 @@
     <string name="lab_err_generic">काहीतरी चुकले: %1$s</string>
     <string name="lab_err_not_installed">तो ॲप या फोनवर इन्स्टॉल केलेला नाही.</string>
     <string name="lab_err_add">ॲप जोडता आला नाही: %1$s</string>
+    <string name="lab_err_file">ती फाइल जोडता आली नाही. Lab ला पूर्ण ॲप हवे: .apk, .apks, .xapk किंवा एन्क्रिप्ट न केलेली .apkm.</string>
+    <string name="lab_err_file_cpu">ते ॲप या फोनच्या प्रोसेसरसाठी बनवलेले नाही.</string>
     <string name="lab_err_open">%1$s उघडता आले नाही.</string>
     <string name="lab_err_delete">स्पेस हटवता आला नाही: %1$s</string>
     <string name="lab_err_remove">%1$s काढता आले नाही.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">ॲप जोडा</string>
+    <string name="lab_pick_file">फाइलमधून</string>
     <string name="lab_pick_search">ॲप्स शोधा</string>
     <string name="lab_pick_system">सिस्टम ॲप्स दाखवा</string>
     <string name="lab_pick_error">तुमच्या फोनवरील ॲप्स वाचता आले नाहीत.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">सिस्टम</string>
     <string name="lab_set_mode_light">फिकट</string>
     <string name="lab_set_mode_dark">गडद</string>
+    <string name="lab_set_backdrop">पार्श्वभूमी अ‍ॅनिमेशन</string>
+    <string name="lab_backdrop_none">काहीही नाही</string>
+    <string name="lab_backdrop_candy">कँडी केन</string>
+    <string name="lab_backdrop_lights">ख्रिसमस दिवे</string>
+    <string name="lab_set_icon">अ‍ॅप आयकन</string>
+    <string name="lab_set_icon_body">Lab मधून बाहेर पडल्यावर नवीन आयकन लागू होईल. होम स्क्रीनवरील Lab शॉर्टकट गायब होऊ शकतो; तो अ‍ॅप ड्रॉवरमधून पुन्हा जोडा.</string>
     <string name="lab_set_wallpaper">वॉलपेपरचे रंग</string>
     <string name="lab_set_wallpaper_hint">प्रीसेटऐवजी तुमच्या वॉलपेपरचे रंग वापरा.</string>
     <string name="lab_set_gms">Google सेवा</string>

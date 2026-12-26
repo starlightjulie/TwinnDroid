@@ -43,6 +43,8 @@
     <string name="lab_err_generic">문제가 생겼습니다: %1$s</string>
     <string name="lab_err_not_installed">그 앱은 이 휴대폰에 설치되어 있지 않습니다.</string>
     <string name="lab_err_add">앱을 추가하지 못했습니다: %1$s</string>
+    <string name="lab_err_file">파일을 추가할 수 없습니다. Lab에는 완전한 앱이 필요합니다: .apk, .apks, .xapk 또는 암호화되지 않은 .apkm.</string>
+    <string name="lab_err_file_cpu">이 휴대전화의 프로세서용으로 만들어진 앱이 아닙니다.</string>
     <string name="lab_err_open">%1$s을(를) 열지 못했습니다.</string>
     <string name="lab_err_delete">공간을 삭제하지 못했습니다: %1$s</string>
     <string name="lab_err_remove">%1$s을(를) 삭제하지 못했습니다.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">앱 추가</string>
+    <string name="lab_pick_file">파일에서</string>
     <string name="lab_pick_search">앱 검색</string>
     <string name="lab_pick_system">시스템 앱 표시</string>
     <string name="lab_pick_error">휴대폰의 앱을 읽지 못했습니다.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">시스템</string>
     <string name="lab_set_mode_light">라이트</string>
     <string name="lab_set_mode_dark">다크</string>
+    <string name="lab_set_backdrop">배경 애니메이션</string>
+    <string name="lab_backdrop_none">없음</string>
+    <string name="lab_backdrop_candy">캔디 케인</string>
+    <string name="lab_backdrop_lights">크리스마스 전구</string>
+    <string name="lab_set_icon">앱 아이콘</string>
+    <string name="lab_set_icon_body">새 아이콘은 Lab를 나갈 때 적용됩니다. 홈 화면의 Lab 바로가기가 사라질 수 있으니 앱 서랍에서 다시 추가하세요.</string>
     <string name="lab_set_wallpaper">배경화면 색상</string>
     <string name="lab_set_wallpaper_hint">프리셋 대신 배경화면의 색상을 사용합니다.</string>
     <string name="lab_set_gms">Google 서비스</string>

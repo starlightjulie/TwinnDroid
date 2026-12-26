@@ -43,6 +43,8 @@
     <string name="lab_err_generic">Что-то пошло не так: %1$s</string>
     <string name="lab_err_not_installed">Это приложение не установлено на этом телефоне.</string>
     <string name="lab_err_add">Не удалось добавить приложение: %1$s</string>
+    <string name="lab_err_file">Не удалось добавить этот файл. Lab нужно приложение целиком: .apk, .apks, .xapk или незашифрованный .apkm.</string>
+    <string name="lab_err_file_cpu">Это приложение не рассчитано на процессор этого телефона.</string>
     <string name="lab_err_open">Не удалось открыть %1$s.</string>
     <string name="lab_err_delete">Не удалось удалить пространство: %1$s</string>
     <string name="lab_err_remove">Не удалось удалить %1$s.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">Добавить приложение</string>
+    <string name="lab_pick_file">Из файла</string>
     <string name="lab_pick_search">Поиск приложений</string>
     <string name="lab_pick_system">Показать системные</string>
     <string name="lab_pick_error">Не удалось прочитать приложения на вашем телефоне.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">Системная</string>
     <string name="lab_set_mode_light">Светлая</string>
     <string name="lab_set_mode_dark">Тёмная</string>
+    <string name="lab_set_backdrop">Анимация фона</string>
+    <string name="lab_backdrop_none">Нет</string>
+    <string name="lab_backdrop_candy">Леденцы</string>
+    <string name="lab_backdrop_lights">Гирлянды</string>
+    <string name="lab_set_icon">Значок приложения</string>
+    <string name="lab_set_icon_body">Новый значок применится, когда вы выйдете из Lab. Ярлык Lab на главном экране может пропасть; добавьте его снова из меню приложений.</string>
     <string name="lab_set_wallpaper">Цвета обоев</string>
     <string name="lab_set_wallpaper_hint">Использовать цвета ваших обоев вместо готовой схемы.</string>
     <string name="lab_set_gms">Сервисы Google</string>

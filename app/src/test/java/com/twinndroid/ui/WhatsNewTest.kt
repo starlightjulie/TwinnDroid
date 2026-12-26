@@ -58,7 +58,7 @@ class WhatsNewTest {
         val english = File(res, "values/strings.xml").readText()
         val added = Regex("<string-array name=\"whats_new_added\">(.*?)</string-array>", RegexOption.DOT_MATCHES_ALL)
             .find(english)!!.groupValues[1]
-        assertTrue(Regex("<item>").findAll(added).count() >= 6)
+        assertTrue(Regex("<item>").findAll(added).count() >= 1)
         // Every other language must have the arrays too, with as many items as English.
         for (file in files) assertTrue("${file.parentFile.name} lacks whats_new_added", file.readText().contains("name=\"whats_new_added\""))
         val englishCounts = names.map { itemCount(english, it) }

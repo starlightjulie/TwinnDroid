@@ -114,6 +114,7 @@
     <string name="open_settings">Ayarları aç</string>
     <string name="access_sheet_tip">İpucu: Ayarlar\'da Shizuku yetkiliyse TwinnDroid bunları tek dokunuşla verebilir.</string>
     <string name="err_package_invalid">Geçerli bir paket adı değil</string>
+    <string name="err_package_installed">Orijinali zaten bu telefonda, bu yüzden adı kullanımda. Önce her yerden kaldırın ya da farklı bir paket kullanın.</string>
     <string name="err_package_same">Orijinal paketten farklı olmalı</string>
     <string name="err_package_used">Bu paketi başka bir klon kullanıyor</string>
     <string name="err_name_empty">Ad boş olamaz</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">Bu uygulama Google Play Integrity veya SafetyNet kullanıyor. Klon farklı bir anahtarla imzalandığı için uygulama açılsa bile oturum açma veya hile önleme çalışmayabilir.</string>
     <string name="identity">Kimlik</string>
     <string name="app_name_label">Uygulama adı</string>
+    <string name="package_keep_original">Orijinal paket adını koru</string>
+    <string name="package_original_hint">TwinnDroid imzasıyla uygulamanın kendisi olarak yüklenir. Play Store güncelleyemez ve orijinali yanına yüklenemez.</string>
     <string name="package_name">Paket adı</string>
     <string name="package_change_warning">Bunu değiştirmek mevcut klonu güncellemek yerine yeni bir uygulama (sıfır veri) oluşturur.</string>
     <string name="package_hint">Her klonun benzersiz bir paketi olmalı. Oturumu ayrı tutan budur.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">Ateş böcekleri</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Meteorlar</string>
+    <string name="bg_candy">Baston şekerler</string>
+    <string name="bg_lights">Noel ışıkları</string>
     <string name="bg_random">Rastgele</string>
     <string name="aspect_primary">Vurgu</string>
     <string name="aspect_primary_desc">Düğmeler, anahtarlar ve vurgular</string>
@@ -598,31 +603,17 @@
     <string name="whats_new_fixed_h">Düzeltildi</string>
     <string name="whats_new_removed_h">Kaldırıldı</string>
     <string name="whats_new_full">Tam değişiklik günlüğü</string>
-    <string-array name="whats_new_latest">
-        <item>Daha hafif alanlar: Yeni alanlar artık YouTube, Kamera ve Galeri gibi her yerleşik uygulamanın bir kopyasıyla gelmiyor. Eski alanlar için alanın menüsündeki Fazla uygulamaları kaldır\'ı kullan.</item>
-        <item>Güncelleme bildirimi: TwinnDroid güncellemeleri kendisi indirecek şekilde ayarlı değilse, yeni sürüm çıktığında bir bildirim gönderir.</item>
-        <item>Uygulama ekle listesi: Sandbox\'ta artık yalnızca bir kısmından değil, her yerinden kayıyor.</item>
-        <item>Klon güncelleme bildirimleri artık senin dilinde.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>Alanlar: Korumalı alan sekmesi, izin veren telefonlarda ek alanlar oluşturabilir. Uygulamalar kendi verileriyle ve değiştirilmeden girer, böylece klonu reddeden uygulamalar da birden fazla kez çalışabilir.</item>
-        <item>Alan uygulamalarına kısayollar: uygulamanın menüsünden ekle ya da başlatıcında Korumalı alan uygulaması altından bul.</item>
-        <item>Alanlar için daha fazlası: orijinal uygulamayı düzenleyiciden bir alana kur ve bir alanı yeniden başlatmaya kadar duraklat.</item>
-        <item>Sorun bildir: Ayarlar → Yardım ve geri bildirim, uygulaman, sürümün ve telefonunla önceden doldurulmuş bir GitHub formu açar. GitHub\'da sen göndermeden hiçbir şey gönderilmez.</item>
-        <item>Uygulama içi güncellemeler: varsayılan olarak kapalı. Ayarlar → Güncellemeler bölümünden aç; TwinnDroid resmi güncellemeyi indirir, benim anahtarımla imzalandığını kontrol eder, sonra Android sana sorar.</item>
-        <item>Lab\'ı uygulamada indir: uygulama içi güncellemelerle aynı anahtarı kullanır ve Android\'in yükleyicisi açılmadan önce Lab\'ın kendi anahtarını kontrol eder.</item>
-        <item>Neden başlamıyor? Bir klonun menüsünde ve derlemeden sonra Test başlatma ekranında. Klonu birkaç saniye çalıştırır ve neden kapandığını sade sözlerle söyler.</item>
-        <item>TwinnDroid Lab: deneysel bir yardımcı uygulama ve ayrı bir indirme; Lab\'da aç bağlantısı var.</item>
-        <item>İlk seferlik ipuçları: yeni kurulumda ekran başına bir kez görünür. İstediğin zaman atla, Ayarlar → Yardım ve geri bildirim → İpuçlarını tekrar göster ile geri getir.</item>
-        <item>Açılış animasyonu: tema renklerinde kısa bir giriş. Görünüm\'de veya ana Ayarlar ekranında Kapalı, Hızlı veya Varsayılan seç.</item>
-        <item>Yenilikler: bu liste, tam burada Ayarlar\'da.</item>
+        <item>Mutlu Noeller: herkese iyi tatiller, TwinnDroid kullandığınız için teşekkürler!</item>
+        <item>Baston şeker ve Noel ışıkları: her birinin kendi hareketli arka planı ve uygulama simgesi olan iki yeni tema.</item>
+        <item>Orijinal paket adı: dosyadan içe aktarılan bir uygulama, orijinali telefonunuzda olmadığı sürece paket adını koruyabilir.</item>
+        <item>Lab\'de dosyalar: TwinnDroid Lab artık .apk, .apks, .xapk ve .apkm dosyalarından uygulama ekleyebiliyor.</item>
+        <item>Lab\'de Noel: iki bayram görünümü de TwinnDroid Lab\'de var.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>Yedekler: alanlar artık yedeklerinde ve geri yüklerken onları yeniden oluşturmayı önerir. Verileri ve oturumları yedekte yok, bu yüzden sıfırdan başlarlar.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku kurulumları artık zaman aşımına uğramıyor.</item>
-        <item>Özel erişim artık Android 8 ve 9\'da doğru görünüyor.</item>
+        <item>Facebook ve Instagram klonları: tüm klonu çökertebildiği için yerleşik tarayıcıları artık dahil edilmiyor.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

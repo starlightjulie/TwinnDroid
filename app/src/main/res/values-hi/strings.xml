@@ -114,6 +114,7 @@
     <string name="open_settings">सेटिंग्स खोलें</string>
     <string name="access_sheet_tip">सुझाव: सेटिंग्स में Shizuku को अनुमति देने पर TwinnDroid इन्हें एक टैप में दे सकता है।</string>
     <string name="err_package_invalid">पैकेज नाम मान्य नहीं है</string>
+    <string name="err_package_installed">मूल ऐप इस फ़ोन पर पहले से है, इसलिए उसका नाम लिया जा चुका है। पहले उसे हर जगह से अनइंस्टॉल करें या कोई दूसरा पैकेज इस्तेमाल करें।</string>
     <string name="err_package_same">मूल पैकेज से अलग होना चाहिए</string>
     <string name="err_package_used">दूसरा क्लोन पहले से यह पैकेज इस्तेमाल करता है</string>
     <string name="err_name_empty">नाम खाली नहीं हो सकता</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">यह ऐप Google Play Integrity या SafetyNet इस्तेमाल करता है। क्लोन अलग कुंजी से साइन होता है, इसलिए ऐप खुलने पर भी साइन-इन या एंटी-चीट मना कर सकता है।</string>
     <string name="identity">पहचान</string>
     <string name="app_name_label">ऐप का नाम</string>
+    <string name="package_keep_original">मूल पैकेज नाम रखें</string>
+    <string name="package_original_hint">TwinnDroid के हस्ताक्षर के साथ मूल ऐप की तरह ही इंस्टॉल होता है। Play Store इसे अपडेट नहीं कर सकता, और मूल ऐप इसके साथ इंस्टॉल नहीं हो सकता।</string>
     <string name="package_name">पैकेज नाम</string>
     <string name="package_change_warning">इसे बदलने से मौजूदा क्लोन अपडेट होने के बजाय नया ऐप (नया डेटा) बनेगा।</string>
     <string name="package_hint">हर क्लोन का अलग पैकेज होना चाहिए। इसी से उसका लॉगिन अलग रहता है।</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">जुगनू</string>
     <string name="bg_bokeh">बोके</string>
     <string name="bg_meteors">उल्काएं</string>
+    <string name="bg_candy">कैंडी केन</string>
+    <string name="bg_lights">क्रिसमस लाइट्स</string>
     <string name="bg_random">रैंडम</string>
     <string name="aspect_primary">मुख्य रंग</string>
     <string name="aspect_primary_desc">बटन, स्विच और हाइलाइट</string>
@@ -598,31 +603,17 @@
     <string name="whats_new_fixed_h">ठीक किया गया</string>
     <string name="whats_new_removed_h">हटाया गया</string>
     <string name="whats_new_full">पूरा चेंजलॉग</string>
-    <string-array name="whats_new_latest">
-        <item>हल्के स्पेस: नए स्पेस में अब YouTube, कैमरा और गैलरी जैसे हर पहले से मौजूद ऐप की कॉपी नहीं आती। पुराने स्पेस के लिए, स्पेस के मेन्यू में अतिरिक्त ऐप हटाएँ इस्तेमाल करें।</item>
-        <item>अपडेट सूचना: अगर TwinnDroid खुद अपडेट डाउनलोड करने के लिए सेट नहीं है, तो नया वर्शन आने पर यह एक सूचना भेजता है।</item>
-        <item>ऐप जोड़ें सूची: सैंडबॉक्स में अब यह कहीं से भी स्क्रॉल होती है, सिर्फ़ एक हिस्से से नहीं।</item>
-        <item>क्लोन अपडेट की सूचनाएँ अब आपकी भाषा में हैं।</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>स्पेस: जिन फ़ोन में इजाज़त है, उनमें सैंडबॉक्स टैब अतिरिक्त स्पेस बना सकता है। ऐप बिना बदले अपने डेटा के साथ जाते हैं, इसलिए क्लोन से मना करने वाले ऐप भी एक से ज़्यादा बार चल सकते हैं।</item>
-        <item>स्पेस के ऐप के शॉर्टकट: ऐप के मेनू से जोड़ें, या अपने लॉन्चर में सैंडबॉक्स ऐप के नीचे से।</item>
-        <item>स्पेस के लिए और: एडिटर से असली ऐप को किसी स्पेस में इंस्टॉल करें, और किसी स्पेस को रीस्टार्ट तक रोकें।</item>
-        <item>समस्या की रिपोर्ट करें: सेटिंग्स → मदद और फ़ीडबैक आपके ऐप, वर्ज़न और फ़ोन की जानकारी पहले से भरा GitHub फ़ॉर्म खोलता है। जब तक आप GitHub पर सबमिट नहीं करते, कुछ नहीं भेजा जाता।</item>
-        <item>ऐप के अंदर अपडेट: डिफ़ॉल्ट रूप से बंद। इसे सेटिंग्स → अपडेट में चालू करें, तो TwinnDroid आधिकारिक अपडेट डाउनलोड करता है, जाँचता है कि वह मेरी कुंजी से साइन है, फिर Android आपसे पूछता है।</item>
-        <item>ऐप में Lab पाएँ: यह ऐप के अंदर अपडेट वाला ही स्विच इस्तेमाल करता है, और Android का इंस्टॉलर खुलने से पहले Lab की अपनी कुंजी जाँचता है।</item>
-        <item>यह शुरू क्यों नहीं हो रहा? यह क्लोन के मेनू में है, और बिल्ड के बाद टेस्ट लॉन्च पर। यह क्लोन को कुछ सेकंड चलाता है और आसान शब्दों में बताता है कि वह क्यों बंद हुआ।</item>
-        <item>TwinnDroid Lab: एक प्रयोगात्मक साथी ऐप और अलग डाउनलोड, जिसमें Lab में खोलें लिंक है।</item>
-        <item>पहली बार के सुझाव: नए इंस्टॉल पर हर स्क्रीन पर एक बार दिखते हैं। इन्हें कभी भी छोड़ें, और सेटिंग्स → मदद और फ़ीडबैक → सुझाव फिर से दिखाएँ से वापस लाएँ।</item>
-        <item>ओपनिंग एनिमेशन: आपकी थीम के रंगों में एक छोटा इंट्रो। रूप-रंग में या मुख्य सेटिंग्स स्क्रीन पर बंद, तेज़ या डिफ़ॉल्ट चुनें।</item>
-        <item>नया क्या है: यह सूची, यहीं सेटिंग्स में।</item>
+        <item>मेरी क्रिसमस: सभी को त्योहारों की शुभकामनाएँ, और TwinnDroid इस्तेमाल करने के लिए धन्यवाद!</item>
+        <item>कैंडी केन और क्रिसमस लाइट्स: दो नए प्रीसेट, हर एक का अपना चलता बैकग्राउंड और ऐप आइकन है।</item>
+        <item>मूल पैकेज नाम: फ़ाइल से इंपोर्ट किया गया ऐप अपना पैकेज नाम रख सकता है, बशर्ते मूल ऐप आपके फ़ोन पर न हो।</item>
+        <item>Lab में फ़ाइलें: TwinnDroid Lab अब .apk, .apks, .xapk और .apkm फ़ाइलों से ऐप जोड़ सकता है।</item>
+        <item>Lab में क्रिसमस: त्योहार के दोनों लुक TwinnDroid Lab में भी हैं।</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>बैकअप: स्पेस अब आपके बैकअप में हैं, और रीस्टोर करते समय उन्हें दोबारा बनाने का विकल्प मिलता है। उनका डेटा और लॉगिन बैकअप में नहीं हैं, इसलिए वे नए सिरे से शुरू होते हैं।</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku से इंस्टॉल अब टाइमआउट नहीं होते।</item>
-        <item>विशेष अनुमति अब Android 8 और 9 पर सही दिखती है।</item>
+        <item>Facebook और Instagram क्लोन: इनका बिल्ट-इन ब्राउज़र अब छोड़ दिया जाता है, क्योंकि उससे पूरा क्लोन क्रैश हो सकता था।</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

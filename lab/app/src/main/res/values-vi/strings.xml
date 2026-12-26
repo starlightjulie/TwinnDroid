@@ -43,6 +43,8 @@
     <string name="lab_err_generic">Đã xảy ra lỗi: %1$s</string>
     <string name="lab_err_not_installed">Ứng dụng đó chưa được cài trên điện thoại này.</string>
     <string name="lab_err_add">Không thêm được ứng dụng: %1$s</string>
+    <string name="lab_err_file">Không thể thêm tệp đó. Lab cần một ứng dụng đầy đủ: .apk, .apks, .xapk hoặc .apkm không mã hóa.</string>
+    <string name="lab_err_file_cpu">Ứng dụng đó không dành cho bộ xử lý của điện thoại này.</string>
     <string name="lab_err_open">Không mở được %1$s.</string>
     <string name="lab_err_delete">Không xóa được không gian: %1$s</string>
     <string name="lab_err_remove">Không gỡ được %1$s.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">Thêm một ứng dụng</string>
+    <string name="lab_pick_file">Từ tệp</string>
     <string name="lab_pick_search">Tìm ứng dụng</string>
     <string name="lab_pick_system">Hiện ứng dụng hệ thống</string>
     <string name="lab_pick_error">Không đọc được các ứng dụng trên điện thoại của bạn.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">Hệ thống</string>
     <string name="lab_set_mode_light">Sáng</string>
     <string name="lab_set_mode_dark">Tối</string>
+    <string name="lab_set_backdrop">Hiệu ứng nền</string>
+    <string name="lab_backdrop_none">Không</string>
+    <string name="lab_backdrop_candy">Kẹo gậy</string>
+    <string name="lab_backdrop_lights">Đèn Giáng sinh</string>
+    <string name="lab_set_icon">Biểu tượng ứng dụng</string>
+    <string name="lab_set_icon_body">Biểu tượng mới được áp dụng khi bạn rời Lab. Lối tắt Lab trên màn hình chính có thể biến mất; hãy thêm lại từ ngăn ứng dụng.</string>
     <string name="lab_set_wallpaper">Màu hình nền</string>
     <string name="lab_set_wallpaper_hint">Dùng màu của hình nền thay cho bảng màu có sẵn.</string>
     <string name="lab_set_gms">Dịch vụ Google</string>

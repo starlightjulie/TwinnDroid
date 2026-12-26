@@ -43,6 +43,8 @@
     <string name="lab_err_generic">Etwas ist schiefgelaufen: %1$s</string>
     <string name="lab_err_not_installed">Diese App ist auf diesem Handy nicht installiert.</string>
     <string name="lab_err_add">Die App konnte nicht hinzugefügt werden: %1$s</string>
+    <string name="lab_err_file">Diese Datei konnte nicht hinzugefügt werden. Lab braucht eine vollständige App: .apk, .apks, .xapk oder eine unverschlüsselte .apkm.</string>
+    <string name="lab_err_file_cpu">Diese App ist nicht für den Prozessor dieses Handys gemacht.</string>
     <string name="lab_err_open">%1$s konnte nicht geöffnet werden.</string>
     <string name="lab_err_delete">Der Bereich konnte nicht gelöscht werden: %1$s</string>
     <string name="lab_err_remove">%1$s konnte nicht entfernt werden.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">App hinzufügen</string>
+    <string name="lab_pick_file">Aus einer Datei</string>
     <string name="lab_pick_search">Apps suchen</string>
     <string name="lab_pick_system">System-Apps anzeigen</string>
     <string name="lab_pick_error">Die Apps auf deinem Handy konnten nicht gelesen werden.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">System</string>
     <string name="lab_set_mode_light">Hell</string>
     <string name="lab_set_mode_dark">Dunkel</string>
+    <string name="lab_set_backdrop">Hintergrundanimation</string>
+    <string name="lab_backdrop_none">Keine</string>
+    <string name="lab_backdrop_candy">Zuckerstangen</string>
+    <string name="lab_backdrop_lights">Weihnachtslichter</string>
+    <string name="lab_set_icon">App-Symbol</string>
+    <string name="lab_set_icon_body">Das neue Symbol wird übernommen, wenn du Lab verlässt. Eine Lab-Verknüpfung auf dem Startbildschirm kann verschwinden; füge sie aus der App-Übersicht wieder hinzu.</string>
     <string name="lab_set_wallpaper">Hintergrundfarben</string>
     <string name="lab_set_wallpaper_hint">Nutze die Farben deines Hintergrundbilds statt eines Presets.</string>
     <string name="lab_set_gms">Google-Dienste</string>

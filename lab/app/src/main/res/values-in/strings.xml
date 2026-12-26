@@ -43,6 +43,8 @@
     <string name="lab_err_generic">Terjadi kesalahan: %1$s</string>
     <string name="lab_err_not_installed">Aplikasi itu tidak terpasang di ponsel ini.</string>
     <string name="lab_err_add">Tidak bisa menambahkan aplikasi: %1$s</string>
+    <string name="lab_err_file">File itu tidak bisa ditambahkan. Lab butuh aplikasi lengkap: .apk, .apks, .xapk, atau .apkm yang tidak terenkripsi.</string>
+    <string name="lab_err_file_cpu">Aplikasi itu tidak dibuat untuk prosesor ponsel ini.</string>
     <string name="lab_err_open">Tidak bisa membuka %1$s.</string>
     <string name="lab_err_delete">Tidak bisa menghapus ruang: %1$s</string>
     <string name="lab_err_remove">Tidak bisa menghapus %1$s.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">Tambah aplikasi</string>
+    <string name="lab_pick_file">Dari file</string>
     <string name="lab_pick_search">Cari aplikasi</string>
     <string name="lab_pick_system">Tampilkan aplikasi sistem</string>
     <string name="lab_pick_error">Tidak bisa membaca aplikasi di ponselmu.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">Sistem</string>
     <string name="lab_set_mode_light">Terang</string>
     <string name="lab_set_mode_dark">Gelap</string>
+    <string name="lab_set_backdrop">Animasi latar</string>
+    <string name="lab_backdrop_none">Tidak ada</string>
+    <string name="lab_backdrop_candy">Permen tongkat</string>
+    <string name="lab_backdrop_lights">Lampu Natal</string>
+    <string name="lab_set_icon">Ikon aplikasi</string>
+    <string name="lab_set_icon_body">Ikon baru diterapkan saat kamu keluar dari Lab. Pintasan Lab di layar utama mungkin hilang; tambahkan lagi dari laci aplikasi.</string>
     <string name="lab_set_wallpaper">Warna wallpaper</string>
     <string name="lab_set_wallpaper_hint">Pakai warna wallpaper-mu, bukan preset.</string>
     <string name="lab_set_gms">Layanan Google</string>

@@ -114,6 +114,7 @@
     <string name="open_settings">Mở cài đặt</string>
     <string name="access_sheet_tip">Mẹo: khi Shizuku đã được cấp quyền trong Cài đặt, TwinnDroid có thể cấp chỉ với một chạm.</string>
     <string name="err_package_invalid">Tên gói không hợp lệ</string>
+    <string name="err_package_installed">Ứng dụng gốc đã có trên điện thoại này nên tên đã bị dùng. Hãy gỡ nó ở mọi nơi trước, hoặc dùng gói khác.</string>
     <string name="err_package_same">Phải khác gói gốc</string>
     <string name="err_package_used">Bản sao khác đã dùng gói này</string>
     <string name="err_name_empty">Tên không được để trống</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">Ứng dụng này dùng Google Play Integrity hoặc SafetyNet. Bản sao được ký bằng khóa khác nên đăng nhập hoặc chống gian lận có thể từ chối dù ứng dụng vẫn mở được.</string>
     <string name="identity">Danh tính</string>
     <string name="app_name_label">Tên ứng dụng</string>
+    <string name="package_keep_original">Giữ tên gói gốc</string>
+    <string name="package_original_hint">Cài như chính ứng dụng đó, do TwinnDroid ký. Play Store không thể cập nhật và không thể cài bản gốc bên cạnh.</string>
     <string name="package_name">Tên gói</string>
     <string name="package_change_warning">Đổi mục này sẽ tạo ứng dụng mới (dữ liệu trống) thay vì cập nhật bản sao hiện có.</string>
     <string name="package_hint">Mỗi bản sao cần một gói riêng. Đây là thứ giữ đăng nhập tách biệt.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">Đom đóm</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Sao băng</string>
+    <string name="bg_candy">Kẹo gậy</string>
+    <string name="bg_lights">Đèn Giáng sinh</string>
     <string name="bg_random">Ngẫu nhiên</string>
     <string name="aspect_primary">Màu nhấn</string>
     <string name="aspect_primary_desc">Nút, công tắc và điểm nhấn</string>
@@ -594,31 +599,17 @@
     <string name="whats_new_fixed_h">Đã sửa</string>
     <string name="whats_new_removed_h">Đã gỡ</string>
     <string name="whats_new_full">Nhật ký thay đổi đầy đủ</string>
-    <string-array name="whats_new_latest">
-        <item>Không gian gọn hơn: không gian mới không còn kèm bản sao của mọi ứng dụng có sẵn như YouTube, Máy ảnh và Thư viện. Với không gian cũ, dùng Gỡ ứng dụng thừa trong menu của không gian.</item>
-        <item>Thông báo cập nhật: nếu TwinnDroid không được đặt để tự tải bản cập nhật, nó gửi một thông báo khi có phiên bản mới.</item>
-        <item>Danh sách Thêm ứng dụng: trong sandbox giờ cuộn được từ bất kỳ chỗ nào, không chỉ một phần.</item>
-        <item>Thông báo cập nhật bản sao giờ hiện bằng ngôn ngữ của bạn.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>Không gian: tab Sandbox có thể tạo thêm không gian trên điện thoại cho phép. Ứng dụng vào nguyên bản cùng dữ liệu riêng, nên các ứng dụng từ chối bản sao vẫn chạy được nhiều lần.</item>
-        <item>Lối tắt đến ứng dụng trong không gian: thêm từ menu của ứng dụng, hoặc từ launcher của bạn ở mục Ứng dụng trong sandbox.</item>
-        <item>Thêm cho không gian: cài ứng dụng gốc vào một không gian từ trình chỉnh sửa, và tạm dừng một không gian đến khi khởi động lại.</item>
-        <item>Báo cáo sự cố: Cài đặt → Trợ giúp và phản hồi mở một biểu mẫu GitHub đã điền sẵn ứng dụng, phiên bản và điện thoại của bạn. Không có gì được gửi đi cho đến khi bạn gửi trên GitHub.</item>
-        <item>Cập nhật ngay trong ứng dụng: mặc định tắt. Bật trong Cài đặt → Cập nhật và TwinnDroid tải bản cập nhật chính thức, kiểm tra nó được ký bằng khóa của mình, rồi Android mới hỏi bạn.</item>
-        <item>Tải Lab ngay trong ứng dụng: dùng cùng công tắc với cập nhật trong ứng dụng, và kiểm tra khóa riêng của Lab trước khi trình cài đặt của Android mở ra.</item>
-        <item>Vì sao không chạy? Nó nằm trong menu của bản sao, và ở Khởi chạy thử sau khi dựng. Nó chạy bản sao vài giây và nói bằng lời đơn giản vì sao nó đóng.</item>
-        <item>TwinnDroid Lab: một ứng dụng đi kèm thử nghiệm và là bản tải riêng, có liên kết Mở trong Lab.</item>
-        <item>Gợi ý lần đầu: hiện một lần cho mỗi màn hình khi cài mới. Bỏ qua bất cứ lúc nào, và lấy lại từ Cài đặt → Trợ giúp và phản hồi → Hiện lại gợi ý.</item>
-        <item>Hiệu ứng mở đầu: một đoạn giới thiệu ngắn theo màu chủ đề của bạn. Chọn Tắt, Nhanh hoặc Mặc định trong Giao diện hoặc ở màn hình Cài đặt chính.</item>
-        <item>Có gì mới: danh sách này, ngay trong Cài đặt.</item>
+        <item>Giáng sinh vui vẻ: chúc mọi người kỳ nghỉ lễ an lành, và cảm ơn bạn đã dùng TwinnDroid!</item>
+        <item>Kẹo gậy và đèn Giáng sinh: hai giao diện mới, mỗi giao diện có nền chuyển động và biểu tượng ứng dụng riêng.</item>
+        <item>Tên gói gốc: ứng dụng nhập từ tệp có thể giữ tên gói của nó, miễn là bản gốc không có trên điện thoại.</item>
+        <item>Tệp trong Lab: TwinnDroid Lab giờ có thể thêm ứng dụng từ tệp .apk, .apks, .xapk và .apkm.</item>
+        <item>Giáng sinh trong Lab: cả hai giao diện lễ hội cũng có trong TwinnDroid Lab.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>Sao lưu: các không gian giờ nằm trong bản sao lưu của bạn, và khi khôi phục sẽ có đề nghị tạo lại. Dữ liệu và đăng nhập của chúng không có trong bản sao lưu, nên bắt đầu lại từ đầu.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Cài đặt qua Shizuku không còn bị quá thời gian.</item>
-        <item>Quyền truy cập đặc biệt giờ hiện đúng trên Android 8 và 9.</item>
+        <item>Bản sao Facebook và Instagram: trình duyệt tích hợp của chúng giờ được bỏ ra, vì nó có thể làm sập cả bản sao.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

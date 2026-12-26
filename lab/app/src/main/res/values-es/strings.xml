@@ -43,6 +43,8 @@
     <string name="lab_err_generic">Algo salió mal: %1$s</string>
     <string name="lab_err_not_installed">Esa app no está instalada en este teléfono.</string>
     <string name="lab_err_add">No se pudo añadir la app: %1$s</string>
+    <string name="lab_err_file">No se pudo añadir ese archivo. Lab necesita una app completa: .apk, .apks, .xapk o un .apkm sin cifrar.</string>
+    <string name="lab_err_file_cpu">Esa app no está hecha para el procesador de este teléfono.</string>
     <string name="lab_err_open">No se pudo abrir %1$s.</string>
     <string name="lab_err_delete">No se pudo eliminar el espacio: %1$s</string>
     <string name="lab_err_remove">No se pudo quitar %1$s.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">Añadir una app</string>
+    <string name="lab_pick_file">Desde un archivo</string>
     <string name="lab_pick_search">Buscar apps</string>
     <string name="lab_pick_system">Mostrar apps del sistema</string>
     <string name="lab_pick_error">No se pudieron leer las apps de tu teléfono.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">Sistema</string>
     <string name="lab_set_mode_light">Claro</string>
     <string name="lab_set_mode_dark">Oscuro</string>
+    <string name="lab_set_backdrop">Animación de fondo</string>
+    <string name="lab_backdrop_none">Ninguno</string>
+    <string name="lab_backdrop_candy">Bastones de caramelo</string>
+    <string name="lab_backdrop_lights">Luces de Navidad</string>
+    <string name="lab_set_icon">Icono de la app</string>
+    <string name="lab_set_icon_body">El nuevo icono se aplica al salir de Lab. Puede que desaparezca un acceso directo de Lab en tu pantalla de inicio; vuelve a añadirlo desde el cajón de apps.</string>
     <string name="lab_set_wallpaper">Colores del fondo de pantalla</string>
     <string name="lab_set_wallpaper_hint">Usa los colores de tu fondo de pantalla en lugar de un tema predefinido.</string>
     <string name="lab_set_gms">Servicios de Google</string>

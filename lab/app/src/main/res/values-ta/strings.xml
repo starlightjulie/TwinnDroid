@@ -43,6 +43,8 @@
     <string name="lab_err_generic">ஏதோ தவறு நடந்தது: %1$s</string>
     <string name="lab_err_not_installed">அந்த ஆப் இந்த போனில் நிறுவப்படவில்லை.</string>
     <string name="lab_err_add">ஆப்பைச் சேர்க்க முடியவில்லை: %1$s</string>
+    <string name="lab_err_file">அந்தக் கோப்பைச் சேர்க்க முடியவில்லை. Lab-க்கு முழுமையான ஆப் தேவை: .apk, .apks, .xapk அல்லது குறியாக்கப்படாத .apkm.</string>
+    <string name="lab_err_file_cpu">அந்த ஆப் இந்த மொபைலின் செயலிக்காக உருவாக்கப்படவில்லை.</string>
     <string name="lab_err_open">%1$s ஐத் திறக்க முடியவில்லை.</string>
     <string name="lab_err_delete">ஸ்பேஸை நீக்க முடியவில்லை: %1$s</string>
     <string name="lab_err_remove">%1$s ஐ அகற்ற முடியவில்லை.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">ஒரு ஆப்பைச் சேர்</string>
+    <string name="lab_pick_file">கோப்பிலிருந்து</string>
     <string name="lab_pick_search">ஆப்ஸைத் தேடு</string>
     <string name="lab_pick_system">சிஸ்டம் ஆப்ஸைக் காட்டு</string>
     <string name="lab_pick_error">உங்கள் போனில் உள்ள ஆப்களைப் படிக்க முடியவில்லை.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">சிஸ்டம்</string>
     <string name="lab_set_mode_light">வெளிர்</string>
     <string name="lab_set_mode_dark">இருள்</string>
+    <string name="lab_set_backdrop">பின்னணி அனிமேஷன்</string>
+    <string name="lab_backdrop_none">எதுவுமில்லை</string>
+    <string name="lab_backdrop_candy">கேண்டி கேன்</string>
+    <string name="lab_backdrop_lights">கிறிஸ்துமஸ் விளக்குகள்</string>
+    <string name="lab_set_icon">ஆப்ஸ் ஐகான்</string>
+    <string name="lab_set_icon_body">Lab-ஐ விட்டு வெளியேறும்போது புதிய ஐகான் பயன்படுத்தப்படும். முகப்புத் திரையில் உள்ள Lab குறுக்குவழி மறையலாம்; ஆப்ஸ் டிராயரிலிருந்து மீண்டும் சேர்க்கவும்.</string>
     <string name="lab_set_wallpaper">வால்பேப்பர் நிறங்கள்</string>
     <string name="lab_set_wallpaper_hint">முன்னமைவுக்குப் பதிலாக உங்கள் வால்பேப்பரின் நிறங்களைப் பயன்படுத்து.</string>
     <string name="lab_set_gms">Google சேவைகள்</string>

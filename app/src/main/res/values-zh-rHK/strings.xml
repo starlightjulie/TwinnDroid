@@ -114,6 +114,7 @@
     <string name="open_settings">開設定</string>
     <string name="access_sheet_tip">貼士：喺設定授權咗 Shizuku 嘅話，TwinnDroid 撳一下就授予到。</string>
     <string name="err_package_invalid">套件名稱無效</string>
+    <string name="err_package_installed">原應用程式已在此手機上，名稱已被佔用。請先從所有位置解除安裝，或使用其他套件名稱。</string>
     <string name="err_package_same">一定要同原裝套件唔同</string>
     <string name="err_package_used">已經有另一個分身用緊呢個套件</string>
     <string name="err_name_empty">名稱唔可以留空</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">呢個 App 用 Google Play Integrity 或者 SafetyNet。分身係用另一條金鑰簽名，所以就算開到，登入或者防作弊都可能唔俾你用。</string>
     <string name="identity">身份</string>
     <string name="app_name_label">App 名稱</string>
+    <string name="package_keep_original">保留原套件名稱</string>
+    <string name="package_original_hint">會以該應用程式本身安裝，由 TwinnDroid 簽署。Play 商店無法更新它，亦不能與原應用程式同時安裝。</string>
     <string name="package_name">套件名稱</string>
     <string name="package_change_warning">改咗呢個會整一個新 App（全新資料），而唔係更新現有嘅分身。</string>
     <string name="package_hint">每個分身都要獨一無二嘅套件，咁登入先會分開。</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">螢火蟲</string>
     <string name="bg_bokeh">散景</string>
     <string name="bg_meteors">流星</string>
+    <string name="bg_candy">拐杖糖</string>
+    <string name="bg_lights">聖誕燈飾</string>
     <string name="bg_random">隨機</string>
     <string name="aspect_primary">強調色</string>
     <string name="aspect_primary_desc">掣、開關同重點</string>
@@ -594,31 +599,17 @@
     <string name="whats_new_fixed_h">修正</string>
     <string name="whats_new_removed_h">移除</string>
     <string name="whats_new_full">完整更新日誌</string>
-    <string-array name="whats_new_latest">
-        <item>更輕嘅空間：新空間唔會再自帶每個內置 App 嘅副本，例如 YouTube、相機同相簿。舊空間可以喺空間選單用移除多餘 App。</item>
-        <item>更新提示：如果 TwinnDroid 冇設定自己下載更新，有新版本嗰陣會發一個通知。</item>
-        <item>加 App 列表：喺沙盒入面而家喺任何位置都可以捲動，唔止一部分。</item>
-        <item>分身 更新通知而家用你嘅語言。</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>空間：喺容許嘅手機上，沙盒分頁可以建立額外嘅空間。應用程式原樣放入，並帶住自己嘅資料，所以唔肯俾人複製嘅應用程式都可以執行多次。</item>
-        <item>空間應用程式嘅捷徑：可以喺應用程式選單加入，或者喺啟動器嘅沙盒應用程式下面搵到。</item>
-        <item>空間嘅更多功能：可以喺編輯器將原版應用程式安裝到某個空間，亦可以將空間暫停到重新啟動。</item>
-        <item>回報問題：設定 → 說明及意見會開一個已經填好你嘅應用程式、版本同手機資料嘅 GitHub 表格。喺 GitHub 提交之前，唔會送出任何嘢。</item>
-        <item>應用程式內更新：預設關閉。喺 設定 → 更新 開咗之後，TwinnDroid 會下載官方更新，檢查係咪用我嘅金鑰簽署，然後 Android 先會問你。</item>
-        <item>喺應用程式內取得 Lab：同應用程式內更新用同一個開關，喺 Android 嘅安裝程式開啟之前，會檢查 Lab 自己嘅金鑰。</item>
-        <item>點解開唔到？佢喺分身嘅選單入面，亦都喺建置之後嘅測試啟動度。佢會執行分身幾秒，然後用淺白嘅說話話你知佢點解關閉咗。</item>
-        <item>TwinnDroid Lab：一個實驗性嘅配套應用程式，要另外下載，有個喺 Lab 開啟嘅連結。</item>
-        <item>首次提示：全新安裝嗰陣，每個畫面只會顯示一次。隨時可以略過，之後可以喺 設定 → 說明及意見 → 再次顯示提示 攞返。</item>
-        <item>開場動畫：用你主題顏色播放嘅一段簡短開場。喺外觀或者設定主畫面揀關閉、快速或者預設。</item>
-        <item>新變化：呢份清單，就喺設定入面。</item>
+        <item>聖誕快樂：祝大家佳節愉快，多謝使用 TwinnDroid！</item>
+        <item>拐杖糖和聖誕燈飾：兩個新預設，各有自己的動態背景和應用程式圖示。</item>
+        <item>原套件名稱：只要手機上沒有原應用程式，從檔案匯入的應用程式就可保留自己的套件名稱。</item>
+        <item>Lab 支援檔案：TwinnDroid Lab 現在可以從 .apk、.apks、.xapk 和 .apkm 檔案加入應用程式。</item>
+        <item>Lab 也過聖誕：兩款節日外觀在 TwinnDroid Lab 中也能使用。</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>備份：空間而家包括喺備份入面，還原嗰陣會問你要唔要重新建立。佢哋嘅資料同登入資料唔喺備份入面，所以係全新開始。</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku 安裝唔會再逾時。</item>
-        <item>特殊存取權而家喺 Android 8 同 9 顯示正確。</item>
+        <item>Facebook 和 Instagram 分身：現在不再包含其內置瀏覽器，因為它可能令整個分身當機。</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

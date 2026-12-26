@@ -114,6 +114,7 @@
     <string name="open_settings">সেটিংস খুলুন</string>
     <string name="access_sheet_tip">টিপ: সেটিংসে Shizuku অনুমোদিত থাকলে TwinnDroid এক ট্যাপে এগুলো দিতে পারে।</string>
     <string name="err_package_invalid">বৈধ প্যাকেজ নাম নয়</string>
+    <string name="err_package_installed">মূল অ্যাপটি এই ফোনে আছে, তাই নামটি ব্যবহৃত। আগে সব জায়গা থেকে সেটি আনইনস্টল করুন, অথবা অন্য প্যাকেজ ব্যবহার করুন।</string>
     <string name="err_package_same">আসল প্যাকেজ থেকে আলাদা হতে হবে</string>
     <string name="err_package_used">অন্য একটি ক্লোন এই প্যাকেজ ব্যবহার করছে</string>
     <string name="err_name_empty">নাম খালি রাখা যাবে না</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">এই অ্যাপটি Google Play Integrity বা SafetyNet ব্যবহার করে। ক্লোন আলাদা কী দিয়ে সাইন হয়, তাই অ্যাপ খুললেও সাইন-ইন বা অ্যান্টি-চিট কাজ করতে অস্বীকার করতে পারে।</string>
     <string name="identity">পরিচয়</string>
     <string name="app_name_label">অ্যাপের নাম</string>
+    <string name="package_keep_original">মূল প্যাকেজের নাম রাখুন</string>
+    <string name="package_original_hint">TwinnDroid-এর স্বাক্ষরে মূল অ্যাপ হিসেবেই ইনস্টল হয়। Play Store এটি আপডেট করতে পারবে না, আর মূল অ্যাপটি এর পাশে ইনস্টল করা যাবে না।</string>
     <string name="package_name">প্যাকেজ নাম</string>
     <string name="package_change_warning">এটি বদলালে পুরোনো ক্লোন আপডেট না হয়ে নতুন অ্যাপ (নতুন ডেটা) তৈরি হবে।</string>
     <string name="package_hint">প্রতিটি ক্লোনের আলাদা প্যাকেজ লাগে। এটাই লগইন আলাদা রাখে।</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">জোনাকি</string>
     <string name="bg_bokeh">বোকে</string>
     <string name="bg_meteors">উল্কা</string>
+    <string name="bg_candy">ক্যান্ডি কেন</string>
+    <string name="bg_lights">বড়দিনের আলো</string>
     <string name="bg_random">এলোমেলো</string>
     <string name="aspect_primary">মূল রং</string>
     <string name="aspect_primary_desc">বোতাম, সুইচ ও হাইলাইট</string>
@@ -598,31 +603,17 @@
     <string name="whats_new_fixed_h">ঠিক করা হয়েছে</string>
     <string name="whats_new_removed_h">সরানো হয়েছে</string>
     <string name="whats_new_full">পূর্ণ চেঞ্জলগ</string>
-    <string-array name="whats_new_latest">
-        <item>হালকা স্পেস: নতুন স্পেসে আর YouTube, ক্যামেরা, গ্যালারির মতো প্রতিটি বিল্ট-ইন অ্যাপের কপি আসে না। পুরোনো স্পেসের জন্য স্পেসের মেনুতে অতিরিক্ত অ্যাপ সরান ব্যবহার করুন।</item>
-        <item>আপডেট নোটিফিকেশন: TwinnDroid নিজে আপডেট ডাউনলোড করার জন্য সেট না থাকলে, নতুন সংস্করণ এলে একটি নোটিফিকেশন পাঠায়।</item>
-        <item>অ্যাপ যোগ করুন তালিকা: স্যান্ডবক্সে এখন এর যেকোনো জায়গা থেকে স্ক্রোল হয়, শুধু একটা অংশ থেকে নয়।</item>
-        <item>ক্লোন আপডেটের নোটিফিকেশন এখন আপনার ভাষায়।</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>স্পেস: যেসব ফোনে অনুমতি আছে সেখানে স্যান্ডবক্স ট্যাব বাড়তি স্পেস বানাতে পারে। অ্যাপ না বদলে নিজস্ব ডেটাসহ ঢোকে, তাই যে অ্যাপ ক্লোন মানে না সেগুলোও একাধিকবার চলতে পারে।</item>
-        <item>স্পেসের অ্যাপের শর্টকাট: অ্যাপের মেনু থেকে যোগ করুন, অথবা আপনার লঞ্চারে স্যান্ডবক্স অ্যাপ-এর নিচ থেকে।</item>
-        <item>স্পেসের জন্য আরও: এডিটর থেকে আসল অ্যাপ কোনো স্পেসে ইনস্টল করুন, আর কোনো স্পেস রিস্টার্ট পর্যন্ত বিরতি দিন।</item>
-        <item>সমস্যা জানান: সেটিংস → সাহায্য ও মতামত আপনার অ্যাপ, সংস্করণ ও ফোনের তথ্য আগে থেকে ভরা একটি GitHub ফর্ম খোলে। GitHub-এ জমা না দেওয়া পর্যন্ত কিছু পাঠানো হয় না।</item>
-        <item>অ্যাপের ভেতরে আপডেট: ডিফল্টে বন্ধ। সেটিংস → আপডেট-এ চালু করলে TwinnDroid অফিসিয়াল আপডেট ডাউনলোড করে, আমার কী দিয়ে সাইন করা কি না যাচাই করে, তারপর Android আপনাকে জিজ্ঞেস করে।</item>
-        <item>অ্যাপে Lab নিন: অ্যাপের ভেতরে আপডেটের একই সুইচ ব্যবহার করে, এবং Android-এর ইনস্টলার খোলার আগে Lab-এর নিজস্ব কী যাচাই করে।</item>
-        <item>কেন চালু হচ্ছে না? এটি ক্লোনের মেনুতে আছে, আর বিল্ডের পর টেস্ট লঞ্চে। এটি ক্লোনটি কয়েক সেকেন্ড চালায় এবং সহজ কথায় বলে কেন সেটি বন্ধ হলো।</item>
-        <item>TwinnDroid Lab: একটি পরীক্ষামূলক সঙ্গী অ্যাপ ও আলাদা ডাউনলোড, যাতে Lab-এ খুলুন লিংক আছে।</item>
-        <item>প্রথমবারের টিপস: নতুন ইনস্টলে প্রতিটি স্ক্রিনে একবার দেখায়। যেকোনো সময় বাদ দিন, আর সেটিংস → সাহায্য ও মতামত → টিপস আবার দেখান থেকে ফিরিয়ে আনুন।</item>
-        <item>ওপেনিং অ্যানিমেশন: আপনার থিমের রঙে একটি ছোট ইন্ট্রো। চেহারা-তে বা প্রধান সেটিংস স্ক্রিনে বন্ধ, দ্রুত বা ডিফল্ট বেছে নিন।</item>
-        <item>নতুন কী: এই তালিকা, ঠিক সেটিংসের ভেতরেই।</item>
+        <item>শুভ বড়দিন: সবাইকে উৎসবের শুভেচ্ছা, আর TwinnDroid ব্যবহারের জন্য ধন্যবাদ!</item>
+        <item>ক্যান্ডি কেন ও বড়দিনের আলো: দুটি নতুন প্রিসেট, প্রতিটির নিজস্ব চলমান পটভূমি ও অ্যাপ আইকন আছে।</item>
+        <item>মূল প্যাকেজের নাম: ফাইল থেকে আনা অ্যাপ নিজের প্যাকেজের নাম রাখতে পারে, যদি মূল অ্যাপটি আপনার ফোনে না থাকে।</item>
+        <item>Lab-এ ফাইল: TwinnDroid Lab এখন .apk, .apks, .xapk ও .apkm ফাইল থেকে অ্যাপ যোগ করতে পারে।</item>
+        <item>Lab-এ বড়দিন: উৎসবের দুটি সাজই TwinnDroid Lab-এও আছে।</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>ব্যাকআপ: স্পেস এখন আপনার ব্যাকআপে আছে, আর রিস্টোর করার সময় সেগুলো আবার বানানোর প্রস্তাব দেয়। তাদের ডেটা ও লগইন ব্যাকআপে নেই, তাই নতুন করে শুরু হয়।</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku ইনস্টলে আর টাইমআউট হয় না।</item>
-        <item>বিশেষ অ্যাক্সেস এখন Android 8 ও 9-এ ঠিকভাবে দেখায়।</item>
+        <item>Facebook ও Instagram ক্লোন: এদের বিল্ট-ইন ব্রাউজার এখন বাদ দেওয়া হয়, কারণ এতে পুরো ক্লোন ক্র্যাশ করতে পারত।</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

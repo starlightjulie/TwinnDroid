@@ -43,6 +43,8 @@
     <string name="lab_err_generic">ఏదో తప్పు జరిగింది: %1$s</string>
     <string name="lab_err_not_installed">ఆ యాప్ ఈ ఫోన్‌లో ఇన్‌స్టాల్ చేసి లేదు.</string>
     <string name="lab_err_add">యాప్‌ను జోడించలేకపోయాం: %1$s</string>
+    <string name="lab_err_file">ఆ ఫైల్‌ను జోడించలేకపోయాం. Labకు పూర్తి యాప్ కావాలి: .apk, .apks, .xapk లేదా ఎన్‌క్రిప్ట్ చేయని .apkm.</string>
+    <string name="lab_err_file_cpu">ఆ యాప్ ఈ ఫోన్ ప్రాసెసర్ కోసం తయారు చేయలేదు.</string>
     <string name="lab_err_open">%1$s తెరవలేకపోయాం.</string>
     <string name="lab_err_delete">స్పేస్‌ను తొలగించలేకపోయాం: %1$s</string>
     <string name="lab_err_remove">%1$s తీసివేయలేకపోయాం.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">యాప్ జోడించు</string>
+    <string name="lab_pick_file">ఫైల్ నుండి</string>
     <string name="lab_pick_search">యాప్‌లు వెతకండి</string>
     <string name="lab_pick_system">సిస్టమ్ యాప్‌లు చూపించు</string>
     <string name="lab_pick_error">మీ ఫోన్‌లోని యాప్‌లను చదవలేకపోయాం.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">సిస్టమ్</string>
     <string name="lab_set_mode_light">లైట్</string>
     <string name="lab_set_mode_dark">డార్క్</string>
+    <string name="lab_set_backdrop">నేపథ్య యానిమేషన్</string>
+    <string name="lab_backdrop_none">ఏదీ లేదు</string>
+    <string name="lab_backdrop_candy">క్యాండీ కేన్‌లు</string>
+    <string name="lab_backdrop_lights">క్రిస్మస్ లైట్లు</string>
+    <string name="lab_set_icon">యాప్ ఐకాన్</string>
+    <string name="lab_set_icon_body">మీరు Lab నుండి బయటకు వచ్చినప్పుడు కొత్త ఐకాన్ వర్తిస్తుంది. హోమ్ స్క్రీన్‌పై Lab షార్ట్‌కట్ కనిపించకపోవచ్చు; యాప్ డ్రాయర్ నుండి మళ్లీ జోడించండి.</string>
     <string name="lab_set_wallpaper">వాల్‌పేపర్ రంగులు</string>
     <string name="lab_set_wallpaper_hint">ప్రీసెట్‌కు బదులు మీ వాల్‌పేపర్ రంగులను వాడండి.</string>
     <string name="lab_set_gms">Google సేవలు</string>

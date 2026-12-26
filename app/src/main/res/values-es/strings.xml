@@ -114,6 +114,7 @@
     <string name="open_settings">Abrir ajustes</string>
     <string name="access_sheet_tip">Consejo: con Shizuku autorizado en Ajustes, TwinnDroid puede concederlos con un toque.</string>
     <string name="err_package_invalid">No es un nombre de paquete válido</string>
+    <string name="err_package_installed">La original ya está en este teléfono, así que su nombre está ocupado. Desinstálala primero de todas partes o usa otro paquete.</string>
     <string name="err_package_same">Debe ser distinto del paquete original</string>
     <string name="err_package_used">Otro clon ya usa este paquete</string>
     <string name="err_name_empty">El nombre no puede estar vacío</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">Esta app usa Google Play Integrity o SafetyNet. El clon está firmado con otra clave, así que el inicio de sesión o el antitrampas pueden fallar aunque la app se abra.</string>
     <string name="identity">Identidad</string>
     <string name="app_name_label">Nombre de la app</string>
+    <string name="package_keep_original">Conservar el nombre de paquete original</string>
+    <string name="package_original_hint">Se instala como la propia app, firmada por TwinnDroid. Play Store no puede actualizarla y la original no se puede instalar al lado.</string>
     <string name="package_name">Nombre del paquete</string>
     <string name="package_change_warning">Cambiarlo crea una app nueva (datos desde cero) en vez de actualizar el clon existente.</string>
     <string name="package_hint">Cada clon necesita un paquete único. Es lo que mantiene su sesión separada.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">Luciérnagas</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Meteoros</string>
+    <string name="bg_candy">Bastones de caramelo</string>
+    <string name="bg_lights">Luces de Navidad</string>
     <string name="bg_random">Aleatorio</string>
     <string name="aspect_primary">Acento</string>
     <string name="aspect_primary_desc">Botones, interruptores y resaltados</string>
@@ -598,31 +603,17 @@
     <string name="whats_new_fixed_h">Corregido</string>
     <string name="whats_new_removed_h">Eliminado</string>
     <string name="whats_new_full">Registro de cambios completo</string>
-    <string-array name="whats_new_latest">
-        <item>Espacios más ligeros: los espacios nuevos ya no traen una copia de cada app preinstalada, como YouTube, Cámara y Galería. Para los espacios anteriores, usa Quitar apps de sobra en el menú del espacio.</item>
-        <item>Aviso de actualización: si TwinnDroid no está configurado para descargar las actualizaciones por sí mismo, envía una notificación cuando sale una versión nueva.</item>
-        <item>Lista de Añadir app: en el sandbox ahora se desplaza desde cualquier parte, no solo desde una zona.</item>
-        <item>Las notificaciones de actualización de clones ahora están en tu idioma.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>Espacios: la pestaña Sandbox puede crear espacios extra en los teléfonos que lo permiten. Las apps entran sin cambios y con sus propios datos, así que las que rechazan los clones pueden ejecutarse más de una vez.</item>
-        <item>Accesos directos a apps de espacios: añade uno desde el menú de la app, o desde tu launcher en App del sandbox.</item>
-        <item>Más para los espacios: instala la app original en un espacio desde el editor y pausa un espacio hasta reiniciar.</item>
-        <item>Informar de un problema: Ajustes → Ayuda y comentarios abre un formulario de GitHub ya rellenado con tu app, versión y teléfono. No se envía nada hasta que lo mandes tú en GitHub.</item>
-        <item>Actualizaciones dentro de la app: desactivadas por defecto. Actívalas en Ajustes → Actualizaciones y TwinnDroid descarga la actualización oficial, comprueba que está firmada con mi clave y luego Android te pregunta.</item>
-        <item>Conseguir Lab en la app: usa el mismo interruptor que las actualizaciones dentro de la app y comprueba la clave propia de Lab antes de que se abra el instalador de Android.</item>
-        <item>¿Por qué no arranca? Está en el menú de un clon, y en Lanzamiento de prueba después de una compilación. Ejecuta el clon unos segundos y te dice con palabras sencillas por qué se cerró.</item>
-        <item>TwinnDroid Lab: una app complementaria experimental y una descarga aparte, con un enlace Abrir en Lab.</item>
-        <item>Consejos de primera vez: salen una vez por pantalla en una instalación nueva. Omítelos cuando quieras y recupéralos desde Ajustes → Ayuda y comentarios → Mostrar consejos de nuevo.</item>
-        <item>Animación de apertura: una intro corta con los colores de tu tema. Elige Desactivada, Rápida o Predeterminada en Apariencia o en la pantalla principal de Ajustes.</item>
-        <item>Novedades: esta lista, aquí mismo en Ajustes.</item>
+        <item>Feliz Navidad: ¡felices fiestas a todos y gracias por usar TwinnDroid!</item>
+        <item>Bastón de caramelo y luces de Navidad: dos temas nuevos, cada uno con su fondo animado y su icono de app.</item>
+        <item>Nombre de paquete original: una app importada desde un archivo puede conservar su nombre de paquete, siempre que la original no esté en tu teléfono.</item>
+        <item>Archivos en Lab: TwinnDroid Lab ya puede añadir apps desde archivos .apk, .apks, .xapk y .apkm.</item>
+        <item>Navidad en Lab: los dos estilos navideños también están en TwinnDroid Lab.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>Copias de seguridad: los espacios ya están en tus copias, y al restaurar se ofrece recrearlos. Sus datos e inicios de sesión no están en la copia, así que empiezan de cero.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Las instalaciones con Shizuku ya no se agotan por tiempo.</item>
-        <item>El acceso especial ahora se muestra bien en Android 8 y 9.</item>
+        <item>Clones de Facebook e Instagram: ahora se omite su navegador integrado, porque podía cerrar el clon entero.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

@@ -43,6 +43,8 @@
     <string name="lab_err_generic">出了点问题：%1$s</string>
     <string name="lab_err_not_installed">这款应用没有安装在这部手机上。</string>
     <string name="lab_err_add">无法添加应用：%1$s</string>
+    <string name="lab_err_file">无法添加该文件。Lab 需要完整的应用：.apk、.apks、.xapk 或未加密的 .apkm。</string>
+    <string name="lab_err_file_cpu">该应用不适用于这台手机的处理器。</string>
     <string name="lab_err_open">无法打开 %1$s。</string>
     <string name="lab_err_delete">无法删除空间：%1$s</string>
     <string name="lab_err_remove">无法移除 %1$s。</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">添加应用</string>
+    <string name="lab_pick_file">从文件添加</string>
     <string name="lab_pick_search">搜索应用</string>
     <string name="lab_pick_system">显示系统应用</string>
     <string name="lab_pick_error">无法读取你手机上的应用。</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">跟随系统</string>
     <string name="lab_set_mode_light">浅色</string>
     <string name="lab_set_mode_dark">深色</string>
+    <string name="lab_set_backdrop">背景动画</string>
+    <string name="lab_backdrop_none">无</string>
+    <string name="lab_backdrop_candy">拐杖糖</string>
+    <string name="lab_backdrop_lights">圣诞彩灯</string>
+    <string name="lab_set_icon">应用图标</string>
+    <string name="lab_set_icon_body">新图标会在你离开 Lab 时生效。主屏幕上的 Lab 快捷方式可能会消失，请从应用抽屉重新添加。</string>
     <string name="lab_set_wallpaper">壁纸配色</string>
     <string name="lab_set_wallpaper_hint">使用壁纸的颜色，而不是预设配色。</string>
     <string name="lab_set_gms">Google 服务</string>

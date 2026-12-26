@@ -114,6 +114,7 @@
     <string name="open_settings">Apri impostazioni</string>
     <string name="access_sheet_tip">Suggerimento: con Shizuku autorizzato nelle impostazioni, TwinnDroid li concede con un tocco.</string>
     <string name="err_package_invalid">Nome pacchetto non valido</string>
+    <string name="err_package_installed">L\'originale è già su questo telefono, quindi il nome è occupato. Disinstallalo prima ovunque o usa un altro pacchetto.</string>
     <string name="err_package_same">Deve essere diverso dal pacchetto originale</string>
     <string name="err_package_used">Un altro clone usa già questo pacchetto</string>
     <string name="err_name_empty">Il nome non può essere vuoto</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">Questa app usa Google Play Integrity o SafetyNet. Il clone è firmato con un\'altra chiave, quindi accesso o anti-cheat potrebbero rifiutarsi di funzionare anche se l\'app si apre.</string>
     <string name="identity">Identità</string>
     <string name="app_name_label">Nome app</string>
+    <string name="package_keep_original">Mantieni il nome pacchetto originale</string>
+    <string name="package_original_hint">Si installa come l\'app stessa, firmata da TwinnDroid. Il Play Store non può aggiornarla e l\'originale non può essere installata accanto.</string>
     <string name="package_name">Nome pacchetto</string>
     <string name="package_change_warning">Cambiarlo crea una nuova app (dati da zero) invece di aggiornare il clone esistente.</string>
     <string name="package_hint">Ogni clone ha bisogno di un pacchetto unico. È ciò che tiene separato il suo accesso.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">Lucciole</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Meteore</string>
+    <string name="bg_candy">Bastoncini di zucchero</string>
+    <string name="bg_lights">Luci di Natale</string>
     <string name="bg_random">Casuale</string>
     <string name="aspect_primary">Accento</string>
     <string name="aspect_primary_desc">Pulsanti, interruttori ed evidenziazioni</string>
@@ -602,31 +607,17 @@
     <string name="whats_new_fixed_h">Corretto</string>
     <string name="whats_new_removed_h">Rimosso</string>
     <string name="whats_new_full">Changelog completo</string>
-    <string-array name="whats_new_latest">
-        <item>Spazi più leggeri: i nuovi spazi non ricevono più una copia di ogni app preinstallata, come YouTube, Fotocamera e Galleria. Per gli spazi più vecchi, usa Rimuovi app in più nel menu dello spazio.</item>
-        <item>Avviso di aggiornamento: se TwinnDroid non è impostato per scaricare gli aggiornamenti da solo, invia una notifica quando esce una nuova versione.</item>
-        <item>Elenco Aggiungi app: nella sandbox ora scorre da qualsiasi punto, non solo da una parte.</item>
-        <item>Le notifiche di aggiornamento dei cloni ora sono nella tua lingua.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>Spazi: la scheda Sandbox può creare spazi extra sui telefoni che lo permettono. Le app entrano senza modifiche e con i propri dati, quindi anche le app che rifiutano i cloni possono girare più di una volta.</item>
-        <item>Scorciatoie alle app degli spazi: aggiungine una dal menu dell\'app, oppure dal launcher sotto App della sandbox.</item>
-        <item>Di più per gli spazi: installa l\'app originale in uno spazio dall\'editor e metti in pausa uno spazio fino al riavvio.</item>
-        <item>Segnala un problema: Impostazioni → Aiuto e feedback apre un modulo GitHub già compilato con la tua app, la versione e il telefono. Non viene inviato nulla finché non lo invii tu su GitHub.</item>
-        <item>Aggiornamenti nell\'app: disattivati di default. Attivali in Impostazioni → Aggiornamenti e TwinnDroid scarica l\'aggiornamento ufficiale, controlla che sia firmato con la mia chiave, poi Android ti chiede conferma.</item>
-        <item>Scarica Lab nell\'app: usa lo stesso interruttore degli aggiornamenti nell\'app e controlla la chiave di Lab prima che si apra l\'installer di Android.</item>
-        <item>Perché non parte? Si trova nel menu di un clone e su Avvio di prova dopo una build. Esegue il clone per qualche secondo e ti dice in parole semplici perché si è chiuso.</item>
-        <item>TwinnDroid Lab: un\'app compagna sperimentale e un download separato, con un link Apri in Lab.</item>
-        <item>Suggerimenti la prima volta: compaiono una volta per schermata su un\'installazione nuova. Saltali quando vuoi e riportali indietro da Impostazioni → Aiuto e feedback → Mostra di nuovo i suggerimenti.</item>
-        <item>Animazione di apertura: una breve intro nei colori del tuo tema. Scegli Disattivata, Veloce o Predefinita in Aspetto o nella schermata principale delle Impostazioni.</item>
-        <item>Novità: questo elenco, proprio in Impostazioni.</item>
+        <item>Buon Natale: buone feste a tutti, e grazie per usare TwinnDroid!</item>
+        <item>Bastoncino di zucchero e luci di Natale: due nuovi temi, ognuno con il suo sfondo animato e la sua icona.</item>
+        <item>Nome pacchetto originale: un\'app importata da un file può mantenere il suo nome pacchetto, purché l\'originale non sia sul telefono.</item>
+        <item>File in Lab: TwinnDroid Lab ora può aggiungere app da file .apk, .apks, .xapk e .apkm.</item>
+        <item>Natale in Lab: entrambi gli stili natalizi sono anche in TwinnDroid Lab.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>Backup: gli spazi ora sono nei tuoi backup e il ripristino offre di ricrearli. I loro dati e gli accessi non sono nel backup, quindi ripartono da zero.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Le installazioni con Shizuku non vanno più in timeout.</item>
-        <item>L\'accesso speciale ora viene mostrato correttamente su Android 8 e 9.</item>
+        <item>Cloni di Facebook e Instagram: il loro browser integrato ora viene escluso, perché poteva mandare in crash l\'intero clone.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

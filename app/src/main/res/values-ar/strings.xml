@@ -114,6 +114,7 @@
     <string name="open_settings">فتح الإعدادات</string>
     <string name="access_sheet_tip">نصيحة: عند منح Shizuku الإذن في الإعدادات، يستطيع TwinnDroid منح هذه الأذونات بنقرة واحدة.</string>
     <string name="err_package_invalid">اسم الحزمة غير صالح</string>
+    <string name="err_package_installed">التطبيق الأصلي مثبّت على هذا الهاتف، لذا اسمه محجوز. ألغِ تثبيته من كل مكان أولًا أو استخدم حزمة مختلفة.</string>
     <string name="err_package_same">يجب أن يختلف عن الحزمة الأصلية</string>
     <string name="err_package_used">تستخدم نسخة أخرى هذه الحزمة بالفعل</string>
     <string name="err_name_empty">لا يمكن أن يكون الاسم فارغًا</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">يستخدم هذا التطبيق Google Play Integrity أو SafetyNet. النسخة موقّعة بمفتاح مختلف، لذا قد يرفض تسجيل الدخول أو مكافحة الغش العمل حتى لو فُتح التطبيق.</string>
     <string name="identity">الهوية</string>
     <string name="app_name_label">اسم التطبيق</string>
+    <string name="package_keep_original">الاحتفاظ باسم الحزمة الأصلي</string>
+    <string name="package_original_hint">يُثبَّت كأنه التطبيق نفسه، بتوقيع TwinnDroid. لا يمكن لمتجر Play تحديثه، ولا يمكن تثبيت الأصلي بجانبه.</string>
     <string name="package_name">اسم الحزمة</string>
     <string name="package_change_warning">تغيير هذا ينشئ تطبيقًا جديدًا (ببيانات جديدة) بدلًا من تحديث النسخة الحالية.</string>
     <string name="package_hint">تحتاج كل نسخة إلى حزمة فريدة. هذا ما يُبقي تسجيل دخولها منفصلًا.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">يراعات</string>
     <string name="bg_bokeh">بوكيه</string>
     <string name="bg_meteors">شهب</string>
+    <string name="bg_candy">حلوى العصا</string>
+    <string name="bg_lights">أضواء الميلاد</string>
     <string name="bg_random">عشوائي</string>
     <string name="aspect_primary">لون التمييز</string>
     <string name="aspect_primary_desc">الأزرار والمفاتيح والإبرازات</string>
@@ -614,31 +619,17 @@
     <string name="whats_new_fixed_h">أُصلح</string>
     <string name="whats_new_removed_h">أُزيل</string>
     <string name="whats_new_full">سجل التغييرات الكامل</string>
-    <string-array name="whats_new_latest">
-        <item>مساحات أخف: لم تعد المساحات الجديدة تأتي بنسخة من كل تطبيق مدمج مثل YouTube والكاميرا والمعرض. للمساحات الأقدم، استخدم إزالة التطبيقات الإضافية في قائمة المساحة.</item>
-        <item>تنبيه التحديث: إذا لم يكن TwinnDroid مضبوطًا على تنزيل التحديثات بنفسه، فسيرسل إشعارًا واحدًا عند صدور إصدار جديد.</item>
-        <item>قائمة إضافة تطبيق: في وضع الحماية أصبحت تتمرر من أي مكان فيها، لا من جزء واحد فقط.</item>
-        <item>أصبحت إشعارات تحديث النسخ بلغتك.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>المساحات: يمكن لتبويب مساحة العزل إنشاء مساحات إضافية على الهواتف التي تسمح بذلك. تدخل التطبيقات دون تعديل ببياناتها الخاصة، فيمكن للتطبيقات التي ترفض النسخ أن تعمل أكثر من مرة.</item>
-        <item>اختصارات لتطبيقات المساحات: أضف اختصارًا من قائمة التطبيق، أو من مشغّلك تحت تطبيق في مساحة العزل.</item>
-        <item>المزيد للمساحات: ثبّت التطبيق الأصلي في مساحة من المحرر، وأوقف مساحة مؤقتًا حتى إعادة التشغيل.</item>
-        <item>الإبلاغ عن مشكلة: الإعدادات → المساعدة والملاحظات يفتح نموذج GitHub معبأً مسبقًا بتطبيقك وإصدارك وهاتفك. لا يُرسل شيء حتى ترسله أنت على GitHub.</item>
-        <item>التحديثات داخل التطبيق: متوقفة افتراضيًا. شغّلها من الإعدادات → التحديثات فينزّل TwinnDroid التحديث الرسمي ويتحقق من توقيعه بمفتاحي، ثم يسألك أندرويد.</item>
-        <item>احصل على Lab داخل التطبيق: يستخدم المفتاح نفسه الخاص بالتحديثات داخل التطبيق، ويتحقق من مفتاح Lab نفسه قبل أن يفتح مثبّت أندرويد.</item>
-        <item>لماذا لا يبدأ؟ تجده في قائمة النسخة، وفي تشغيل تجريبي بعد البناء. يشغّل النسخة لبضع ثوانٍ ويخبرك بكلمات بسيطة لماذا أُغلقت.</item>
-        <item>TwinnDroid Lab: تطبيق مرافق تجريبي وتنزيل منفصل، مع رابط فتح في Lab.</item>
-        <item>تلميحات المرة الأولى: تظهر مرة واحدة لكل شاشة عند تثبيت جديد. تخطّها في أي وقت، وأعدها من الإعدادات → المساعدة والملاحظات → إظهار التلميحات مجددًا.</item>
-        <item>حركة الافتتاح: مقدمة قصيرة بألوان سمتك. اختر إيقاف أو سريعة أو افتراضية من المظهر أو من شاشة الإعدادات الرئيسية.</item>
-        <item>ما الجديد: هذه القائمة، هنا في الإعدادات.</item>
+        <item>ميلاد مجيد: أعياد سعيدة للجميع، وشكرًا لاستخدامكم TwinnDroid!</item>
+        <item>حلوى العصا وأضواء الميلاد: مظهران جديدان، لكل منهما خلفية متحركة وأيقونة تطبيق خاصة.</item>
+        <item>اسم الحزمة الأصلي: يمكن للتطبيق المستورد من ملف أن يحتفظ باسم حزمته ما دام الأصلي غير مثبّت على هاتفك.</item>
+        <item>الملفات في Lab: يمكن لـ TwinnDroid Lab الآن إضافة التطبيقات من ملفات .apk و.apks و.xapk و.apkm.</item>
+        <item>الميلاد في Lab: المظهران الاحتفاليان متوفران في TwinnDroid Lab أيضًا.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>النسخ الاحتياطية: المساحات أصبحت ضمن نسخك الاحتياطية، وتعرض الاستعادة إعادة إنشائها. بياناتها وتسجيلات الدخول فيها ليست في النسخة الاحتياطية، فتبدأ من جديد.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>لم تعد عمليات التثبيت عبر Shizuku تنتهي بمهلة.</item>
-        <item>يظهر الوصول الخاص الآن بشكل صحيح على أندرويد 8 و9.</item>
+        <item>نسخ Facebook وInstagram: لم يعد متصفحهما المدمج يُضاف إلى النسخة، لأنه قد يتسبب في تعطلها بالكامل.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

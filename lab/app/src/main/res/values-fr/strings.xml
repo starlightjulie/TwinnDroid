@@ -43,6 +43,8 @@
     <string name="lab_err_generic">Une erreur est survenue : %1$s</string>
     <string name="lab_err_not_installed">Cette app n\'est pas installée sur ce téléphone.</string>
     <string name="lab_err_add">Impossible d\'ajouter l\'app : %1$s</string>
+    <string name="lab_err_file">Impossible d\'ajouter ce fichier. Lab a besoin d\'une appli complète : .apk, .apks, .xapk ou un .apkm non chiffré.</string>
+    <string name="lab_err_file_cpu">Cette appli n\'est pas faite pour le processeur de ce téléphone.</string>
     <string name="lab_err_open">Impossible d\'ouvrir %1$s.</string>
     <string name="lab_err_delete">Impossible de supprimer l\'espace : %1$s</string>
     <string name="lab_err_remove">Impossible de retirer %1$s.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">Ajouter une app</string>
+    <string name="lab_pick_file">Depuis un fichier</string>
     <string name="lab_pick_search">Rechercher des apps</string>
     <string name="lab_pick_system">Afficher les apps système</string>
     <string name="lab_pick_error">Impossible de lire les apps de votre téléphone.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">Système</string>
     <string name="lab_set_mode_light">Clair</string>
     <string name="lab_set_mode_dark">Sombre</string>
+    <string name="lab_set_backdrop">Animation de fond</string>
+    <string name="lab_backdrop_none">Aucun</string>
+    <string name="lab_backdrop_candy">Sucres d\'orge</string>
+    <string name="lab_backdrop_lights">Lumières de Noël</string>
+    <string name="lab_set_icon">Icône de l\'app</string>
+    <string name="lab_set_icon_body">La nouvelle icône s\'applique quand vous quittez Lab. Un raccourci Lab sur l\'écran d\'accueil peut disparaître ; rajoutez-le depuis le tiroir d\'apps.</string>
     <string name="lab_set_wallpaper">Couleurs du fond d\'écran</string>
     <string name="lab_set_wallpaper_hint">Utilisez les couleurs de votre fond d\'écran au lieu d\'un préréglage.</string>
     <string name="lab_set_gms">Services Google</string>

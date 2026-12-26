@@ -114,6 +114,7 @@
     <string name="open_settings">Ouvrir les paramètres</string>
     <string name="access_sheet_tip">Astuce : avec Shizuku autorisé dans les paramètres, TwinnDroid les accorde en un geste.</string>
     <string name="err_package_invalid">Nom de paquet non valide</string>
+    <string name="err_package_installed">L\'original est déjà sur ce téléphone, son nom est donc pris. Désinstallez-le d\'abord partout ou utilisez un autre paquet.</string>
     <string name="err_package_same">Doit être différent du paquet d\'origine</string>
     <string name="err_package_used">Un autre clone utilise déjà ce paquet</string>
     <string name="err_name_empty">Le nom ne peut pas être vide</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">Cette app utilise Google Play Integrity ou SafetyNet. Le clone est signé avec une autre clé, donc la connexion ou l\'anti-triche peuvent refuser de fonctionner même si l\'app s\'ouvre.</string>
     <string name="identity">Identité</string>
     <string name="app_name_label">Nom de l\'app</string>
+    <string name="package_keep_original">Garder le nom de paquet d\'origine</string>
+    <string name="package_original_hint">S\'installe comme l\'appli elle-même, signée par TwinnDroid. Le Play Store ne peut pas la mettre à jour et l\'original ne peut pas être installé à côté.</string>
     <string name="package_name">Nom du paquet</string>
     <string name="package_change_warning">Le changer crée une nouvelle app (données vierges) au lieu de mettre à jour le clone existant.</string>
     <string name="package_hint">Chaque clone a besoin d\'un paquet unique. C\'est ce qui garde sa connexion séparée.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">Lucioles</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Météores</string>
+    <string name="bg_candy">Sucres d\'orge</string>
+    <string name="bg_lights">Lumières de Noël</string>
     <string name="bg_random">Aléatoire</string>
     <string name="aspect_primary">Accent</string>
     <string name="aspect_primary_desc">Boutons, interrupteurs et surlignages</string>
@@ -602,31 +607,17 @@
     <string name="whats_new_fixed_h">Corrigé</string>
     <string name="whats_new_removed_h">Retiré</string>
     <string name="whats_new_full">Journal complet des modifications</string>
-    <string-array name="whats_new_latest">
-        <item>Espaces plus légers : les nouveaux espaces ne reçoivent plus une copie de chaque app préinstallée, comme YouTube, Appareil photo et Galerie. Pour les espaces plus anciens, utilisez Retirer les apps en trop dans le menu de l\'espace.</item>
-        <item>Alerte de mise à jour : si TwinnDroid n\'est pas réglé pour télécharger les mises à jour lui-même, il envoie une notification quand une nouvelle version sort.</item>
-        <item>Liste Ajouter une app : dans le bac à sable, elle défile maintenant depuis n\'importe où, pas seulement depuis une partie.</item>
-        <item>Les notifications de mise à jour des clones sont maintenant dans votre langue.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>Espaces : l\'onglet Bac à sable peut créer des espaces supplémentaires sur les téléphones qui le permettent. Les apps y entrent telles quelles avec leurs propres données, donc les apps qui refusent les clones peuvent tourner plusieurs fois.</item>
-        <item>Raccourcis vers les apps d\'un espace : ajoutez-en un depuis le menu de l\'app, ou depuis votre lanceur sous App du bac à sable.</item>
-        <item>Plus pour les espaces : installez l\'app d\'origine dans un espace depuis l\'éditeur, et suspendez un espace jusqu\'au redémarrage.</item>
-        <item>Signaler un problème : Paramètres → Aide et commentaires ouvre un formulaire GitHub déjà rempli avec votre app, la version et votre téléphone. Rien n\'est envoyé tant que vous ne validez pas sur GitHub.</item>
-        <item>Mises à jour dans l\'app : désactivées par défaut. Activez-les dans Paramètres → Mises à jour et TwinnDroid télécharge la mise à jour officielle, vérifie qu\'elle est signée avec ma clé, puis Android vous demande.</item>
-        <item>Obtenir Lab dans l\'app : utilise le même interrupteur que les mises à jour dans l\'app, et vérifie la propre clé de Lab avant l\'ouverture de l\'installeur d\'Android.</item>
-        <item>Pourquoi ça ne démarre pas ? C\'est dans le menu d\'un clone, et sur Lancement test après une construction. Ça lance le clone quelques secondes et vous dit en termes simples pourquoi il s\'est fermé.</item>
-        <item>TwinnDroid Lab : une app compagnon expérimentale et un téléchargement séparé, avec un lien Ouvrir dans Lab.</item>
-        <item>Astuces de première fois : affichées une fois par écran sur une installation neuve. Ignorez-les quand vous voulez, et retrouvez-les dans Paramètres → Aide et commentaires → Afficher à nouveau les astuces.</item>
-        <item>Animation d\'ouverture : une courte intro aux couleurs de votre thème. Choisissez Désactivée, Rapide ou Par défaut dans Apparence ou sur l\'écran principal des Paramètres.</item>
-        <item>Nouveautés : cette liste, directement dans les Paramètres.</item>
+        <item>Joyeux Noël : bonnes fêtes à tous, et merci d\'utiliser TwinnDroid !</item>
+        <item>Sucre d\'orge et lumières de Noël : deux nouveaux thèmes, chacun avec son fond animé et son icône d\'appli.</item>
+        <item>Nom de paquet d\'origine : une appli importée depuis un fichier peut garder son nom de paquet, tant que l\'original n\'est pas sur votre téléphone.</item>
+        <item>Fichiers dans Lab : TwinnDroid Lab peut maintenant ajouter des applis depuis des fichiers .apk, .apks, .xapk et .apkm.</item>
+        <item>Noël dans Lab : les deux styles de fête sont aussi dans TwinnDroid Lab.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>Sauvegardes : les espaces sont maintenant dans vos sauvegardes, et la restauration propose de les recréer. Leurs données et connexions ne sont pas dans la sauvegarde, ils repartent donc de zéro.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Les installations Shizuku n\'expirent plus.</item>
-        <item>L\'accès spécial s\'affiche maintenant correctement sur Android 8 et 9.</item>
+        <item>Clones de Facebook et Instagram : leur navigateur intégré est désormais retiré, car il pouvait faire planter tout le clone.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

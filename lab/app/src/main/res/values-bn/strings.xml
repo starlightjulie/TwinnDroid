@@ -43,6 +43,8 @@
     <string name="lab_err_generic">কিছু একটা ভুল হয়েছে: %1$s</string>
     <string name="lab_err_not_installed">অ্যাপটি এই ফোনে ইনস্টল করা নেই।</string>
     <string name="lab_err_add">অ্যাপটি যোগ করা যায়নি: %1$s</string>
+    <string name="lab_err_file">ফাইলটি যোগ করা যায়নি। Lab-এর একটি সম্পূর্ণ অ্যাপ দরকার: .apk, .apks, .xapk বা এনক্রিপ্ট না করা .apkm।</string>
+    <string name="lab_err_file_cpu">অ্যাপটি এই ফোনের প্রসেসরের জন্য তৈরি নয়।</string>
     <string name="lab_err_open">%1$s খোলা যায়নি।</string>
     <string name="lab_err_delete">স্পেসটি মোছা যায়নি: %1$s</string>
     <string name="lab_err_remove">%1$s সরানো যায়নি।</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">একটি অ্যাপ যোগ করুন</string>
+    <string name="lab_pick_file">ফাইল থেকে</string>
     <string name="lab_pick_search">অ্যাপ খুঁজুন</string>
     <string name="lab_pick_system">সিস্টেম অ্যাপ দেখান</string>
     <string name="lab_pick_error">আপনার ফোনের অ্যাপগুলো পড়া যায়নি।</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">সিস্টেম</string>
     <string name="lab_set_mode_light">লাইট</string>
     <string name="lab_set_mode_dark">ডার্ক</string>
+    <string name="lab_set_backdrop">ব্যাকগ্রাউন্ড অ্যানিমেশন</string>
+    <string name="lab_backdrop_none">কিছু না</string>
+    <string name="lab_backdrop_candy">ক্যান্ডি কেন</string>
+    <string name="lab_backdrop_lights">বড়দিনের আলো</string>
+    <string name="lab_set_icon">অ্যাপ আইকন</string>
+    <string name="lab_set_icon_body">Lab থেকে বের হলে নতুন আইকন প্রয়োগ হবে। হোম স্ক্রিনের Lab শর্টকাট উধাও হতে পারে; অ্যাপ ড্রয়ার থেকে আবার যোগ করুন।</string>
     <string name="lab_set_wallpaper">ওয়ালপেপারের রং</string>
     <string name="lab_set_wallpaper_hint">প্রিসেটের বদলে আপনার ওয়ালপেপারের রং ব্যবহার করুন।</string>
     <string name="lab_set_gms">Google সার্ভিস</string>

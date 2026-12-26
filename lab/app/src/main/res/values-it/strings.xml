@@ -43,6 +43,8 @@
     <string name="lab_err_generic">Qualcosa è andato storto: %1$s</string>
     <string name="lab_err_not_installed">Quell\'app non è installata su questo telefono.</string>
     <string name="lab_err_add">Impossibile aggiungere l\'app: %1$s</string>
+    <string name="lab_err_file">Impossibile aggiungere il file. Lab ha bisogno di un\'app completa: .apk, .apks, .xapk o un .apkm non cifrato.</string>
+    <string name="lab_err_file_cpu">Quell\'app non è fatta per il processore di questo telefono.</string>
     <string name="lab_err_open">Impossibile aprire %1$s.</string>
     <string name="lab_err_delete">Impossibile eliminare lo spazio: %1$s</string>
     <string name="lab_err_remove">Impossibile rimuovere %1$s.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">Aggiungi un\'app</string>
+    <string name="lab_pick_file">Da un file</string>
     <string name="lab_pick_search">Cerca app</string>
     <string name="lab_pick_system">Mostra app di sistema</string>
     <string name="lab_pick_error">Impossibile leggere le app sul tuo telefono.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">Sistema</string>
     <string name="lab_set_mode_light">Chiaro</string>
     <string name="lab_set_mode_dark">Scuro</string>
+    <string name="lab_set_backdrop">Animazione di sfondo</string>
+    <string name="lab_backdrop_none">Nessuno</string>
+    <string name="lab_backdrop_candy">Bastoncini di zucchero</string>
+    <string name="lab_backdrop_lights">Luci di Natale</string>
+    <string name="lab_set_icon">Icona app</string>
+    <string name="lab_set_icon_body">La nuova icona viene applicata quando esci da Lab. Una scorciatoia di Lab nella schermata Home potrebbe sparire; aggiungila di nuovo dal drawer delle app.</string>
     <string name="lab_set_wallpaper">Colori dello sfondo</string>
     <string name="lab_set_wallpaper_hint">Usa i colori del tuo sfondo invece di un preset.</string>
     <string name="lab_set_gms">Servizi Google</string>

@@ -114,6 +114,7 @@
     <string name="open_settings">Open settings</string>
     <string name="access_sheet_tip">Tip: if Shizuku get permission for Settings, TwinnDroid fit give these ones with one tap.</string>
     <string name="err_package_invalid">This package name no correct</string>
+    <string name="err_package_installed">The original app don already dey this phone, so person don take the name. Uninstall am everywhere first, or use another package.</string>
     <string name="err_package_same">E must different from the original package</string>
     <string name="err_package_used">Another clone don dey use this package</string>
     <string name="err_name_empty">Name no fit empty</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">This app dey use Google Play Integrity or SafetyNet. Na different key sign the clone, so sign-in or anti-cheat fit refuse even if the app open.</string>
     <string name="identity">Who e be</string>
     <string name="app_name_label">App name</string>
+    <string name="package_keep_original">Keep the original package name</string>
+    <string name="package_original_hint">E go install like say na the app itself, with TwinnDroid signature. Play Store no fit update am, and the original no fit dey beside am.</string>
     <string name="package_name">Package name</string>
     <string name="package_change_warning">If you change this one, e go make new app (fresh data) instead of to update the clone wey dey before.</string>
     <string name="package_hint">Every clone need im own package. Na im dey keep im login separate.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">Fireflies</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Meteors</string>
+    <string name="bg_candy">Candy canes</string>
+    <string name="bg_lights">Xmas lights</string>
     <string name="bg_random">Any one</string>
     <string name="aspect_primary">Main colour</string>
     <string name="aspect_primary_desc">Buttons, switches and highlights</string>
@@ -598,31 +603,17 @@
     <string name="whats_new_fixed_h">Fixed</string>
     <string name="whats_new_removed_h">Removed</string>
     <string name="whats_new_full">Full changelog</string>
-    <string-array name="whats_new_latest">
-        <item>Lighter spaces: new spaces no dey come with copy of every built-in app again, like YouTube, Camera and Gallery. For old spaces, use Comot extra apps for di space menu.</item>
-        <item>Update ping: if TwinnDroid no dey set to download updates by itself, e go send one notification when new version comot.</item>
-        <item>Add app list: for di sandbox, e dey scroll from anywhere on top am now, no be only one part.</item>
-        <item>Clone update notifications dey for your language now.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>Spaces: the Sandbox tab fit make extra spaces for phones wey allow am. Apps dey enter as dem be with their own data, so apps wey refuse clone fit still run more than once.</item>
-        <item>Shortcuts to space apps: add one from the app menu, or from your launcher under Sandbox app.</item>
-        <item>More for spaces: install the original app inside space from the editor, and pause space till restart.</item>
-        <item>Report problem: Settings → Help and feedback dey open GitHub form wey don already carry your app, version and phone. Nothing go send until you submit am for GitHub.</item>
-        <item>In-app updates: dem off by default. Turn am on for Settings → Updates and TwinnDroid go download the official update, check say my key sign am, then Android go ask you.</item>
-        <item>Get Lab inside the app: e dey use the same switch as in-app updates, and e dey check Lab own key before Android installer open.</item>
-        <item>Why e no wan start? E dey for clone menu, and for Test launch after build. E dey run the clone for few seconds and tell you for plain words why e close.</item>
-        <item>TwinnDroid Lab: experimental companion app and separate download, with Open for Lab link.</item>
-        <item>First-time hints: dem dey show once for each screen for fresh install. Skip dem any time, and bring dem back from Settings → Help and feedback → Show hints again.</item>
-        <item>Opening animation: short intro for your theme colours. Choose Off, Fast or Default for Appearance or for the main Settings screen.</item>
-        <item>Wetin new: this list, right here for Settings.</item>
+        <item>Merry Christmas: happy holidays to everybody, and thank you say you dey use TwinnDroid!</item>
+        <item>Candy cane and Xmas lights: two new presets, each one get im own moving background and app icon.</item>
+        <item>Original package name: app wey you import from file fit keep im own package name, as long as the original no dey your phone.</item>
+        <item>Files for Lab: TwinnDroid Lab fit add apps from .apk, .apks, .xapk and .apkm files now.</item>
+        <item>Christmas for Lab: the two holiday looks dey TwinnDroid Lab too.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>Backups: spaces dey inside your backups now, and restore dey offer to make dem again. Their data and logins no dey inside the backup, so dem go start fresh.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku installs no dey time out again.</item>
-        <item>Special access dey show correct now for Android 8 and 9.</item>
+        <item>Facebook and Instagram clones: we don comot their inside browser, because e fit crash the whole clone.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

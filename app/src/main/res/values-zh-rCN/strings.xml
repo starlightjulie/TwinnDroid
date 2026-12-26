@@ -114,6 +114,7 @@
     <string name="open_settings">打开设置</string>
     <string name="access_sheet_tip">提示：在设置中授权 Shizuku 后，TwinnDroid 可一键授予这些权限。</string>
     <string name="err_package_invalid">包名无效</string>
+    <string name="err_package_installed">原应用已在这台手机上，名称已被占用。请先从所有位置卸载它，或使用其他包名。</string>
     <string name="err_package_same">必须与原包名不同</string>
     <string name="err_package_used">已有其他分身使用此包名</string>
     <string name="err_name_empty">名称不能为空</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">此应用使用 Google Play Integrity 或 SafetyNet。分身用不同的密钥签名，即使能打开，登录或反作弊也可能拒绝工作。</string>
     <string name="identity">身份</string>
     <string name="app_name_label">应用名称</string>
+    <string name="package_keep_original">保留原包名</string>
+    <string name="package_original_hint">会作为该应用本身安装，由 TwinnDroid 签名。Play 商店无法更新它，也无法与原应用同时安装。</string>
     <string name="package_name">包名</string>
     <string name="package_change_warning">修改后会创建一个新应用（全新数据），而不是更新现有分身。</string>
     <string name="package_hint">每个分身需要唯一的包名，正是它让登录彼此独立。</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">萤火虫</string>
     <string name="bg_bokeh">散景</string>
     <string name="bg_meteors">流星</string>
+    <string name="bg_candy">拐杖糖</string>
+    <string name="bg_lights">圣诞彩灯</string>
     <string name="bg_random">随机</string>
     <string name="aspect_primary">强调色</string>
     <string name="aspect_primary_desc">按钮、开关和高亮</string>
@@ -594,31 +599,17 @@
     <string name="whats_new_fixed_h">修复</string>
     <string name="whats_new_removed_h">移除</string>
     <string name="whats_new_full">完整更新日志</string>
-    <string-array name="whats_new_latest">
-        <item>更轻的空间：新空间不再自带每个预装应用的副本，比如 YouTube、相机和图库。对于以前的空间，请在空间菜单中使用移除多余应用。</item>
-        <item>更新提醒：如果 TwinnDroid 没有设置为自己下载更新，新版本发布时它会发送一条通知。</item>
-        <item>添加应用列表：在沙盒中现在可以从任何位置滚动，而不只是某一部分。</item>
-        <item>分身更新通知现在使用你的语言。</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>空间：在允许的手机上，沙盒标签页可以创建额外的空间。应用原样放入并带有自己的数据，所以拒绝分身的应用也能多次运行。</item>
-        <item>空间应用的快捷方式：可以从应用菜单添加，也可以在启动器的沙盒应用下找到。</item>
-        <item>空间的更多功能：可以在编辑器里把原应用安装到某个空间，也可以把空间暂停到重启。</item>
-        <item>报告问题：设置 → 帮助与反馈会打开一个已经填好你的应用、版本和手机信息的 GitHub 表单。在 GitHub 上提交之前不会发送任何内容。</item>
-        <item>应用内更新：默认关闭。在 设置 → 更新 里打开后，TwinnDroid 会下载官方更新，检查它是不是用我的密钥签名的，然后 Android 再询问你。</item>
-        <item>在应用内获取 Lab：和应用内更新用同一个开关，并在 Android 的安装程序打开之前检查 Lab 自己的密钥。</item>
-        <item>为什么启动不了？它在分身的菜单里，也在构建后的测试启动上。它会运行分身几秒钟，并用大白话告诉你它为什么关闭了。</item>
-        <item>TwinnDroid Lab：一个实验性的配套应用，单独下载，带有在 Lab 中打开的链接。</item>
-        <item>首次提示：全新安装时每个界面只显示一次。随时可以跳过，之后可以从 设置 → 帮助与反馈 → 再次显示提示 找回。</item>
-        <item>开场动画：用你的主题颜色播放的一小段开场。在外观里或设置主界面选择关闭、快速或默认。</item>
-        <item>新变化：这份列表，就在设置里。</item>
+        <item>圣诞快乐：祝大家节日愉快，感谢使用 TwinnDroid！</item>
+        <item>拐杖糖和圣诞彩灯：两个新预设，各有自己的动态背景和应用图标。</item>
+        <item>原包名：只要手机上没有原应用，从文件导入的应用就可以保留自己的包名。</item>
+        <item>Lab 支持文件：TwinnDroid Lab 现在可以从 .apk、.apks、.xapk 和 .apkm 文件添加应用。</item>
+        <item>Lab 也过圣诞：两款节日外观在 TwinnDroid Lab 中也能用。</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>备份：空间现在包含在备份里，恢复时会提示重新创建。它们的数据和登录信息不在备份里，所以是全新的。</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku 安装不再超时。</item>
-        <item>特殊访问权限现在在 Android 8 和 9 上能正确显示。</item>
+        <item>Facebook 和 Instagram 分身：现在不再包含它们的内置浏览器，因为它可能让整个分身崩溃。</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

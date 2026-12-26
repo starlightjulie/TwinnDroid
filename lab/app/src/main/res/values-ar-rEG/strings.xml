@@ -43,6 +43,8 @@
     <string name="lab_err_generic">حصلت مشكلة: %1$s</string>
     <string name="lab_err_not_installed">التطبيق ده مش متسطّب على الموبايل ده.</string>
     <string name="lab_err_add">مقدرناش نضيف التطبيق: %1$s</string>
+    <string name="lab_err_file">معرفناش نضيف الملف ده. Lab محتاج تطبيق كامل: .apk أو .apks أو .xapk أو .apkm مش متشفّر.</string>
+    <string name="lab_err_file_cpu">التطبيق ده مش معمول لمعالج الموبايل ده.</string>
     <string name="lab_err_open">مقدرناش نفتح %1$s.</string>
     <string name="lab_err_delete">مقدرناش نمسح المساحة: %1$s</string>
     <string name="lab_err_remove">مقدرناش نشيل %1$s.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">ضيف تطبيق</string>
+    <string name="lab_pick_file">من ملف</string>
     <string name="lab_pick_search">دوّر على تطبيق</string>
     <string name="lab_pick_system">اعرض تطبيقات السيستم</string>
     <string name="lab_pick_error">مقدرناش نقرا التطبيقات اللي على موبايلك.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">زي الموبايل</string>
     <string name="lab_set_mode_light">فاتح</string>
     <string name="lab_set_mode_dark">غامق</string>
+    <string name="lab_set_backdrop">حركة الخلفية</string>
+    <string name="lab_backdrop_none">ولا حاجة</string>
+    <string name="lab_backdrop_candy">عصاية الحلوى</string>
+    <string name="lab_backdrop_lights">أنوار الكريسماس</string>
+    <string name="lab_set_icon">أيقونة التطبيق</string>
+    <string name="lab_set_icon_body">الأيقونة الجديدة هتظهر لما تخرج من Lab. اختصار Lab على الشاشة الرئيسية ممكن يختفي؛ حطّه تاني من قايمة التطبيقات.</string>
     <string name="lab_set_wallpaper">ألوان الخلفية</string>
     <string name="lab_set_wallpaper_hint">استخدم ألوان خلفيتك بدل ألوان جاهزة.</string>
     <string name="lab_set_gms">خدمات Google</string>

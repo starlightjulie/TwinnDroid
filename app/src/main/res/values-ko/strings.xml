@@ -114,6 +114,7 @@
     <string name="open_settings">설정 열기</string>
     <string name="access_sheet_tip">팁: 설정에서 Shizuku를 승인하면 TwinnDroid가 한 번에 부여할 수 있습니다.</string>
     <string name="err_package_invalid">올바른 패키지 이름이 아닙니다</string>
+    <string name="err_package_installed">원본 앱이 이 휴대전화에 이미 있어 이름을 쓸 수 없습니다. 먼저 모든 곳에서 제거하거나 다른 패키지를 사용하세요.</string>
     <string name="err_package_same">원본 패키지와 달라야 합니다</string>
     <string name="err_package_used">다른 클론이 이미 이 패키지를 사용 중입니다</string>
     <string name="err_name_empty">이름을 입력하세요</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">이 앱은 Google Play Integrity 또는 SafetyNet을 사용합니다. 클론은 다른 키로 서명되므로 앱이 열려도 로그인이나 안티치트가 거부할 수 있습니다.</string>
     <string name="identity">식별 정보</string>
     <string name="app_name_label">앱 이름</string>
+    <string name="package_keep_original">원본 패키지 이름 유지</string>
+    <string name="package_original_hint">TwinnDroid 서명으로 원본 앱 그대로 설치됩니다. Play 스토어에서 업데이트할 수 없고, 원본과 함께 설치할 수 없습니다.</string>
     <string name="package_name">패키지 이름</string>
     <string name="package_change_warning">이를 바꾸면 기존 클론을 업데이트하는 대신 새 앱(새 데이터)이 만들어집니다.</string>
     <string name="package_hint">클론마다 고유한 패키지가 필요합니다. 이것이 로그인을 분리해 줍니다.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">반딧불</string>
     <string name="bg_bokeh">보케</string>
     <string name="bg_meteors">유성</string>
+    <string name="bg_candy">캔디 케인</string>
+    <string name="bg_lights">크리스마스 전구</string>
     <string name="bg_random">무작위</string>
     <string name="aspect_primary">강조 색</string>
     <string name="aspect_primary_desc">버튼, 스위치, 강조 표시</string>
@@ -594,31 +599,17 @@
     <string name="whats_new_fixed_h">수정됨</string>
     <string name="whats_new_removed_h">제거됨</string>
     <string name="whats_new_full">전체 변경 내역</string>
-    <string-array name="whats_new_latest">
-        <item>더 가벼운 공간: 새 공간에 YouTube, 카메라, 갤러리 같은 기본 앱의 복사본이 더 이상 들어가지 않아요. 예전 공간은 공간 메뉴의 추가 앱 제거를 사용하세요.</item>
-        <item>업데이트 알림: TwinnDroid가 업데이트를 직접 다운로드하도록 설정되어 있지 않으면, 새 버전이 나올 때 알림을 한 번 보내요.</item>
-        <item>앱 추가 목록: 샌드박스에서 이제 한 부분만이 아니라 어디서든 스크롤돼요.</item>
-        <item>클론 업데이트 알림이 이제 사용자 언어로 표시돼요.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>공간: 지원하는 휴대폰에서는 샌드박스 탭에서 추가 공간을 만들 수 있습니다. 앱이 변경 없이 자기만의 데이터와 함께 들어가므로, 클론을 거부하는 앱도 여러 번 실행할 수 있어요.</item>
-        <item>공간 앱 바로가기: 앱 메뉴에서 추가하거나, 런처의 샌드박스 앱 아래에서 추가할 수 있습니다.</item>
-        <item>공간 기능 더 보기: 편집기에서 원본 앱을 공간에 설치하고, 공간을 다시 시작할 때까지 일시중지할 수 있어요.</item>
-        <item>문제 신고: 설정 → 도움말 및 의견을 열면 앱, 버전, 휴대폰 정보가 이미 채워진 GitHub 양식이 열립니다. GitHub에서 제출하기 전에는 아무것도 전송되지 않아요.</item>
-        <item>앱 내 업데이트: 기본값은 꺼짐입니다. 설정 → 업데이트에서 켜면 TwinnDroid가 공식 업데이트를 내려받고, 제 키로 서명되었는지 확인한 다음, Android가 물어봅니다.</item>
-        <item>앱에서 Lab 받기: 앱 내 업데이트와 같은 스위치를 쓰며, Android 설치 프로그램이 열리기 전에 Lab 자체의 키를 확인합니다.</item>
-        <item>왜 시작되지 않나요? 클론의 메뉴와, 빌드 후의 테스트 실행에 있어요. 클론을 몇 초 동안 실행하고 왜 닫혔는지 쉬운 말로 알려 줍니다.</item>
-        <item>TwinnDroid Lab: 실험적인 동반 앱이며 별도로 다운로드합니다. Lab에서 열기 링크가 있어요.</item>
-        <item>처음 보는 힌트: 새로 설치하면 화면마다 한 번씩 표시됩니다. 언제든 건너뛸 수 있고, 설정 → 도움말 및 의견 → 힌트 다시 보기에서 되돌릴 수 있어요.</item>
-        <item>시작 애니메이션: 테마 색상으로 나오는 짧은 인트로입니다. 모양 또는 설정 메인 화면에서 끔, 빠름, 기본 중에 고르세요.</item>
-        <item>새로운 기능: 이 목록이 바로 설정 안에 있어요.</item>
+        <item>메리 크리스마스: 모두 즐거운 연말 보내세요. TwinnDroid를 사용해 주셔서 감사합니다!</item>
+        <item>캔디 케인과 크리스마스 전구: 각각 움직이는 배경과 앱 아이콘이 있는 새 프리셋 두 가지입니다.</item>
+        <item>원본 패키지 이름: 원본이 휴대전화에 없다면 파일에서 가져온 앱이 자기 패키지 이름을 유지할 수 있습니다.</item>
+        <item>Lab에서 파일 추가: 이제 TwinnDroid Lab에서 .apk, .apks, .xapk, .apkm 파일로 앱을 추가할 수 있습니다.</item>
+        <item>Lab의 크리스마스: 두 가지 크리스마스 테마는 TwinnDroid Lab에도 있습니다.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>백업: 공간이 이제 백업에 포함되고, 복원할 때 다시 만들지 물어봅니다. 공간의 데이터와 로그인은 백업에 없으므로 새로 시작합니다.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku 설치가 더 이상 시간 초과되지 않습니다.</item>
-        <item>특별 접근이 Android 8과 9에서 제대로 표시됩니다.</item>
+        <item>Facebook 및 Instagram 클론: 클론 전체를 멈추게 할 수 있던 내장 브라우저를 이제 제외합니다.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

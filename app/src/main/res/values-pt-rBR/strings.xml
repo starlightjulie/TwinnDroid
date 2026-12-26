@@ -114,6 +114,7 @@
     <string name="open_settings">Abrir configurações</string>
     <string name="access_sheet_tip">Dica: com o Shizuku autorizado nas Configurações, o TwinnDroid concede isso com um toque.</string>
     <string name="err_package_invalid">Nome de pacote inválido</string>
+    <string name="err_package_installed">O original já está neste celular, então o nome está em uso. Desinstale-o de todos os lugares primeiro ou use outro pacote.</string>
     <string name="err_package_same">Deve ser diferente do pacote original</string>
     <string name="err_package_used">Outro clone já usa este pacote</string>
     <string name="err_name_empty">O nome não pode ficar vazio</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">Este app usa Google Play Integrity ou SafetyNet. O clone é assinado com outra chave, então o login ou o antitrapaça podem recusar mesmo que o app abra.</string>
     <string name="identity">Identidade</string>
     <string name="app_name_label">Nome do app</string>
+    <string name="package_keep_original">Manter o nome de pacote original</string>
+    <string name="package_original_hint">É instalado como o próprio app, assinado pelo TwinnDroid. A Play Store não consegue atualizá-lo e o original não pode ser instalado ao lado.</string>
     <string name="package_name">Nome do pacote</string>
     <string name="package_change_warning">Mudar isso cria um app novo (dados do zero) em vez de atualizar o clone existente.</string>
     <string name="package_hint">Cada clone precisa de um pacote único. É isso que mantém o login separado.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">Vaga-lumes</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Meteoros</string>
+    <string name="bg_candy">Bengalas doces</string>
+    <string name="bg_lights">Luzes de Natal</string>
     <string name="bg_random">Aleatório</string>
     <string name="aspect_primary">Destaque</string>
     <string name="aspect_primary_desc">Botões, chaves e realces</string>
@@ -598,31 +603,17 @@
     <string name="whats_new_fixed_h">Corrigido</string>
     <string name="whats_new_removed_h">Removido</string>
     <string name="whats_new_full">Changelog completo</string>
-    <string-array name="whats_new_latest">
-        <item>Espaços mais leves: os espaços novos não vêm mais com uma cópia de cada app pré-instalado, como YouTube, Câmera e Galeria. Para espaços antigos, use Remover apps extras no menu do espaço.</item>
-        <item>Aviso de atualização: se o TwinnDroid não estiver configurado para baixar as atualizações sozinho, ele envia uma notificação quando sai uma versão nova.</item>
-        <item>Lista Adicionar app: no sandbox, agora rola de qualquer lugar, não só de uma parte.</item>
-        <item>As notificações de atualização de clones agora estão no seu idioma.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>Espaços: a aba Sandbox pode criar espaços extras em celulares que permitem. Os apps entram sem alterações e com dados próprios, então apps que recusam clones ainda podem rodar mais de uma vez.</item>
-        <item>Atalhos para apps de espaços: adicione um pelo menu do app ou pelo seu launcher em App do sandbox.</item>
-        <item>Mais para espaços: instale o app original em um espaço pelo editor e pause um espaço até reiniciar.</item>
-        <item>Relatar um problema: Configurações → Ajuda e feedback abre um formulário do GitHub já preenchido com seu app, versão e celular. Nada é enviado até você enviar no GitHub.</item>
-        <item>Atualizações no app: desativadas por padrão. Ative em Configurações → Atualizações e o TwinnDroid baixa a atualização oficial, confere se está assinada com a minha chave e depois o Android pergunta a você.</item>
-        <item>Baixar o Lab no app: usa a mesma chave de liga/desliga das atualizações no app e confere a chave própria do Lab antes de o instalador do Android abrir.</item>
-        <item>Por que não abre? Fica no menu de um clone e em Teste de inicialização depois de uma criação. Ele roda o clone por alguns segundos e diz em palavras simples por que fechou.</item>
-        <item>TwinnDroid Lab: um app companheiro experimental e um download separado, com um link Abrir no Lab.</item>
-        <item>Dicas de primeira vez: aparecem uma vez por tela em uma instalação nova. Pule quando quiser e traga de volta em Configurações → Ajuda e feedback → Mostrar dicas de novo.</item>
-        <item>Animação de abertura: uma intro curta nas cores do seu tema. Escolha Desativada, Rápida ou Padrão em Aparência ou na tela principal de Configurações.</item>
-        <item>Novidades: esta lista, bem aqui em Configurações.</item>
+        <item>Feliz Natal: boas festas a todos, e obrigada por usar o TwinnDroid!</item>
+        <item>Bengala doce e luzes de Natal: dois novos temas, cada um com seu fundo animado e ícone de app.</item>
+        <item>Nome de pacote original: um app importado de um arquivo pode manter o próprio nome de pacote, desde que o original não esteja no celular.</item>
+        <item>Arquivos no Lab: o TwinnDroid Lab agora adiciona apps de arquivos .apk, .apks, .xapk e .apkm.</item>
+        <item>Natal no Lab: os dois visuais de Natal também estão no TwinnDroid Lab.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>Backups: os espaços agora entram nos seus backups, e ao restaurar o app oferece recriá-los. Os dados e logins deles não estão no backup, então começam do zero.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>As instalações pelo Shizuku não dão mais timeout.</item>
-        <item>O acesso especial agora aparece corretamente no Android 8 e 9.</item>
+        <item>Clones do Facebook e do Instagram: o navegador interno deles agora fica de fora, porque podia travar o clone inteiro.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

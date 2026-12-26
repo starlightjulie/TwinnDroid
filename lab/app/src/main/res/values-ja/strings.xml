@@ -43,6 +43,8 @@
     <string name="lab_err_generic">問題が発生しました：%1$s</string>
     <string name="lab_err_not_installed">そのアプリはこのスマホにインストールされていません。</string>
     <string name="lab_err_add">アプリを追加できませんでした：%1$s</string>
+    <string name="lab_err_file">そのファイルは追加できませんでした。Lab には完全なアプリが必要です（.apk、.apks、.xapk、暗号化されていない .apkm）。</string>
+    <string name="lab_err_file_cpu">そのアプリはこの端末のプロセッサに対応していません。</string>
     <string name="lab_err_open">%1$s を開けませんでした。</string>
     <string name="lab_err_delete">スペースを削除できませんでした：%1$s</string>
     <string name="lab_err_remove">%1$s を削除できませんでした。</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">アプリを追加</string>
+    <string name="lab_pick_file">ファイルから</string>
     <string name="lab_pick_search">アプリを検索</string>
     <string name="lab_pick_system">システムアプリを表示</string>
     <string name="lab_pick_error">スマホのアプリを読み込めませんでした。</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">システム</string>
     <string name="lab_set_mode_light">ライト</string>
     <string name="lab_set_mode_dark">ダーク</string>
+    <string name="lab_set_backdrop">背景アニメーション</string>
+    <string name="lab_backdrop_none">なし</string>
+    <string name="lab_backdrop_candy">キャンディケイン</string>
+    <string name="lab_backdrop_lights">クリスマスライト</string>
+    <string name="lab_set_icon">アプリアイコン</string>
+    <string name="lab_set_icon_body">新しいアイコンは Lab を離れたときに適用されます。ホーム画面の Lab のショートカットが消えることがあるので、アプリ一覧から追加し直してください。</string>
     <string name="lab_set_wallpaper">壁紙の色</string>
     <string name="lab_set_wallpaper_hint">プリセットの代わりに壁紙の色を使います。</string>
     <string name="lab_set_gms">Google サービス</string>

@@ -114,6 +114,7 @@
     <string name="open_settings">Einstellungen öffnen</string>
     <string name="access_sheet_tip">Tipp: Mit autorisiertem Shizuku kann TwinnDroid das mit einem Tipp gewähren.</string>
     <string name="err_package_invalid">Kein gültiger Paketname</string>
+    <string name="err_package_installed">Das Original ist schon auf diesem Handy, der Name ist also vergeben. Deinstalliere es zuerst überall oder nimm ein anderes Paket.</string>
     <string name="err_package_same">Muss sich vom Originalpaket unterscheiden</string>
     <string name="err_package_used">Ein anderer Klon nutzt dieses Paket schon</string>
     <string name="err_name_empty">Der Name darf nicht leer sein</string>
@@ -130,6 +131,8 @@
     <string name="tamper_integrity">Diese App nutzt Google Play Integrity oder SafetyNet. Der Klon ist mit einem anderen Schlüssel signiert, daher können Anmeldung oder Anti-Cheat streiken, auch wenn die App startet.</string>
     <string name="identity">Identität</string>
     <string name="app_name_label">App-Name</string>
+    <string name="package_keep_original">Originalen Paketnamen behalten</string>
+    <string name="package_original_hint">Wird als die App selbst installiert, von TwinnDroid signiert. Der Play Store kann sie nicht aktualisieren und das Original passt nicht daneben.</string>
     <string name="package_name">Paketname</string>
     <string name="package_change_warning">Eine Änderung erstellt eine neue App (frische Daten), statt den bestehenden Klon zu aktualisieren.</string>
     <string name="package_hint">Jeder Klon braucht ein eigenes Paket. Dadurch bleibt sein Login getrennt.</string>
@@ -265,6 +268,8 @@
     <string name="bg_fireflies">Glühwürmchen</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Meteore</string>
+    <string name="bg_candy">Zuckerstangen</string>
+    <string name="bg_lights">Weihnachtslichter</string>
     <string name="bg_random">Zufällig</string>
     <string name="aspect_primary">Akzent</string>
     <string name="aspect_primary_desc">Knöpfe, Schalter und Hervorhebungen</string>
@@ -598,31 +603,17 @@
     <string name="whats_new_fixed_h">Behoben</string>
     <string name="whats_new_removed_h">Entfernt</string>
     <string name="whats_new_full">Vollständiges Changelog</string>
-    <string-array name="whats_new_latest">
-        <item>Schlankere Bereiche: Neue Bereiche bekommen keine Kopie jeder vorinstallierten App mehr, etwa YouTube, Kamera und Galerie. Für ältere Bereiche gibt es Zusätzliche Apps entfernen im Menü des Bereichs.</item>
-        <item>Update-Hinweis: Wenn TwinnDroid Updates nicht selbst herunterlädt, schickt es eine Benachrichtigung, sobald eine neue Version da ist.</item>
-        <item>App-hinzufügen-Liste: In der Sandbox scrollt sie jetzt von überall aus, nicht nur in einem Teil.</item>
-        <item>Benachrichtigungen zu Klon-Updates sind jetzt in deiner Sprache.</item>
-    </string-array>
+    <string-array name="whats_new_latest"/>
     <string-array name="whats_new_added">
-        <item>Bereiche: Der Sandbox-Tab kann auf Handys, die es erlauben, zusätzliche Bereiche anlegen. Apps kommen unverändert mit eigenen Daten hinein, sodass auch Apps, die Klone ablehnen, mehrfach laufen können.</item>
-        <item>Verknüpfungen zu Bereichs-Apps: Füge eine über das Menü der App hinzu, oder such sie in deinem Launcher unter Sandbox-App.</item>
-        <item>Mehr für Bereiche: Installiere die Original-App aus dem Editor in einem Bereich und pausiere einen Bereich bis zum Neustart.</item>
-        <item>Problem melden: Einstellungen → Hilfe und Feedback öffnet ein GitHub-Formular, das schon mit deiner App, Version und deinem Handy ausgefüllt ist. Gesendet wird erst, wenn du es auf GitHub abschickst.</item>
-        <item>Updates in der App: standardmäßig aus. Schalte es unter Einstellungen → Updates ein, dann lädt TwinnDroid das offizielle Update herunter, prüft, dass es mit meinem Schlüssel signiert ist, und danach fragt Android dich.</item>
-        <item>Lab in der App holen: nutzt denselben Schalter wie die Updates in der App und prüft den eigenen Schlüssel von Lab, bevor sich der Installer von Android öffnet.</item>
-        <item>Warum startet es nicht? Du findest es im Menü eines Klons und nach einem Build unter Teststart. Es führt den Klon ein paar Sekunden aus und sagt dir in einfachen Worten, warum er sich geschlossen hat.</item>
-        <item>TwinnDroid Lab: eine experimentelle Begleit-App und ein eigener Download, mit einem Link In Lab öffnen.</item>
-        <item>Tipps beim ersten Mal: Sie erscheinen einmal pro Bildschirm bei einer frischen Installation. Du kannst sie jederzeit überspringen und unter Einstellungen → Hilfe und Feedback → Tipps wieder anzeigen zurückholen.</item>
-        <item>Startanimation: ein kurzes Intro in deinen Designfarben. Wähle Aus, Schnell oder Standard unter Darstellung oder direkt in den Einstellungen.</item>
-        <item>Neuigkeiten: diese Liste, direkt in den Einstellungen.</item>
+        <item>Frohe Weihnachten: Schöne Feiertage euch allen, und danke, dass ihr TwinnDroid nutzt!</item>
+        <item>Zuckerstange und Weihnachtslichter: Zwei neue Voreinstellungen, jede mit eigenem bewegtem Hintergrund und App-Symbol.</item>
+        <item>Originaler Paketname: Eine aus einer Datei importierte App kann ihren Paketnamen behalten, solange das Original nicht auf deinem Handy ist.</item>
+        <item>Dateien in Lab: TwinnDroid Lab kann jetzt Apps aus .apk-, .apks-, .xapk- und .apkm-Dateien hinzufügen.</item>
+        <item>Weihnachten in Lab: Beide Festtagslooks gibt es auch in TwinnDroid Lab.</item>
     </string-array>
-    <string-array name="whats_new_changed">
-        <item>Backups: Bereiche sind jetzt in deinen Backups, und beim Wiederherstellen kannst du sie neu anlegen lassen. Ihre Daten und Anmeldungen sind nicht im Backup, sie starten also leer.</item>
-    </string-array>
+    <string-array name="whats_new_changed"/>
     <string-array name="whats_new_fixed">
-        <item>Shizuku-Installationen laufen nicht mehr in ein Timeout.</item>
-        <item>Sonderzugriff wird jetzt unter Android 8 und 9 richtig angezeigt.</item>
+        <item>Facebook- und Instagram-Klone: Ihr eingebauter Browser wird jetzt weggelassen, weil er den ganzen Klon abstürzen lassen konnte.</item>
     </string-array>
     <string-array name="whats_new_removed"/>
 </resources>

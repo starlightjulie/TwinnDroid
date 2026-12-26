@@ -43,6 +43,8 @@
     <string name="lab_err_generic">Something go wrong: %1$s</string>
     <string name="lab_err_not_installed">Dat app no dey installed for this phone.</string>
     <string name="lab_err_add">We no fit add the app: %1$s</string>
+    <string name="lab_err_file">We no fit add that file. Lab need complete app: .apk, .apks, .xapk or .apkm wey dem no lock.</string>
+    <string name="lab_err_file_cpu">Dem no make that app for this phone processor.</string>
     <string name="lab_err_open">We no fit open %1$s.</string>
     <string name="lab_err_delete">We no fit delete the space: %1$s</string>
     <string name="lab_err_remove">We no fit comot %1$s.</string>
@@ -50,6 +52,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">Add one app</string>
+    <string name="lab_pick_file">From file</string>
     <string name="lab_pick_search">Find app</string>
     <string name="lab_pick_system">Show system apps</string>
     <string name="lab_pick_error">We no fit read the apps for your phone.</string>
@@ -64,6 +67,12 @@
     <string name="lab_set_mode_system">Phone</string>
     <string name="lab_set_mode_light">Light</string>
     <string name="lab_set_mode_dark">Dark</string>
+    <string name="lab_set_backdrop">Background animation</string>
+    <string name="lab_backdrop_none">Nothing</string>
+    <string name="lab_backdrop_candy">Candy canes</string>
+    <string name="lab_backdrop_lights">Xmas lights</string>
+    <string name="lab_set_icon">App icon</string>
+    <string name="lab_set_icon_body">The new icon go show when you comot from Lab. Lab shortcut for your home screen fit disappear; add am back from app drawer.</string>
     <string name="lab_set_wallpaper">Wallpaper colours</string>
     <string name="lab_set_wallpaper_hint">Use your wallpaper colours instead of preset.</string>
     <string name="lab_set_gms">Google services</string>
