@@ -163,6 +163,7 @@ fun HomeScreen(vm: LabViewModel, onSettings: () -> Unit) {
         AddAppSheet(
             preselect = vm.pendingAdd,
             onAdd = { pkg -> showAdd = false; vm.clearPendingAdd(); vm.add(pkg) },
+            onFile = { uri -> showAdd = false; vm.clearPendingAdd(); vm.addFile(uri) },
             onDismiss = { showAdd = false; vm.clearPendingAdd() },
         )
     }

@@ -2,6 +2,8 @@ package com.twinndroid.lab.ui
 
 import android.app.Application
 import android.content.Context
+import android.net.Uri
+import android.os.Build
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -11,12 +13,15 @@ import androidx.lifecycle.viewModelScope
 import com.twinndroid.lab.LabShortcuts
 import com.twinndroid.lab.engine.LabApp
 import com.twinndroid.lab.engine.LabEngine
+import com.twinndroid.lab.engine.LabImport
 import com.twinndroid.lab.engine.LabSpace
 import com.twinndroid.lab.engine.LabSpaces
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.io.File
+import top.niunaijun.blackbox.BlackBoxCore
 import top.niunaijun.blackboxa.R
 
 /**
@@ -212,6 +217,37 @@ class LabViewModel(application: Application, private val state: SavedStateHandle
             val error = withContext(Dispatchers.IO) { LabEngine.add(packageName, space) }
             if (error != null) fail(app.getString(R.string.lab_err_add, error.ifBlank { packageName }))
             if (space == selected) loadApps()
+        }
+    }
+
+    /** Adds an app from an .apk, .apks, .xapk or .apkm file the user picked. */
+    fun addFile(uri: Uri) {
+        val space = selected
+        guarded {
+            val error = withContext(Dispatchers.IO) { importFile(uri, space) }
+            if (error != null) fail(error)
+            if (space == selected) loadApps()
+        }
+    }
+
+    /** Null if it worked, otherwise what to tell the user. Always cleans up after itself. */
+    private fun importFile(uri: Uri, space: Int): String? {
+        val work = File(app.cacheDir, "import")
+        try {
+            work.deleteRecursively()
+            work.mkdirs()
+            val picked = File(work, "picked")
+            app.contentResolver.openInputStream(uri)?.use { i -> picked.outputStream().use { i.copyTo(it) } }
+                ?: return app.getString(R.string.lab_err_file)
+            val abis = if (BlackBoxCore.is64Bit()) Build.SUPPORTED_64_BIT_ABIS else Build.SUPPORTED_32_BIT_ABIS
+            val base = LabImport.unpack(picked, File(work, "app"), abis.toList())
+            picked.delete()
+            val error = LabEngine.addFile(base, space) ?: return null
+            return if (error.isBlank()) app.getString(R.string.lab_err_file) else app.getString(R.string.lab_err_add, error)
+        } catch (e: LabImport.ImportException) {
+            return app.getString(if (e.problem == LabImport.Problem.WRONG_CPU) R.string.lab_err_file_cpu else R.string.lab_err_file)
+        } finally {
+            work.deleteRecursively()
         }
     }
 

@@ -45,6 +45,8 @@
     <string name="lab_err_generic">Something went wrong: %1$s</string>
     <string name="lab_err_not_installed">That app isn\'t installed on this phone.</string>
     <string name="lab_err_add">Couldn\'t add the app: %1$s</string>
+    <string name="lab_err_file">Couldn\'t add that file. Lab needs a complete app: .apk, .apks, .xapk or an unencrypted .apkm.</string>
+    <string name="lab_err_file_cpu">That app isn\'t made for this phone\'s processor.</string>
     <string name="lab_err_open">Couldn\'t open %1$s.</string>
     <string name="lab_err_delete">Couldn\'t delete the space: %1$s</string>
     <string name="lab_err_remove">Couldn\'t remove %1$s.</string>
@@ -52,6 +54,7 @@
 
     <!-- Add app sheet -->
     <string name="lab_pick_title">Add an app</string>
+    <string name="lab_pick_file">From a file</string>
     <string name="lab_pick_search">Search apps</string>
     <string name="lab_pick_system">Show system apps</string>
     <string name="lab_pick_error">Couldn\'t read the apps on your phone.</string>

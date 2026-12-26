@@ -1,6 +1,7 @@
 package top.niunaijun.blackbox.utils.compat;
 
 import java.io.File;
+import java.util.Arrays;
 
 /**
  * Apps installed from the Play Store often come as base.apk plus split APKs, and some declare screens in a
@@ -14,10 +15,17 @@ public final class SplitApks {
 
     /** The app's folder if [apk] is an installed base.apk with splits next to it, otherwise [apk] itself. */
     public static File parseTarget(File apk) {
+        return splitsOf(apk).length > 0 ? apk.getParentFile() : apk;
+    }
+
+    /** The split APKs next to a base.apk, in a fixed order. Empty when there are none. */
+    public static File[] splitsOf(File apk) {
         File dir = apk.getParentFile();
-        if (dir == null || !"base.apk".equals(apk.getName())) return apk;
-        String[] splits = dir.list((d, name) -> name.startsWith("split_") && name.endsWith(".apk"));
-        return splits != null && splits.length > 0 ? dir : apk;
+        if (dir == null || !"base.apk".equals(apk.getName())) return new File[0];
+        File[] splits = dir.listFiles((d, name) -> name.startsWith("split_") && name.endsWith(".apk"));
+        if (splits == null) return new File[0];
+        Arrays.sort(splits);
+        return splits;
     }
 
     private static final String MARKER = ".splits_parsed";

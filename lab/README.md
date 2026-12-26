@@ -15,7 +15,7 @@ It's a convenience for compatibility, not isolation. Don't put banking apps, pas
 ## What it does
 
 - **Named spaces.** Make as many as you want, rename them, delete them. Each space keeps its own copy of an app and its data. The first one, Lab 1, can't be deleted.
-- **Add app.** Pick any app you have installed and Lab puts a copy in the current space. Your real app isn't touched.
+- **Add app.** Pick any app you have installed and Lab puts a copy in the current space. Your real app isn't touched. **From a file** takes .apk, .apks, .xapk and unencrypted .apkm files instead, so the app doesn't have to be installed. Lab has one version of each app for all its spaces, so adding a file for an app that's already in Lab replaces it everywhere.
 - **Locked shortcuts.** Put an app from a space on your home screen. Every shortcut carries a secret key that only Lab knows, so no other app can start one by sending Lab a plain intent.
 - **Open in Lab.** In TwinnDroid, **Open in Lab** on an app sends Lab its package name. Lab opens, shows you the app and always asks before adding it. TwinnDroid never gets anything back.
 - **Settings.** Light, dark or system theme, wallpaper colours, installing Google services into a space, a background helper, 23 languages, and the open-source notice.

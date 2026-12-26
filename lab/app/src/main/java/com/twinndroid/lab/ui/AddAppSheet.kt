@@ -3,6 +3,9 @@ package com.twinndroid.lab.ui
 import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.graphics.drawable.Drawable
+import android.net.Uri
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -18,9 +21,12 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.FolderOpen
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
@@ -70,7 +76,8 @@ private fun loadCandidates(context: android.content.Context): List<Candidate> {
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AddAppSheet(preselect: String?, onAdd: (String) -> Unit, onDismiss: () -> Unit) {
+fun AddAppSheet(preselect: String?, onAdd: (String) -> Unit, onFile: (Uri) -> Unit, onDismiss: () -> Unit) {
+    val pickFile = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> if (uri != null) onFile(uri) }
     val context = LocalContext.current
     var all by remember { mutableStateOf<List<Candidate>?>(null) }
     var loadFailed by remember { mutableStateOf(false) }
@@ -93,6 +100,25 @@ fun AddAppSheet(preselect: String?, onAdd: (String) -> Unit, onDismiss: () -> Un
     ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
         Column(Modifier.padding(horizontal = 16.dp)) {
             Text(stringResource(R.string.lab_pick_title), style = MaterialTheme.typography.titleLarge)
+            Row(
+                Modifier.fillMaxWidth().padding(top = 12.dp)
+                    .clip(RoundedCornerShape(16.dp))
+                    .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+                    .clickable { pickFile.launch(arrayOf("*/*")) }
+                    .padding(14.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Icon(Icons.Rounded.FolderOpen, null, tint = MaterialTheme.colorScheme.primary)
+                Spacer(Modifier.width(14.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(stringResource(R.string.lab_pick_file), style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        ".apk, .apks, .xapk, .apkm",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
             OutlinedTextField(
                 value = query,
                 onValueChange = { query = it },

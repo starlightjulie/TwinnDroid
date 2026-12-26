@@ -3,6 +3,7 @@ package com.twinndroid.lab.engine
 import android.content.Context
 import android.graphics.drawable.Drawable
 import android.util.Log
+import java.io.File
 import top.niunaijun.blackbox.BlackBoxCore
 
 data class LabSpace(val id: Int, val name: String)
@@ -118,6 +119,15 @@ object LabEngine {
         // A null result means the engine process died during the call; never show that as raw text.
         val result = EngineRetry.once { core().installPackageAsUser(packageName, spaceId) } ?: return ""
         return if (result.success) null else result.msg ?: ""
+    }
+
+    /** Adds an app from an unpacked file (see [LabImport]) to a space. Same answers as [add]. */
+    fun addFile(base: File, spaceId: Int): String? {
+        val pkg = LabImport.identify(base)?.packageName ?: return ""
+        val result = EngineRetry.once { core().installPackageAsUser(base, spaceId) } ?: return ""
+        if (!result.success) return result.msg ?: ""
+        // The engine can call it a success after an internal failure, so check the app is really there.
+        return if (core().isInstalled(pkg, spaceId)) null else ""
     }
 
     fun open(packageName: String, spaceId: Int): Boolean =
