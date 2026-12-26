@@ -83,3 +83,17 @@ data class CloneConfig(
     val builtVersionName: String? = null,
     val createdAt: Long = System.currentTimeMillis(),
 )
+
+/** Installed under the app's own package name instead of a clone's. */
+val CloneConfig.keepsOriginalName: Boolean get() = clonePackage == sourcePackage
+
+/**
+ * Whether this app may be installed under its own package name. Only for apps imported from a file, and
+ * only while the phone doesn't have the original: Android won't replace an app with one signed by someone
+ * else. An app that was already built this way ([saved]) is the one that's installed, so it can be rebuilt.
+ */
+fun originalNameFree(config: CloneConfig, saved: CloneConfig?, originalInstalled: Boolean): Boolean {
+    if (config.sourceKind != SourceKind.FILE) return false
+    val ours = saved != null && saved.keepsOriginalName && saved.builtVersionCode > 0
+    return ours || !originalInstalled
+}

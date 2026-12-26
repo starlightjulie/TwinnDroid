@@ -85,6 +85,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.twinndroid.data.keepsOriginalName
 import com.twinndroid.data.IconMode
 import com.twinndroid.ui.hints.HintCatalog
 import com.twinndroid.ui.hints.HintIds
@@ -264,13 +265,18 @@ fun EditorScreen(vm: MainViewModel) {
                     isError = state.packageError != null,
                     supportingText = {
                         Text(
-                            state.packageError
-                                ?: if (!state.isNew && c.builtVersionCode > 0) stringResource(R.string.package_change_warning)
-                                else stringResource(R.string.package_hint),
+                            state.packageError ?: when {
+                                c.keepsOriginalName -> stringResource(R.string.package_original_hint)
+                                !state.isNew && c.builtVersionCode > 0 -> stringResource(R.string.package_change_warning)
+                                else -> stringResource(R.string.package_hint)
+                            },
                         )
                     },
                     modifier = Modifier.fillMaxWidth(),
                 )
+                if (state.canKeepName && !c.keepsOriginalName) {
+                    TextButton(onClick = vm::keepOriginalName) { Text(stringResource(R.string.package_keep_original)) }
+                }
             }
 
             Section(stringResource(R.string.icon)) {

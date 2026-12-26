@@ -155,8 +155,12 @@ object ManifestPatcher {
     fun scopedAuthorities(value: String, oldPkg: String, newPkg: String): String =
         value.split(';').joinToString(";") { scoped(it.trim(), oldPkg, newPkg) }
 
-    private fun scoped(value: String, oldPkg: String, newPkg: String): String =
-        if (value.contains(oldPkg)) value.replace(oldPkg, newPkg) else "$newPkg.$value"
+    /** An app that keeps its own package name has nothing to clash with, so its names stay as they are. */
+    private fun scoped(value: String, oldPkg: String, newPkg: String): String = when {
+        oldPkg == newPkg -> value
+        value.contains(oldPkg) -> value.replace(oldPkg, newPkg)
+        else -> "$newPkg.$value"
+    }
 
     /** Activities / aliases that show up in the launcher. */
     private fun launcherComponents(manifest: AndroidManifestBlock): List<ResXmlElement> =

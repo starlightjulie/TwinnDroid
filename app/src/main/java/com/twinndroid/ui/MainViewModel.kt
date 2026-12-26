@@ -26,6 +26,8 @@ import com.twinndroid.data.CloneRepository
 import com.twinndroid.data.IconMode
 import com.twinndroid.data.Settings
 import com.twinndroid.data.SourceKind
+import com.twinndroid.data.keepsOriginalName
+import com.twinndroid.data.originalNameFree
 import com.twinndroid.engine.ApkExporter
 import com.twinndroid.engine.ApkSources
 import com.twinndroid.engine.CrashClassifier
@@ -74,6 +76,8 @@ data class EditorState(
     val preview: ImageBitmap?,
     val tamper: TamperReport = TamperReport(TamperRisk.NONE, null, ""),
     val packageError: String? = null,
+    /** An imported app whose original isn't on the phone, so it can be installed under its own name. */
+    val canKeepName: Boolean = false,
 )
 
 /**
@@ -264,6 +268,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             permissions = source.requestedPermissions.distinct().sorted(),
             preview = preview(config, source.icon),
             tamper = source.tamper,
+            canKeepName = originalNameFree(config),
         )
         screen = Screen.Editor
     }
@@ -281,6 +286,22 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             config = c,
             preview = if (iconChanged) preview(c, e.sourceIcon) else e.preview,
             packageError = null,
+        )
+    }
+
+    private fun originalNameFree(config: CloneConfig) =
+        originalNameFree(config, repo.clones.value.firstOrNull { it.id == config.id }, onPhone(config.sourcePackage))
+
+    /** True if the phone has [packageName], also when it's only in the sandbox or a space (Android still refuses a second signature). */
+    private fun onPhone(packageName: String): Boolean =
+        runCatching { ctx.packageManager.getPackageInfo(packageName, PackageManager.MATCH_UNINSTALLED_PACKAGES) }.isSuccess
+
+    /** Installs the imported app as itself: its own package name, and its own name and icon if those weren't changed. */
+    fun keepOriginalName() = updateConfig { c ->
+        c.copy(
+            clonePackage = c.sourcePackage,
+            label = if (Regex(Regex.escape(c.sourceLabel) + " \\d+").matches(c.label)) c.sourceLabel else c.label,
+            iconMode = if (c.iconMode == IconMode.BADGE) IconMode.ORIGINAL else c.iconMode,
         )
     }
 
@@ -309,7 +330,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         val c = e.config.copy(label = e.config.label.trim(), clonePackage = e.config.clonePackage.trim())
         val err = when {
             !PACKAGE_REGEX.matches(c.clonePackage) -> ctx.getString(R.string.err_package_invalid)
-            c.clonePackage == c.sourcePackage -> ctx.getString(R.string.err_package_same)
+            c.keepsOriginalName && !originalNameFree(c) ->
+                ctx.getString(if (c.sourceKind == SourceKind.FILE) R.string.err_package_installed else R.string.err_package_same)
             repo.clones.value.any { it.id != c.id && it.clonePackage == c.clonePackage } -> ctx.getString(R.string.err_package_used)
             c.label.isEmpty() -> ctx.getString(R.string.err_name_empty)
             else -> null

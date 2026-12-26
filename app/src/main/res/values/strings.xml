@@ -127,6 +127,7 @@
     <string name="access_sheet_tip">Tip: with Shizuku authorized in Settings, TwinnDroid can grant these in one tap.</string>
     <string name="err_package_invalid">Not a valid package name</string>
     <string name="err_package_same">Must differ from the original package</string>
+    <string name="err_package_installed">The original is already on this phone, so its name is taken. Uninstall it everywhere first, or use a different package.</string>
     <string name="err_package_used">Another clone already uses this package</string>
     <string name="err_name_empty">Name cannot be empty</string>
     <string name="err_grant">Couldn\'t grant %1$s. Open its settings page and allow it there.</string>
@@ -144,6 +145,8 @@
     <string name="app_name_label">App name</string>
     <string name="package_name">Package name</string>
     <string name="package_change_warning">Changing this creates a new app (fresh data) instead of updating the existing clone.</string>
+    <string name="package_keep_original">Keep the original package name</string>
+    <string name="package_original_hint">Installs as the app itself, signed by TwinnDroid. The Play Store can\'t update it, and the original can\'t be installed next to it.</string>
     <string name="package_hint">Each clone needs a unique package. This is what keeps its login separate.</string>
     <string name="icon">Icon</string>
     <string name="icon_original">Original icon</string>
