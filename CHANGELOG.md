@@ -2,6 +2,17 @@
 
 Everything that's changed in TwinnDroid, newest first. You can grab any version's APK from the [Releases](../../releases) page.
 
+## 3.1.0
+
+🎄 **Merry Christmas and happy holidays to everyone!** Thank you for using TwinnDroid this year.
+
+- **Two Christmas looks.** **Candy cane** and **Xmas lights** are new presets in Appearance, each with its own moving background and a matching app icon. The candy cane icon is a candy cane, and the lights one is a Christmas tree wrapped in lights. Switch to another preset and your old background comes back. Random only picks the Christmas backgrounds in December.
+- **Keep the original package name.** An app you import from a file can now keep its own package name, as long as the original isn't on your phone. There's a button for it under the package field. It's still signed by TwinnDroid, so the Play Store can't update it. (#14)
+- **Facebook and Instagram clones leave out their built-in browser.** It could crash the whole clone when it started. If you already have one, rebuild it to get the fix. (#18)
+- **TwinnDroid Lab 0.2.0: add apps from a file.** **Add app → From a file** takes .apk, .apks, .xapk and .apkm files, so the app doesn't have to be installed first. It picks out the pieces your phone needs. OBB files aren't copied. (#12)
+- **TwinnDroid Lab 0.2.0 dresses up too,** with both Christmas presets, their moving backgrounds and icons. Pick them in Lab's settings.
+- Everything new is translated into all 23 languages.
+
 ## 3.0.1
 
 - **Leaner spaces.** Some phones put a copy of every built-in app into each new space, like YouTube, Camera, Gallery, Contacts and Files. New spaces now get those taken out straight away, and **Remove extra apps** in a space's menu cleans up the ones you already have. Settings, the Play Store, Chrome, the file picker, your keyboard and anything you added yourself stay, and **Add app** brings anything back.
