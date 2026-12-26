@@ -42,8 +42,16 @@ enum class BgAnimation(@StringRes val label: Int) {
     FIREFLIES(R.string.bg_fireflies),
     BOKEH(R.string.bg_bokeh),
     METEORS(R.string.bg_meteors),
+    CANDY(R.string.bg_candy),
+    LIGHTS(R.string.bg_lights),
     NONE(R.string.none),
-    RANDOM(R.string.bg_random),
+    RANDOM(R.string.bg_random);
+
+    companion object {
+        /** What Random can land on in this [month] (1 to 12): the Christmas ones only in December. */
+        fun randomPool(month: Int): List<BgAnimation> =
+            entries.filter { it != NONE && it != RANDOM && (month == 12 || (it != CANDY && it != LIGHTS)) }
+    }
 }
 
 /** The user-editable colour "aspects" of the app. Values are ARGB. */
@@ -88,8 +96,15 @@ enum class Aspect(@StringRes val label: Int, @StringRes val description: Int) {
     }
 }
 
-/** [icon] is the matching TwinnDroid launcher icon (see AppIcons). */
-class ThemePreset(val id: String, val name: String, val dark: Palette, val light: Palette, val icon: String)
+/** [icon] is the matching TwinnDroid launcher icon (see AppIcons). [background], if set, comes along with the colours. */
+class ThemePreset(
+    val id: String,
+    val name: String,
+    val dark: Palette,
+    val light: Palette,
+    val icon: String,
+    val background: BgAnimation? = null,
+)
 
 object ThemePresets {
     val all = listOf(
@@ -98,6 +113,20 @@ object ThemePresets {
             dark = Palette(0xFFB9A3FF, 0xFF2EE6B6, 0xFFFFB0CB, 0xFF0F0D1A, 0xFF1C1830, 0xFF1E1450, 0xFF7C4DFF),
             light = Palette(0xFF5B30E0, 0xFF006B54, 0xFFB4245E, 0xFFFCF8FF, 0xFFF0EBF8, 0xFF1E1450, 0xFF7C4DFF),
             icon = "Twinn",
+        ),
+        ThemePreset(
+            "candycane", "Candy cane",
+            dark = Palette(0xFFFF8E98, 0xFF8FE3B4, 0xFFFFDDE0, 0xFF17090C, 0xFF281317, 0xFF7D0C1E, 0xFFD91F37),
+            light = Palette(0xFFC2182F, 0xFF1C7A49, 0xFF9C3A57, 0xFFFFF7F7, 0xFFFBE6E7, 0xFF7D0C1E, 0xFFD91F37),
+            icon = "CandyCane",
+            background = BgAnimation.CANDY,
+        ),
+        ThemePreset(
+            "xmaslights", "Xmas lights",
+            dark = Palette(0xFF7FD69A, 0xFFFF948F, 0xFFFFD166, 0xFF070D1C, 0xFF121B33, 0xFF0B3D27, 0xFF1F8F4A),
+            light = Palette(0xFF1B7A43, 0xFFB3202E, 0xFF8A6400, 0xFFF7FBF8, 0xFFE5F0E8, 0xFF0B3D27, 0xFF1F8F4A),
+            icon = "XmasLights",
+            background = BgAnimation.LIGHTS,
         ),
         ThemePreset(
             "midnight", "Midnight AMOLED",
@@ -184,6 +213,8 @@ data class ThemeConfig(
     val custom: Palette? = null,
     val fontScale: Float = 1f,
     val background: BgAnimation = BgAnimation.SPACE,
+    /** The background from before a preset brought its own, put back when that preset is left. */
+    val ownBackground: BgAnimation? = null,
     /** Background drifts slightly when the phone is tilted. */
     val parallax: Boolean = true,
     /** True-black background in dark mode (saves battery on OLED). */
@@ -210,9 +241,20 @@ data class ThemeConfig(
         return if (dark) preset.dark else preset.light
     }
 
+    /** Switches to [preset] and its background, if it has one. Leaving it brings back the one you had, unless you've picked another since. */
+    fun usingPreset(preset: ThemePreset): ThemeConfig {
+        val untouched = background == ThemePresets.byId(presetId).background
+        val own = if (untouched && ownBackground != null) ownBackground else background
+        return copy(
+            presetId = preset.id, custom = null, dynamicColor = false,
+            background = preset.background ?: own,
+            ownBackground = if (preset.background != null) own else null,
+        )
+    }
+
     /** What a saved theme carries, which is also what decides if one is in use. */
     fun lookOnly() = copy(
-        presetId = ThemeConfig().presetId, mode = ThemeMode.SYSTEM, matchIcon = false, savedThemes = emptyList(),
+        presetId = ThemeConfig().presetId, mode = ThemeMode.SYSTEM, matchIcon = false, savedThemes = emptyList(), ownBackground = null,
         openingAnimation = OpeningAnimation.DEFAULT,
     )
 

@@ -285,6 +285,8 @@
     <string name="bg_fireflies">Fireflies</string>
     <string name="bg_bokeh">Bokeh</string>
     <string name="bg_meteors">Meteors</string>
+    <string name="bg_candy">Candy canes</string>
+    <string name="bg_lights">Xmas lights</string>
     <string name="bg_random">Random</string>
     <string name="aspect_primary">Accent</string>
     <string name="aspect_primary_desc">Buttons, switches and highlights</string>

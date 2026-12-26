@@ -52,6 +52,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
+import java.util.Calendar
 import kotlin.random.Random
 
 /** Seeded per-element values in flat arrays, so drawing allocates nothing per frame. */
@@ -104,7 +105,13 @@ class Backdrop internal constructor() {
     internal val buf = FloatArray(512)
     internal var sprites: Array<ImageBitmap>? = null
     internal var spriteInk: Color = Color.Unspecified
+    private var holiday: HolidayScenes? = null
+    private var holidayDensity = 0f
     internal val lava: LavaShader? = if (Build.VERSION.SDK_INT >= 33) LavaShader() else null
+
+    /** The Christmas scenes, redrawn if the screen's density changes. */
+    internal fun holiday(density: Float): HolidayScenes =
+        holiday?.takeIf { holidayDensity == density } ?: HolidayScenes(density).also { holiday = it; holidayDensity = density }
 
     internal fun prepare(s: BgAnimation) {
         style = s
@@ -132,7 +139,7 @@ fun rememberBackdrop(): Backdrop {
     val b = remember { Backdrop() }
     val style = remember(extras.background) {
         if (extras.background == BgAnimation.RANDOM) {
-            BgAnimation.entries.filter { it != BgAnimation.NONE && it != BgAnimation.RANDOM }.random()
+            BgAnimation.randomPool(Calendar.getInstance().get(Calendar.MONTH) + 1).random()
         } else {
             extras.background
         }
@@ -278,6 +285,8 @@ internal fun DrawScope.drawBackdrop(b: Backdrop, w: Float, h: Float, cull: Rect?
         BgAnimation.FIREFLIES -> s.fireflies()
         BgAnimation.BOKEH -> s.bokeh()
         BgAnimation.METEORS -> s.meteors()
+        BgAnimation.CANDY -> b.holiday(density).candy(this, w, h, t, p, c.ink, c.k, cull)
+        BgAnimation.LIGHTS -> b.holiday(density).lights(this, w, h, t, p, c.ink, c.k, cull)
         BgAnimation.NONE, BgAnimation.RANDOM -> Unit
     }
 }

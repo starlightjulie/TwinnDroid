@@ -33,6 +33,8 @@ object AppIcons {
 
     val all = listOf(
         AppIcon("Twinn", "TwinnDroid", R.drawable.ic_launcher_foreground, Color(0xFF1E1450), Color(0xFF7C4DFF)),
+        AppIcon("CandyCane", "Candy cane", R.drawable.ic_launcher_candycane_foreground, Color(0xFF0B4A2D), Color(0xFF1C8A52)),
+        AppIcon("XmasLights", "Xmas lights", R.drawable.ic_launcher_xmaslights_foreground, Color(0xFF0A1230), Color(0xFF24367A)),
         AppIcon("Midnight", "Midnight", R.drawable.ic_launcher_midnight_foreground, Color(0xFF000000), Color(0xFF0D1B3D)),
         AppIcon("Mint", "Mint", R.drawable.ic_launcher_mint_foreground, Color(0xFF2EE6B6), Color(0xFF00BFA5)),
         AppIcon("Ocean", "Ocean", R.drawable.ic_launcher_ocean_foreground, Color(0xFF01579B), Color(0xFF00ACC1)),

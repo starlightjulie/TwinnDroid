@@ -38,7 +38,9 @@ import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import androidx.compose.material.icons.rounded.EmojiObjects
+import androidx.compose.material.icons.rounded.Celebration
 import androidx.compose.material.icons.rounded.Flare
+import androidx.compose.material.icons.rounded.Redeem
 import androidx.compose.material.icons.rounded.Lens
 import androidx.compose.material.icons.rounded.NightsStay
 import androidx.compose.material.icons.rounded.ViewDay
@@ -174,7 +176,7 @@ fun AppearanceScreen(vm: MainViewModel) {
                     ThemePresets.all.forEach { preset ->
                         val selected = cfg.custom == null && !cfg.dynamicColor && cfg.presetId == preset.id
                         PaletteTile(preset.name, ThemeConfig(presetId = preset.id, mode = cfg.mode).palette(systemDark), selected) {
-                            repo.update { it.copy(presetId = preset.id, custom = null, dynamicColor = false) }
+                            repo.update { it.usingPreset(preset) }
                             if (cfg.matchIcon) AppIcons.byAlias(preset.icon)?.let { AppIcons.choose(context, it); currentIcon = it }
                         }
                     }
@@ -286,7 +288,7 @@ fun AppearanceScreen(vm: MainViewModel) {
                                     )
                                 }
                             }
-                            Text(icon.name, style = MaterialTheme.typography.labelSmall, textAlign = TextAlign.Center, maxLines = 1)
+                            Text(icon.name, style = MaterialTheme.typography.labelSmall, textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis)
                         }
                     }
                 }
@@ -462,6 +464,8 @@ internal fun bgIcon(anim: BgAnimation) = when (anim) {
     BgAnimation.FIREFLIES -> Icons.Rounded.EmojiObjects
     BgAnimation.BOKEH -> Icons.Rounded.Lens
     BgAnimation.METEORS -> Icons.Rounded.Flare
+    BgAnimation.CANDY -> Icons.Rounded.Redeem
+    BgAnimation.LIGHTS -> Icons.Rounded.Celebration
     BgAnimation.NONE -> Icons.Rounded.VisibilityOff
     BgAnimation.RANDOM -> Icons.Rounded.Shuffle
 }
