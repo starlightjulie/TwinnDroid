@@ -175,6 +175,9 @@ object Sandbox {
         Intent(DevicePolicyManager.ACTION_PROVISION_MANAGED_PROFILE)
             .putExtra(DevicePolicyManager.EXTRA_PROVISIONING_DEVICE_ADMIN_COMPONENT_NAME, SandboxPolicy.admin(context))
             .putExtra(DevicePolicyManager.EXTRA_PROVISIONING_SKIP_ENCRYPTION, true)
+            // Without this, phones whose configured role holder (usually com.google.android.gms) is
+            // missing, stubbed, or replaced (microG, de-Googled ROMs) refuse to provision at all.
+            .putExtra(DevicePolicyManager.EXTRA_PROVISIONING_ALLOW_OFFLINE, true)
 
     suspend fun list(context: Context, includeSystem: Boolean): List<SandboxApp> {
         val apps = mutableListOf<SandboxApp>()
